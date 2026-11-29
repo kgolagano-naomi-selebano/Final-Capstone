@@ -492,11 +492,16 @@ If you found this project useful, give it a ⭐ on GitHub.
 
 ## 📬 References
 
-🔗[DAX function reference](https://learn.microsoft.com/dax/)
+Resources and references used while building this project:
 
-📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
+- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
+- Microsoft Learn: [DAX function reference](https://learn.microsoft.com/dax/)
+- Microsoft Learn: [Power BI guidance and best practices](https://learn.microsoft.com/power-bi/guidance/)
+- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
+- SQLBI articles by Marco Russo and Alberto Ferrari — particularly their patterns on time intelligence and ranking measures
+- Storytelling with Data, Cole Nussbaumer Knaflic — for dashboard layout and colour discipline
 
-
+The Nova Retail Group dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
 ---
 
 ## 👤 About me
