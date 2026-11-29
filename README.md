@@ -499,11 +499,18 @@ If you found this project useful, give it a ⭐ on GitHub.
 
 ---
 
-## ⭐ Let's Connect
+## 👤 About me
 
-- 💼 LinkedIn: www.linkedin.com/in/amanda-sonjica-b7a169104
-- 📧 Email: mish.sonjica@gmail.com
+I'm a data analyst building portfolio projects in SQL, Power BI and Python.
 
-I’m always open to suggestions, improvements, or collaboration ideas.
+- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
+- 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
+- 📧 Email: kgolaganonaomi1gmail.com
+
+If you found this project useful, give it a ⭐ on GitHub.
+
+---
+
+*Built as part of the Witle Academy Data Analytics Programme.*
 
 ---
