@@ -11,6 +11,10 @@ Project Workflow: Data ➡️ Data Cleaning & Preparation using SQL ➡️ EDR D
 ## 🗺️ Overview
 
 Find out what is happening to this business, then say where the next five million should go.
+# Phase 1 -  Understand the business
+# Phase 2  Diagnose the margin
+# Phase 3 - Follow the cash 
+# Phase 4 - Build the venture case
 
 ## 🎯 The problem
 
@@ -38,6 +42,9 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - Data quality auditing and remediation
 - Dashboard design
 - Technical writing and documentation
+- 
+# Phase 1 -  Understand the business
+
 
 ## 📦 The dataset
 
@@ -158,7 +165,27 @@ So the decision on what to do with the Null Values was based on whether the info
 ----
 ## 🎯 Phase 2 - Diagnose the margin (20 marks) 
 
-Gross margin fell 1.7 points on growing revenue. Find out why. Work from the whole to the part: total, then by channel, then by product line, then by whatever the data points you at next. At each step, say what the number rules out as well as what it rules in. The explanation that will occur to everyone first is discounting. Test it properly and report what you find either way, with the figures. Finish with a decomposition a non-analyst could follow: here is the 1.7 points, here is what each factor contributed.
+Gross margin fell 1.7 points on growing revenue. 
+
+###### A ➡️ Work from the whole to the part: total
+**Rules out as well as what it rules in**:
+
+###### B ➡️  By channel
+**Rules out as well as what it rules in**:
+
+###### C ➡️ By product line
+**Rules out as well as what it rules in**:
+
+###### D ➡️  Data points you at next
+**Rules out as well as what it rules in**:
+
+
+
+The explanation that will occur to everyone first is discounting. 
+
+Test it properly and report what you find either way, with the figures.
+
+Decomposition to a non-analyst: here is the 1.7 points and each factor contributed.
 
 
 
