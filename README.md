@@ -41,15 +41,26 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 ## 📦 The dataset
 
-| File | Rows | Description |
-| ----------------------- | ------- | ---------------------------------------------------- |
-| `gl_transactions.csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
-| `chart_of_accounts.csv` | ar_ledger |
-| `cost_centres.csv` | listing_fees · trade_promotions  |
-| `ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
-| `customers.csv` |Every till receipt issued in the period |
 
 Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Control total. FY2025 revenue is R480,000,023.35. Prove it before you build anything on top of it.
+
+
+
+| File | Description |
+| ----------------------- |---------------------------------------------------- |
+| `Sales .csv` | 1) sales_orders · 2) sales_lines · 3) products · 4) customers · 5) reps · 6) rep_visits  |
+| `Receivables.csv` | 7) ar_ledger |
+| `Commercial costs .csv` | 8) listing_fees · 9) trade_promotions  |
+| `Finance .csv` | 10) gl_transactions · 11) chart_of_accounts · 12) cost_centres · 13) budget  |
+| `Supply.csv` |Every till receipt issued in the period |
+
+
+###### 1.1 Entity relationship diagram (ERD) of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
+
+
+###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here. 
+
+ll 18 tables were profiled for row counts, date ranges, and missing values. Date coverage is 24 months, 2023-07 to 2025-06. 28 integrity checks were run. 21 are Data Quality Problems, 7 are Real Features. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. Real features — 3,498 unpaid invoices, zero listing fees for Subscription, dual meaning in account 5000, and DSO / Overdue deterioration — were kept, because they are the business story."
 
 ## ⚠️ Data quality issues
 
@@ -68,27 +79,23 @@ Every issue is documented in [`docs/data-quality.md`](docs/data-quality.md) with
 - The downstream impact
 
 
-| File | Rows | Description |
-| ----------------------- | ------- | ---------------------------------------------------- |
-| `Sales .csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
-| `Receivables.csv` | ar_ledger |
-| `Commercial costs .csv` | listing_fees · trade_promotions  |
-| `Finance .csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
-| `Supply.csv` |Every till receipt issued in the period |
-
-EFT OUT — 12:TableWhy Left Outsales_ordersAR already gives invoiced revenue. Orders would double-count.sales_linesLine detail. Need invoice-level for DSO.productsProduct mix is not the question. Channel mix is.repsRep performance is not the board question.rep_visitsActivity, not cash.trade_promotionsNo allocation rule in scope. Note as limitation.budgetBudget vs Actual is a different question.ap_invoicesPayables, not receivables. Would confuse DSO with DPO.ap_paymentsSupplier cash, not customer cash.vendorsSupplier dimension, not needed.purchase_ordersWhat you ordered ≠ what you sold.stock_on_handAlready in GL via COGS. Using both double-counts beans.
-
-Integrity: All PKs in the 6 in-scope tables were tested for uniqueness and all FKs were tested for orphans. No material integrity gaps were found [insert your counts]. Joins are therefore safe.Data Quality: No rows were deleted. The only data quality rules applied were: (1) exclude rows with impossible dates (settlement_date < invoice_date) from Days-to-Pay only, (2) use COALESCE(amount_settled, 0) for unpaid invoices, and (3) exclude GL rows with null account_code from classification.Business Features Misread as Errors: Three apparent gaps are business features, not errors: 3,498 null settlement dates are open debtors, zero listing fees for Subscription reflect its model, and account 5000 contains both 'Cost of sales' and 'Purchases'. All three were handled by explicit filters, not by deletion."
-###### 1.1 Entity relationship diagram (ERD) of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
-
-###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here. 
 
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
+
 Tables used
+
+| File | Rows | Description |
+| ----------------------- | ------- | ---------------------------------------------------- |
+| `gl_transactions.csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
+| `chart_of_accounts.csv` | ar_ledger |
+| `cost_centres.csv` | listing_fees · trade_promotions  |
+| `ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
+| `customers.csv` |Every till receipt issued in the period |
+
 
 Left out
 
-| No | File | Reason |
+| No | File | Reason: Why tables left out |
 |  ---------- | ----------------------- | ---------------------------------------------------- |
 | 1 | `Sales_orders.csv` |  ar_ledger already gives you invoiced revenue|
 | 2 | `Sales_lines.csv` | it is line-level detail. You need invoice-level for DSO. |
@@ -492,13 +499,12 @@ Built for buying and merchandising. Top products, category Pareto, and a categor
 
 ## 🔍 Key findings
 
-A few headline insights from the analysis (full details in [`sql/04_analysis_queries.sql`](sql/04_analysis_queries.sql)):
-
-1. **Revenue grew ~12% year-on-year** to roughly R 248M in FY2024, ahead of the R 240M target.
-2. **Gauteng dominates with ~36% of total revenue** but Western Cape has the highest revenue-per-store, suggesting an under-stored Gauteng market.
-3. **Top 3 categories drive ~75% of revenue** (Electronics, Apparel, Home) — the Pareto principle clearly applies.
-4. **Gross margin compressed by ~1.2 percentage points** — driven mostly by deeper discounting in the 11-20% band, which grew transactions but eroded margin.
-5. **Platinum loyalty customers spend several times more per visit** than Bronze tier — strongest case for investing in loyalty upgrades.
+1. **Revenue grew 8.8% to R480.0m in FY25, but Gross Profit grew only 3.6% to R158.4m.**
+2. **Gross Margin compressed 1.69 pts: 34.69% → 33.00%.** Driven entirely by bean cost, not discounting or mix. Mix 0.0 pts, Discounting 0.0 pts, Bean cost -1.69 pts.
+3. **Debtors grew 47.0% to R88.6m.** DSO rose 17.5 days — 49.9 → 67.4 days. Overdue 8.5% → 29.2%.Wholesale pays in 84.1 days, 91.9% late. 
+4. **Subscription pays in 3.8 days, 0% late.** Every segment shows the same gap.Selling costs fell 3.53% → 3.33% of revenue.
+5. Collections did not fail — the business mix is the problem.Net Cash Margin: Wholesale 26.71% vs Subscription 30.02% — gap 3.31 pts.
+6. **Same gross margin, different cash.** Venture case (pilot): Invest R2.0m to grow Subscription by R12m = R0.40m/yr recurring + R2.64m cash released = R3.04m Year 1, Net +R1.04m. Full ceiling R5.0m, not R5.0m upfront.
 
 ---
 
