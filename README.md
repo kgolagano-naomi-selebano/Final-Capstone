@@ -19,8 +19,8 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 #### 📌 Hyphothesis Tested aimed at answering the question of what happened
 
 - Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
-- Hypothesis 2: Then tell me where to put the next five million rand. I want a proposal I can take to the board: what we should do more of, what it is worth, and what could go wrong with it.
-- Hypothesis 3: The second instruction is the one that matters. A diagnosis that ends without a recommendation is half a piece of work. .
+- Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
+
 
 ## 💻 Tools & skills used
 
@@ -41,7 +41,32 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 ## 📦 The dataset
 
+| File | Rows | Description |
+| ----------------------- | ------- | ---------------------------------------------------- |
+| `gl_transactions.csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
+| `chart_of_accounts.csv` | ar_ledger |
+| `cost_centres.csv` | listing_fees · trade_promotions  |
+| `ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
+| `customers.csv` |Every till receipt issued in the period |
+
 Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Control total. FY2025 revenue is R480,000,023.35. Prove it before you build anything on top of it.
+
+## ⚠️ Data quality issues
+
+This dataset is intentionally messy in the same ways real retail data is messy. Part of this project's value is showing how to **find, document, and handle** these issues before they reach a dashboard.
+
+| Issue                                           | Affected rows | Severity |
+| ----------------------------------------------- | ------------- | -------- |
+|`Account 5000` has 2 meanings
+  — Cost of sales + Purchases in one code)        | ~All 5000     | High     |
+| Inconsistent casing in customer names           | ~150 (3%)     | Low      |
+
+
+Every issue is documented in [`docs/data-quality.md`](docs/data-quality.md) with:
+- The SQL query to find it
+- The decision on how to handle it (fix at source / fix in pipeline / flag and live with it)
+- The downstream impact
+
 
 | File | Rows | Description |
 | ----------------------- | ------- | ---------------------------------------------------- |
@@ -50,6 +75,35 @@ Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Cont
 | `Commercial costs .csv` | listing_fees · trade_promotions  |
 | `Finance .csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
 | `Supply.csv` |Every till receipt issued in the period |
+
+EFT OUT — 12:TableWhy Left Outsales_ordersAR already gives invoiced revenue. Orders would double-count.sales_linesLine detail. Need invoice-level for DSO.productsProduct mix is not the question. Channel mix is.repsRep performance is not the board question.rep_visitsActivity, not cash.trade_promotionsNo allocation rule in scope. Note as limitation.budgetBudget vs Actual is a different question.ap_invoicesPayables, not receivables. Would confuse DSO with DPO.ap_paymentsSupplier cash, not customer cash.vendorsSupplier dimension, not needed.purchase_ordersWhat you ordered ≠ what you sold.stock_on_handAlready in GL via COGS. Using both double-counts beans.
+
+Integrity: All PKs in the 6 in-scope tables were tested for uniqueness and all FKs were tested for orphans. No material integrity gaps were found [insert your counts]. Joins are therefore safe.Data Quality: No rows were deleted. The only data quality rules applied were: (1) exclude rows with impossible dates (settlement_date < invoice_date) from Days-to-Pay only, (2) use COALESCE(amount_settled, 0) for unpaid invoices, and (3) exclude GL rows with null account_code from classification.Business Features Misread as Errors: Three apparent gaps are business features, not errors: 3,498 null settlement dates are open debtors, zero listing fees for Subscription reflect its model, and account 5000 contains both 'Cost of sales' and 'Purchases'. All three were handled by explicit filters, not by deletion."
+###### 1.1 Entity relationship diagram (ERD) of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
+
+###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here. 
+
+###### 1.3 State your scope. Which tables you used, which you left out, and why.
+Tables used
+
+Left out
+
+| File | Rows| Reason 
+| ----------------------- | ------- | ---------------------------------------------------- |
+| `Sales_orders.csv` |   | ar_ledger already gives you invoiced revenue|
+| `Sales_lines.csv` | it is line-level detail. You need invoice-level for DSO. |
+| `Products.csv` |  |the question is not which product sold. The question is which channel sold.
+| `Reps.csv` |rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
+| `rep_visits.csv` | |a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
+| `trade_promotions.csv` |   | there is no allocation rule in the brief for how to split a promotion across channels or products. |
+| `budget.csv` | rief asks what happened, not how you did against budget.|
+| `ap_invoices.csv` |   | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
+| `ap_payments.csv` | upplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
+| `vendors.csv` |   |  it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
+| `purchase_orders.csv` | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
+| `.stock_on_hand .csv` |   | tock movement is already inside True COGS in the GL|
+
+
 
 ## Data Files
 
