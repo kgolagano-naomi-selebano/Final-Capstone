@@ -88,20 +88,20 @@ Tables used
 
 Left out
 
-| File | Reason |
-| ----------------------- | ---------------------------------------------------- |
-| `Sales_orders.csv` |  ar_ledger already gives you invoiced revenue|
-| `Sales_lines.csv` | it is line-level detail. You need invoice-level for DSO. |
-| `Products.csv` | the question is not which product sold. The question is which channel sold.
-| `Reps.csv` |rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
-| `rep_visits.csv` | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
-| `trade_promotions.csv` |  there is no allocation rule in the brief for how to split a promotion across channels or products. |
-| `budget.csv` | rief asks what happened, not how you did against budget.|
-| `ap_invoices.csv` |  it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
-| `ap_payments.csv` | upplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
-| `vendors.csv` | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
-| `purchase_orders.csv` | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
-| `.stock_on_hand .csv` |  tock movement is already inside True COGS in the GL|
+| No | File | Reason |
+|  ---------- | ----------------------- | ---------------------------------------------------- |
+| 1 | `Sales_orders.csv` |  ar_ledger already gives you invoiced revenue|
+| 2 | `Sales_lines.csv` | it is line-level detail. You need invoice-level for DSO. |
+| 3 | `Products.csv` | the question is not which product sold. The question is which channel sold.
+| 4 | `Reps.csv` |rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
+| 5 | `rep_visits.csv` | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
+| 6 | `trade_promotions.csv` |  there is no allocation rule in the brief for how to split a promotion across channels or products. |
+| 7 | `budget.csv` | rief asks what happened, not how you did against budget.|
+| 8 | `ap_invoices.csv` |  it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
+| 9 | `ap_payments.csv` | upplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
+| 10| `vendors.csv` | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
+| 11| `purchase_orders.csv` | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
+| 11| `.stock_on_hand .csv` |  Stock movement is already inside True COGS in the GL|
 
 
 
