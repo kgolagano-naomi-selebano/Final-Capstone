@@ -165,18 +165,18 @@ So the decision on what to do with the Null Values was based on whether the info
 ----
 ## 🎯 Phase 2 - Diagnose the margin: Gross margin fell 1.7 points on growing revenue. 
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/1%20Total%20.png?raw=true)
 
-###### A ➡️ From the whole to the part: 
+##### A ➡️ From the whole to the part: 
 
 **Rules out**: Sizwe Coffee sold less. 
 
 **Rules in**: It rules in either price/mix down, or cost per Rand up, or both.
 
 
-###### B ➡️  By channel
+##### B ➡️  By channel
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/2%20Channel%20.png?raw=true)
 
 **Rules out**: Channel mix shift. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years, the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are indistinguishable. Channel-level pricing moves mirrored growth suggests no channel-specific price/promotion distortion. 
 
@@ -184,6 +184,7 @@ So the decision on what to do with the Null Values was based on whether the info
 
 ###### C ➡️ By product line
 **Rules out as well as what it rules in**:
+
 
 ###### D ➡️  Data points you at next
 **Rules out as well as what it rules in**:
