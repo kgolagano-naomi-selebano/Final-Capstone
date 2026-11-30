@@ -163,15 +163,24 @@ So the decision on what to do with the Null Values was based on whether the info
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
 
 ----
-## 🎯 Phase 2 - Diagnose the margin (20 marks) 
+## 🎯 Phase 2 - Diagnose the margin: Gross margin fell 1.7 points on growing revenue. 
 
-Gross margin fell 1.7 points on growing revenue. 
+![image](
 
-###### A ➡️ Work from the whole to the part: total
-**Rules out as well as what it rules in**:
+###### A ➡️ From the whole to the part: 
+
+**Rules out**: Sizwe Coffee sold less. 
+
+**Rules in**: It rules in either price/mix down, or cost per Rand up, or both.
+
 
 ###### B ➡️  By channel
-**Rules out as well as what it rules in**:
+
+![image](
+
+**Rules out**: Channel mix shift. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years, the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are indistinguishable. Channel-level pricing moves mirrored growth suggests no channel-specific price/promotion distortion. 
+
+**Rules in**: A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product (assortment, pricing architecture, or sales incentives steering customers to bulk SKUs) rather than an accidental one-off win. The margin problem is portfolio strategy, not channel or customer luck. Both channels got more bulk-heavy at the same rate, which is why per-line margins stayed flat while the blended margin fell 1.7 points.
 
 ###### C ➡️ By product line
 **Rules out as well as what it rules in**:
