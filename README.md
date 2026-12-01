@@ -46,6 +46,8 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 # Phase 1 -  Understand the business
 
 
+## 🎯 Phase 1 - Understand the business
+
 ## 📦 The dataset
 
 
@@ -130,40 +132,13 @@ Left out
 [Supply](Supply)
 
 ----
-## 🎯 Phase 1 - Understand the business (15 marks) 
 
-Before you investigate anything, know what you are holding. 
-
-###### 1.1 Produce an entity relationship diagram of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
-
-
-## ⚠️ Data quality issues
-
-###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here.
-
-All the data cleaning and Data preparation was done using SQL. There were 5 checks done overall and they include the following:
-
-1. Checking for Duplicates in all tables: No duplicates were found in the data.
-2. Checking for Null values: There were a lot of Null values in 3 tables: **Customers**, **Stores** and **Transactions** table.
-
-<img width="422" height="142" alt="image" src="https://github.com/user-attachments/assets/b5413276-2df4-4362-b898-7aa8be61a411" />
-
-So the decision on what to do with the Null Values was based on whether the information on Null values will affect any findings or insights we're trying to determine and also if the information can be determined using information from other tables.
-- The missing Gender and Date of birth rows counted for 10% of the stores data and are original entered data when a customer signs up so there is no way to determine them from the rest of the data.
-- The missing Store Manager name row counts for 2.2% of the stores data and it is original entered data and can't be confirmed from rest of the data.
-- The missing Customer_id data from the transactions data counted for about 42.68% and although customer_id data can be found from the customers table, we don't have a way of tracing the transaction back to the customer.
-
-**Final decision**: Keep the Null values in the data instead of replacing the data or deleting it from the tables especially the transactions because they contribute to the total revenue.
-
-3. Check for Inconsistent casing: Western Cape and Gauteng provinces contain both upper case and lower cases. This was causing inaccurate results for provincial revenue analysis. So to fix the issue, standardized the cases using SQL. Data quality check SQL Code found in [`Data quality checks.md`]([sql/05_data_quality_checks.sql](https://github.com/mishsonjica-hash/Amanda-Sonjica/blob/main/Data%20quality%20checks.md))
-
-###### 1.3 State your scope. Which tables you used, which you left out, and why.
 
 
 ----
 ## 🎯 Phase 2 - Diagnose the margin: Gross margin fell 1.7 points on growing revenue. 
 
-##### 1) ➡️ By total: 
+##### 1) ➡️ By Total: 
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/1%20Total%20.png?raw=true)
 
@@ -172,7 +147,7 @@ So the decision on what to do with the Null Values was based on whether the info
 **Rules in**: It rules in either price/mix down, or cost per Rand up, or both.
 
 
-##### 2) ➡️  By channel:
+##### 2.1) ➡️  By Channel:
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/2%20Channel%20.png?raw=true)
 
@@ -180,17 +155,22 @@ So the decision on what to do with the Null Values was based on whether the info
 
 **Rules in**: A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product (assortment, pricing architecture, or sales incentives steering customers to bulk SKUs) rather than an accidental one-off win. The margin problem is portfolio strategy, not channel or customer luck. Both channels got more bulk-heavy at the same rate, which is why per-line margins stayed flat while the blended margin fell 1.7 points.
 
-2.2) By Channel Discount
+##### 2.2) ➡️ By Channel Dicount:
 
-![image](
+![image]{
+
+What it rules out: Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. A separate bulk customer base — the bulk surge happened inside the same orders, same customers, same channels.
+What it rules in: Substitution within existing transactions. The same customers, in the same number of orders, swapped regular product for bulk product: bulk units per order up 47%, other units down. That's trading down inside existing relationships, not new business. Bigger invoices, lower-quality contents. Bulk units carry ~R1,338 revenue per unit (vs much lower for regular lines), so replacing regular units with bulk inflates invoice value while delivering only ~19.9% margin: which is exactly how revenue grew 8.84% while margin fell 1.69 points. In short: the entire growth-and-margin story is now closed end-to-end. Same customers, same orders, same prices; the only thing that changed is what's in the basket, and the basket shifted to low-margin bulk.
 
 
 ###### 3) ➡️ By product line
 **Rules out as well as what it rules in**:
-You can't get channel from GL alone — GL only has cost_centre. So join at the level you can defend:
+Product line cannot be tested at SKU level from GL. The closest test is COGS account split + listing fee SKU concentration.
+
+![image](
 
 
-###### D ➡️ Data points you at next: Discount
+###### D ➡️ Data points you a
 
 **Rules out as well as what it rules in**:
 
@@ -207,6 +187,21 @@ Decomposition to a non-analyst: here is the 1.7 points and each factor contribut
 ----
 ## 🎯 Phase 3 - Follow the cash (20 marks) 
 Revenue grew and the business still ran short of money. Explain that. Look at what the business is owed and how long it takes to collect, how that changed over the two years, and what changed to cause it. Quantify how much cash is sitting in the debtors book at year end. Then look wider than the debtors book. There are costs of selling to a customer that never reach cost of goods sold and are therefore invisible to gross margin. Find them, quantify them, and say which parts of the business carry them.
+
+##### 3.1) ➡️ Cash is sitting in debtors at year end:
+                                                                              2025 Debtors
+![image](
+
+                                                                              2024 Debtors
+![image](
+
+##### 3.2) ➡️ Collection duration:
+##### 3.3) ➡️ What changed to cause this: Payment Terms:
+##### 3.4) ➡️ Listing Fees:
+
+
+
+
 
 ----
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
