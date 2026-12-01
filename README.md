@@ -51,8 +51,6 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Control total. FY2025 revenue is R480,000,023.35. Prove it before you build anything on top of it.
 
-
-
 | File | Description |
 | ----------------------- |---------------------------------------------------- |
 | `Sales .csv` | 1) sales_orders · 2) sales_lines · 3) products · 4) customers · 5) reps · 6) rep_visits  |
@@ -138,7 +136,6 @@ Before you investigate anything, know what you are holding.
 
 ###### 1.1 Produce an entity relationship diagram of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
 
-<img width="953" height="571" alt="image" src="https://github.com/user-attachments/assets/9a1222b5-a4ec-4bbd-ab8a-9e0ee3f599f6" />
 
 ## ⚠️ Data quality issues
 
@@ -162,19 +159,20 @@ So the decision on what to do with the Null Values was based on whether the info
 
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
 
+
 ----
 ## 🎯 Phase 2 - Diagnose the margin: Gross margin fell 1.7 points on growing revenue. 
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/1%20Total%20.png?raw=true)
+##### 1) ➡️ By total: 
 
-##### A ➡️ From the whole to the part: 
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/1%20Total%20.png?raw=true)
 
 **Rules out**: Sizwe Coffee sold less. 
 
 **Rules in**: It rules in either price/mix down, or cost per Rand up, or both.
 
 
-##### B ➡️  By channel
+##### 2) ➡️  By channel:
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/2%20Channel%20.png?raw=true)
 
@@ -182,11 +180,18 @@ So the decision on what to do with the Null Values was based on whether the info
 
 **Rules in**: A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product (assortment, pricing architecture, or sales incentives steering customers to bulk SKUs) rather than an accidental one-off win. The margin problem is portfolio strategy, not channel or customer luck. Both channels got more bulk-heavy at the same rate, which is why per-line margins stayed flat while the blended margin fell 1.7 points.
 
-###### C ➡️ By product line
+2.2) By Channel Discount
+
+![image](
+
+
+###### 3) ➡️ By product line
 **Rules out as well as what it rules in**:
+You can't get channel from GL alone — GL only has cost_centre. So join at the level you can defend:
 
 
-###### D ➡️  Data points you at next
+###### D ➡️ Data points you at next: Discount
+
 **Rules out as well as what it rules in**:
 
 
