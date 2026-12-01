@@ -218,7 +218,7 @@ The collection duration x
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%207.png?raw=true)
 
-
+###### R88.6M is still owed (67.4 days of sales). R25.9M of it is already overdue, almost all 1-30 days late, with R0 in 90+ days and 0 short settlements [REF 2]. It is collectable in full, but late. The late payment is Wholesale only. Wholesale pays in 84 days vs 60-day terms, 92% late. Subscription pays in 3.8 days, 0% late .Gross Margin says 33.0%. Cash Margin says 28.6%. The R21.3M gap is R16.0M Selling Costs (6220/6300/6310) + ~R5.3M Listing Fees that never reach COGS.Wholesale is doubly expensive: it is slower to pay and more expensive to sell. That is why the business grew on paper and ran short of money in the bank [REF: 3.4].
 
 
 
