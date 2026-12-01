@@ -185,19 +185,37 @@ Decomposition to a non-analyst: here is the 1.7 points and each factor contribut
 
 
 ----
-## 🎯 Phase 3 - Follow the cash (20 marks) 
+## 🎯 Phase 3 - Follow the cash
+
 Revenue grew and the business still ran short of money. Explain that. Look at what the business is owed and how long it takes to collect, how that changed over the two years, and what changed to cause it. Quantify how much cash is sitting in the debtors book at year end. Then look wider than the debtors book. There are costs of selling to a customer that never reach cost of goods sold and are therefore invisible to gross margin. Find them, quantify them, and say which parts of the business carry them.
 
 ##### 3.1) ➡️ Cash is sitting in debtors at year end:
-                                                                              2025 Debtors
-![image](
 
+                                                                              2025 Debtors
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%201.png?raw=true)
                                                                               2024 Debtors
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%202.png?raw=true)
+
+The businesss is owened xxx
 
 ##### 3.2) ➡️ Collection duration:
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%203.png?raw=true)
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%204.png?raw=true)
+
+The collection duration x
+
 ##### 3.3) ➡️ What changed to cause this: Payment Terms:
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%205.png?raw=true
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%206.png?raw=true)
+
+
 ##### 3.4) ➡️ Listing Fees:
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%207.png?raw=true)
 
 
 
