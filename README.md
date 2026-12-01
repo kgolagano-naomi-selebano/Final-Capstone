@@ -578,36 +578,6 @@ Things I'd improve next time are listed in the closing section of [`docs/methodo
 
 ---
 
-## 📖 References
-
-Resources and references used while building this project:
-
-- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
-- Microsoft Learn: [DAX function reference](https://learn.microsoft.com/dax/)
-- Microsoft Learn: [Power BI guidance and best practices](https://learn.microsoft.com/power-bi/guidance/)
-- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
-- SQLBI articles by Marco Russo and Alberto Ferrari — particularly their patterns on time intelligence and ranking measures
-- Storytelling with Data, Cole Nussbaumer Knaflic — for dashboard layout and colour discipline
-
-The Nova Retail Group dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
-
----
-
-## 👤 About me
-
-I'm a data analyst building portfolio projects in SQL, Power BI, and analytics engineering.
-
-- 🌐 Portfolio: [yourwebsite.com](https://yourwebsite.com)
-- 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/yourname)
-- 📺 YouTube: [Data with Clarence](https://youtube.com/@datawithclarence)
-- 📧 Email: you@email.com
-
-If you found this project useful, give it a ⭐ on GitHub.
-
----
-
-*Built as part of the Witle Academy Data Analytics Programme.*
-
 ## 📬 References
 
 Resources and references used while building this project:
