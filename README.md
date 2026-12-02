@@ -42,25 +42,22 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - Data quality auditing and remediation
 - Dashboard design
 - Technical writing and documentation
-- 
-# Phase 1 -  Understand the business
-
-
-## 🎯 Phase 1 - Understand the business
+  
 
 ## 📦 The dataset
-
 
 Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Control total. FY2025 revenue is R480,000,023.35. Prove it before you build anything on top of it.
 
 | File | Description |
 | ----------------------- |---------------------------------------------------- |
-| `Sales .csv` | 1) sales_orders · 2) sales_lines · 3) products · 4) customers · 5) reps · 6) rep_visits  |
-| `Receivables.csv` | 7) ar_ledger |
-| `Commercial costs .csv` | 8) listing_fees · 9) trade_promotions  |
-| `Finance .csv` | 10) gl_transactions · 11) chart_of_accounts · 12) cost_centres · 13) budget  |
-| `Supply.csv` |Every till receipt issued in the period |
+| `Sales .csv` | · 1) sales_orders · 2) sales_lines · 3) products · 4) customers · 5) reps · 6) rep_visits  |
+| `Receivables.csv` |· 7) ar_ledger |
+| `Commercial costs .csv` | · 8) listing_fees · 9) trade_promotions  |
+| `Finance .csv` | · 10) gl_transactions · 11) · chart_of_accounts · 12) ·cost_centres · 13) · budget  |
+| `Supply.csv` | · 14) ap_invoices · 15) ap_payments · 16) vendors · 17) purchase_orders · 18) stock_on_hand |
 
+
+## 🎯 Phase 1 - Understand the business
 
 ###### 1.1 Entity relationship diagram (ERD) of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
 
@@ -151,7 +148,7 @@ Left out
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Part%20A%20-%20Query/2%20Channel%20.png?raw=true)
 
-**Rules out**: Channel mix shift. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years, the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are indistinguishable. Channel-level pricing moves mirrored growth suggests no channel-specific price/promotion distortion. 
+**Rules out**: Channel mix shift. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years, the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are indistinguishable. Channel-level pricing moves mirrored growth suggests no channel-specific price/promotion distortion. This rules out a material shift in channel revenue mix as the primary explanation for the margin deterioration.
 
 **Rules in**: A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product (assortment, pricing architecture, or sales incentives steering customers to bulk SKUs) rather than an accidental one-off win. The margin problem is portfolio strategy, not channel or customer luck. Both channels got more bulk-heavy at the same rate, which is why per-line margins stayed flat while the blended margin fell 1.7 points.
 
@@ -159,26 +156,23 @@ Left out
 
 ![image]{
 
-What it rules out: Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. A separate bulk customer base — the bulk surge happened inside the same orders, same customers, same channels.
-What it rules in: Substitution within existing transactions. The same customers, in the same number of orders, swapped regular product for bulk product: bulk units per order up 47%, other units down. That's trading down inside existing relationships, not new business. Bigger invoices, lower-quality contents. Bulk units carry ~R1,338 revenue per unit (vs much lower for regular lines), so replacing regular units with bulk inflates invoice value while delivering only ~19.9% margin: which is exactly how revenue grew 8.84% while margin fell 1.69 points. In short: the entire growth-and-margin story is now closed end-to-end. Same customers, same orders, same prices; the only thing that changed is what's in the basket, and the basket shifted to low-margin bulk.
+****Rules out:** Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. A separate bulk customer base — the bulk surge happened inside the same orders, same customers, same channels.
+**Rules in:** Substitution within existing transactions. The same customers, in the same number of orders, swapped regular product for bulk product: bulk units per order up 47%, other units down. That's trading down inside existing relationships, not new business. Bigger invoices, lower-quality contents. Bulk units carry ~R1,338 revenue per unit (vs much lower for regular lines), so replacing regular units with bulk inflates invoice value while delivering only ~19.9% margin: which is exactly how revenue grew 8.84% while margin fell 1.69 points. In short: the entire growth-and-margin story is now closed end-to-end. Same customers, same orders, same prices; the only thing that changed is what's in the basket, and the basket shifted to low-margin bulk.
 
 
 ###### 3) ➡️ By product line
-**Rules out as well as what it rules in**:
-Product line cannot be tested at SKU level from GL. The closest test is COGS account split + listing fee SKU concentration.
+**Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Broad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line: 
+**Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop — essentially all of it
 
 ![image](
-
 
 ###### D ➡️ Data points you a
 
 **Rules out as well as what it rules in**:
+Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins. They don't road-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. Bulk Commercial increased its share of total revenue from 25.02% in FY2024 to 33.65% in FY2025. Bulk Commercial maintained a gross margin of approximately 19.9%, substantially below the other product lines. The other product lines maintained relatively stable margins, ranging from approximately 35.8% to 44.3%. This indicates that the deterioration in overall gross margin was primarily driven by a shift towards a lower-margin product line rather than a deterioration in the profitability of individual products.
 
 
 
-The explanation that will occur to everyone first is discounting. 
-
-Test it properly and report what you find either way, with the figures.
 
 Decomposition to a non-analyst: here is the 1.7 points and each factor contributed.
 
