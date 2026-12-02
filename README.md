@@ -11,10 +11,10 @@ Project Workflow: Data ➡️ Data Cleaning & Preparation using SQL ➡️ EDR D
 ## 🗺️ Overview
 
 Find out what is happening to this business, then say where the next five million should go.
-# Phase 1 -  Understand the business
-# Phase 2  Diagnose the margin
-# Phase 3 - Follow the cash 
-# Phase 4 - Build the venture case
+# [Phase 1 - Understand the business](Phase-1-Understand-the-business)
+# [Phase 2 - Diagnose the margin](Phase-2-Diagnose-the-margin)
+# [Phase 3 - Follow the cash](Phase-3-Follow-the-cash) 
+# [Phase 4 - Build the venture case](Phase-4-Build-the-venture-case)
 
 ## 🎯 The problem
 
@@ -64,7 +64,7 @@ Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Cont
 
 ###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here. 
 
-ll 18 tables were profiled for row counts, date ranges, and missing values. Date coverage is 24 months, 2023-07 to 2025-06. 28 integrity checks were run. 21 are Data Quality Problems, 7 are Real Features. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. Real features — 3,498 unpaid invoices, zero listing fees for Subscription, dual meaning in account 5000, and DSO / Overdue deterioration — were kept, because they are the business story."
+18 tables were profiled for row counts, date ranges, and missing values. Date coverage is 24 months, 2023-07 to 2025-06. 28 integrity checks were run. 21 are Data Quality Problems, 7 are Real Features. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. Real features — 3,498 unpaid invoices, zero listing fees for Subscription, dual meaning in account 5000, and DSO / Overdue deterioration — were kept, because they are the business story."
 
 ## ⚠️ Data quality issues
 
@@ -83,7 +83,6 @@ Every issue is documented in [`docs/data-quality.md`](docs/data-quality.md) with
 - The downstream impact
 
 
-
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
 
 Tables used
@@ -99,22 +98,20 @@ Tables used
 
 Left out
 
-| No | File | Reason: Why tables left out |
-|  ---------- | ----------------------- | ---------------------------------------------------- |
-| 1 | `Sales_orders.csv` |  ar_ledger already gives you invoiced revenue|
-| 2 | `Sales_lines.csv` | it is line-level detail. You need invoice-level for DSO. |
-| 3 | `Products.csv` | the question is not which product sold. The question is which channel sold.
-| 4 | `Reps.csv` |rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
-| 5 | `rep_visits.csv` | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
-| 6 | `trade_promotions.csv` |  there is no allocation rule in the brief for how to split a promotion across channels or products. |
-| 7 | `budget.csv` | rief asks what happened, not how you did against budget.|
-| 8 | `ap_invoices.csv` |  it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
-| 9 | `ap_payments.csv` | upplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
-| 10| `vendors.csv` | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
-| 11| `purchase_orders.csv` | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
-| 11| `.stock_on_hand .csv` |  Stock movement is already inside True COGS in the GL|
-
-
+| No | File | Row Count | Reason: Why tables left out |
+|  ---------- | ------------------|----- | ---------------------------------------------------- |
+| 1 | `Sales_orders.csv` | 48,144 | ar_ledger already gives you invoiced revenue|
+| 2 | `Sales_lines.csv` | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
+| 3 | `Products.csv` | 23 |the question is not which product sold. The question is which channel sold.
+| 4 | `Reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
+| 5 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
+| 6 | `Trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
+| 7 | `Budget.csv` | 792 | Brief asks what happened, not how you did against budget.|
+| 8 | `Ap_invoices.csv` | 1,720 | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
+| 9 | `Ap_payments.csv` | 1,742 | Supplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
+| 10| `Vendors.csv` | 74 | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
+| 11| `purchase_orders.csv` | 326 | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
+| 11| `stock_on_hand .csv` | 1,104 | Stock movement is already inside True COGS in the GL|
 
 ## Data Files
 
@@ -128,11 +125,7 @@ Left out
 
 [Supply](Supply)
 
-----
-
-
-
-----
+------
 ## 🎯 Phase 2 - Diagnose the margin: Gross margin fell 1.7 points on growing revenue. 
 
 ##### 1) ➡️ By Total: 
@@ -161,12 +154,14 @@ Left out
 
 
 ###### 3) ➡️ By product line
-**Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Broad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line: 
-**Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop — essentially all of it
+
                                   Query
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.1.png?raw=true)
                                   Output
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.2%20.png?raw=true)
+
+**Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Broad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
+**Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop — essentially all of it.
 
 ###### D ➡️ Data points you a
 
