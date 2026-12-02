@@ -163,8 +163,10 @@ Left out
 ###### 3) ➡️ By product line
 **Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Broad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line: 
 **Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop — essentially all of it
-
-![image](
+                                  Query
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.1.png?raw=true)
+                                  Output
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.2%20.png?raw=true)
 
 ###### D ➡️ Data points you a
 
