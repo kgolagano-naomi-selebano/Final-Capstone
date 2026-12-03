@@ -180,13 +180,9 @@ Revenue grew and the business still ran short of money. Explain that. Look at wh
 
 ##### 3.1) ➡️ Cash is sitting in debtors at year end:
 
-                                                      2025 Debtors
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%201.png?raw=true)
+![image](
 
-                                                      2024 Debtors
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%202.png?raw=true)
-
-The businesss is owened xxx
+For FY25, Customers owe Sizwe Coffee R88.6 million at year-end, and R25.9 million of that is already late.
 
 ##### 3.2) ➡️ Collection duration:
 
