@@ -158,16 +158,19 @@ Left out
 **Rules Oout:** Discounting as a material cause (−0.05pp of 1.69). Definitively quantified, not just asserted
 The naive "costs outgrew revenue" framing — COGS growing +11.7% vs revenue +8.8% is the symptom; this query attributes the mechanism, so the write-up needn't stop at "costs went up". Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. 
 
-###### D ➡️ Data points you: Discounting
+###### E ➡️ Decomposition to non-analyst
 
 Almost the entire gross margin decline is explained by the change in product mix.
 
+![image](
+
+
 | Factor                            | Contribution to -1.7 points | In plain English | 
 |  ------------------      | ------------------|----- | ---------------------------------------------------- |
-| Mix effect - sold more of lower-margin channel | 48,144 | ar_ledger already gives you invoiced revenue|
-| Price/discount effect - same product, less per Rand | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
-| Input cost effect - beans / COGS per Rand up | 23 |the question is not which product sold. The question is which channel sold.
-| Listing fees/other | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
+| Mix effect - sold more of lower-margin channel |  | |
+| Price/discount effect - same product, less per Rand |  |   |
+| Input cost effect - beans / COGS per Rand up |
+| Listing fees/other | 
 ----
 ## 🎯 Phase 3 - Follow the cash
 
