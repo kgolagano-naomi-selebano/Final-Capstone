@@ -190,13 +190,18 @@ Revenue grew and the business still ran short of money. Explain that. Look at wh
 
 For FY25, Customers owe Sizwe Coffee R88.6 million at year-end, and R25.9 million of that is already late.
 
-##### 3.2) ➡️ Collection duration:
+##### 3.2) ➡️ Collection duration
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%202.png?raw=true)
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%204.png?raw=true)
-
 Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25). 
+
+##### 3.2) ➡️ Collection duration per Channel
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%203.png?raw=true)
+
+Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
+
 ##### 3.3) ➡️ What changed to cause this: Payment Terms:
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%205.png?raw=true
