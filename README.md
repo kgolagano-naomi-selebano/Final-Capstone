@@ -165,7 +165,7 @@ Almost the entire gross margin decline is explained by the change in product mix
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/%20B%20Query%205.png?raw=true)
 
-Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose from R441 million to R480 million (up almost 9%). But for every R100 of coffee sold, the company kept R33.00 as gross profit, down from R34.69 the year before. That drop looks small, but on R480 million of sales it means about R8.1 million less profit than if the profit rate had held steady.
+Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose from R441 million to R480 million (up almost 9%). But for every R100 of coffee sold, the company kept R33.00 as gross profit, down from R34.69 the year before. That drop looks small, but on R480 million of sales it means about R8.1 million less profit than if the profit rate had held steady. Sizwe Cofee didn't lose margin because they got worse at selling coffee. Margin was lost because more of the cheap coffee and less of the expensive coffee. The coffees themselves are just as profitable as last year. Either sell more fancy coffee again, or implement ways to make Bulk more profitable, or accept the lower margin because Bulk brings volume.
 
 | Factor                            | Contribution to -1.7 points     |     In plain English      | 
 |  ---------------------------|--------------------- |------------------------------------------------- |
