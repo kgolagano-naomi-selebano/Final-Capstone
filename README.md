@@ -101,7 +101,7 @@ Left out
 |  ---------- | ------------------|----- | ---------------------------------------------------- |
 | 1 | `Sales_orders.csv` | 48,144 | ar_ledger already gives you invoiced revenue|
 | 2 | `Sales_lines.csv` | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
-| 3 | `Products.csv` | 23 |the question is not which product sold. The question is which channel sold.
+| 3 | `Products.csv` | 23 |the question is not which product sold. The question is which channel sold. |
 | 4 | `Reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
 | 5 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
 | 6 | `Trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
@@ -162,7 +162,12 @@ The naive "costs outgrew revenue" framing — COGS growing +11.7% vs revenue +8.
 
 Almost the entire gross margin decline is explained by the change in product mix.
 
-
+| Factor                            | Contribution to -1.7 points | In plain English | 
+|  ------------------      | ------------------|----- | ---------------------------------------------------- |
+| Mix effect - sold more of lower-margin channel | 48,144 | ar_ledger already gives you invoiced revenue|
+| Price/discount effect - same product, less per Rand | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
+| Input cost effect - beans / COGS per Rand up | 23 |the question is not which product sold. The question is which channel sold.
+| Listing fees/other | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
 ----
 ## 🎯 Phase 3 - Follow the cash
 
