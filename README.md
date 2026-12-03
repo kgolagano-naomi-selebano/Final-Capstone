@@ -152,7 +152,7 @@ Left out
 
 ###### D ➡️ Data points you: Discounting
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%204.png?raw=true)
 
 **Rules im**: The fall is fully explained, with no residual (−1.69pp total splits exactly into −0.05pp discounting) + −1.64pp everything else. Nothing is left unexplained for mystery causes (cost inflation, FX, "something else").The pricing story is complete — discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
 **Rules Oout:** Discounting as a material cause (−0.05pp of 1.69). Definitively quantified, not just asserted
