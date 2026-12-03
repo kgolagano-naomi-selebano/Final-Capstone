@@ -163,16 +163,15 @@ Left out
 
 ###### D ➡️ Data points you: Discounting
 
+![image](
 
+**Rules im**: The fall is fully explained, with no residual (−1.69pp total splits exactly into −0.05pp discounting) + −1.64pp everything else. Nothing is left unexplained for mystery causes (cost inflation, FX, "something else").The pricing story is complete — discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
+**Rules Oout:** Discounting as a material cause (−0.05pp of 1.69). Definitively quantified, not just asserted
+The naive "costs outgrew revenue" framing — COGS growing +11.7% vs revenue +8.8% is the symptom; this query attributes the mechanism, so the write-up needn't stop at "costs went up". Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. 
 
+###### D ➡️ Data points you: Discounting
 
-
-****Rules out:** Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. A separate bulk customer base — the bulk surge happened inside the same orders, same customers, same channels.
-**Rules in:** Substitution within existing transactions. The same customers, in the same number of orders, swapped regular product for bulk product: bulk units per order up 47%, other units down. That's trading down inside existing relationships, not new business. Bigger invoices, lower-quality contents. Bulk units carry ~R1,338 revenue per unit (vs much lower for regular lines), so replacing regular units with bulk inflates invoice value while delivering only ~19.9% margin: which is exactly how revenue grew 8.84% while margin fell 1.69 points. In short: the entire growth-and-margin story is now closed end-to-end. Same customers, same orders, same prices; the only thing that changed is what's in the basket, and the basket shifted to low-margin bulk.
-
-
-Decomposition to a non-analyst: here is the 1.7 points and each factor contributed.
-
+Almost the entire gross margin decline is explained by the change in product mix.
 
 
 ----
