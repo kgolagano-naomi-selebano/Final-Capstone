@@ -169,8 +169,8 @@ Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose fro
 | Factor                            | Contribution to -1.7 points     |     In plain English      | 
 |  ---------------------------|--------------------- |------------------------------------------------- |
 | Sizwe Coffee gave bigger discounts. | −1.64pp (~97%) | No, not many discounts, went from 5.76% to 5.84% of the sales price. |
-| Coffee beans or costs got more expensive | −0.05pp (~3%) | Sizwe Coffee did not buy, cost: R0.36M of the R8.10M gross profit foregone. |
-| Input cost effect [beans / COGS per Rand up] | 0.00pp (~0%) | No, all five lines' own margins held within ±0.22pp, coffee beans/unit costs didn't outpace prices anywhere. The blended COGS-per-Rand did rise (65.31% → 67.00%),but purely as an echo of the mix shift, not cost inflation. | 
+| Coffee beans or costs got more expensive. | −0.05pp (~3%) | Sizwe Coffee did not buy, cost: R0.36M of the R8.10M gross profit foregone. |
+| Input cost effect [beans / COGS per Rand up]. | 0.00pp (~0%) | No, all five lines' own margins held within ±0.22pp, coffee beans/unit costs didn't outpace prices anywhere. The blended COGS-per-Rand did rise (65.31% → 67.00%),but purely as an echo of the mix shift, not cost inflation. | 
 
 ----
 ## 🎯 Phase 3 - Follow the cash
