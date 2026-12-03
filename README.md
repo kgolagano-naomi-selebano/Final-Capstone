@@ -18,7 +18,7 @@ Find out what is happening to this business, then say where the next five millio
 
 ## 🎯 The problem
 
-Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. 
+Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied (link)
 
 #### 📌 Hyphothesis Tested aimed at answering the question of what happened
 
@@ -234,33 +234,6 @@ What should Nomsa do with the five million rand, in concrete terms, and what ret
 
 ----
 
-## 📊 Dashboards
-
-**Western Cape Analysis**:
-
-<img width="747" height="467" alt="WC Dashboard" src="https://github.com/user-attachments/assets/6f3fcb2a-004d-45bb-be9c-95facd588abc" />
-
-- 6 Store lost revenue and Transactions Count
-- S010 is the highest revenue generating store in 2025 and March and April are the only months where revenue increased.
-
-**Promo Impact Analysis**:
-
-<img width="748" height="470" alt="Promo dashboaed" src="https://github.com/user-attachments/assets/f7cadb80-e155-45f6-86e1-eed210e72478" />
-
-- "Buy 2 Get 1 Free on Iwisa" Promo run in April 2025 worked and revenue increased by R 7,045.44 and the average basket value rose by R 75.76. The promotion also increased Transaction count which means customers are spending more per visit during the promotional period.
-- This also increased the number of units sold to 1238 and Transaction count to 1086.
-
-**Products Analysis**:
-
-<img width="748" height="462" alt="image" src="https://github.com/user-attachments/assets/042af4e3-5bdf-4f4d-a491-a096f6021b79" />
-
-- Groceries is top category.
-- Product name: Ladies Underwear 5-pack is the highest contributer of revenue in 2024 and 2025.
-- In 2025, approximately 18k units sold.
-
-[`PowerBi Dashboard`](https://github.com/mishsonjica-hash/Amanda-Sonjica/blob/main/Final%20project%202.pbix)
-
----
 
 ## 🔍 Key findings
 
@@ -324,13 +297,7 @@ End-to-end retail analytics project: ERD design → SQL data warehouse → Power
 
 ## 🎯 The problem
 
-Nova Retail Group is a fictional South African retail business with 10 stores across Gauteng, Western Cape, KwaZulu-Natal, Eastern Cape, and the Free State. The leadership team had three problems:
-
-1. **No single source of truth.** Sales data lived in different systems — point-of-sale, customer loyalty, and finance — and no one trusted the numbers when they were combined.
-2. **No view across stores.** Each store manager could see their own performance, but no one at HQ could compare a flagship store in Sandton to an express store in Bloemfontein.
-3. **No product insight.** They knew which products sold a lot of units, but not which categories drove the most revenue or where category performance differed by region.
-
-The leadership team wanted a clean data model, repeatable SQL, and a self-service Power BI dashboard that would let them answer the [15 business questions](docs/business-questions.md) we identified up front.
+e [15 business questions](docs/business-questions.md) we identified up front.
 
 ---
 
