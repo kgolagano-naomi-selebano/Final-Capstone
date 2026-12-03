@@ -127,18 +127,18 @@ Left out
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%201%20Total%20.png?raw=true)
 
-**Rules out**: Sizwe Coffee sold less. 
+**Rules out**: Sizwe Coffee sold less. So this is not a shrinking-business story. Not lost sales dragging margin down.
 
-**Rules in**: It rules in either price/mix down, or cost per Rand up, or both.
+**Rules in**: It rules in either price/mix down, or cost per Rand up, or both.cWhen COGS outgrows revenue, margin has to fall. Mix shift (sold more of a low-margin product). Per-line margin decay (each product became less profitable). Discounting / price cuts.
 
 
 ##### 2.1) ➡️  By Channel:
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%202.png?raw=true)
 
-**Rules out**: Channel mix shift. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years, the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are indistinguishable. Channel-level pricing moves mirrored growth suggests no channel-specific price/promotion distortion. This rules out a material shift in channel revenue mix as the primary explanation for the margin deterioration.
+**Rules out**: Channel revenue mix shift: if the margin had fallen because Sizwe Coffee shifted sales from the high-margin channel to the low-margin channel, the output results would see: One channel's share go up, the other's go down, and the channels have different margins. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years; the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are almost the same.
 
-**Rules in**: A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product (assortment, pricing architecture, or sales incentives steering customers to bulk SKUs) rather than an accidental one-off win. The margin problem is portfolio strategy, not channel or customer luck. Both channels got more bulk-heavy at the same rate, which is why per-line margins stayed flat while the blended margin fell 1.7 points.
+**Rules in**: Something happening inside both channels. A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product. That means the cause is not between channels, it's within them. Something that affects both Wholesale and Subscription equally.That leaves only two possibilities: Product mix within each channel (both channels sold more Bulk Commercial) and or Per-product margin decay / discounting within each channel.
 
 ###### 3) ➡️ By product line
 
@@ -147,16 +147,18 @@ Left out
                                   Output
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.2%20.png?raw=true)
 
-**Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Broad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
-**Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop — essentially all of it.
+**Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Every product became less profitableBroad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
+
+**Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop, essentially all of it. Bulk Commercial is structurally low-margin, and its margin didn't get worse, more of it was sold. This is at product-line level. SKU-level mix within Bulk Commercial could still hide small price / cost shifts (e.g. selling more of the cheapest Bulk SKU within the line). They'd have to be tiny, because the line's overall margin held flat at 19.9%. If there was a big price cut inside Bulk Commercial, the line margin would have fallen. It didn't.
 
 ###### D ➡️ Data points you: Discounting
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%204.png?raw=true)
 
-**Rules im**: The fall is fully explained, with no residual (−1.69pp total splits exactly into −0.05pp discounting) + −1.64pp everything else. Nothing is left unexplained for mystery causes (cost inflation, FX, "something else").The pricing story is complete — discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
 **Rules Oout:** Discounting as a material cause (−0.05pp of 1.69). Definitively quantified, not just asserted
 The naive "costs outgrew revenue" framing — COGS growing +11.7% vs revenue +8.8% is the symptom; this query attributes the mechanism, so the write-up needn't stop at "costs went up". Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. 
+
+**Rules in**: The fall is fully explained, with no residual (−1.69pp total splits exactly into −0.05pp discounting) + −1.64pp everything else. Nothing is left unexplained for mystery causes (cost inflation, FX, "something else").The pricing story is complete — discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
 
 ###### E ➡️ Decomposition to non-analyst
 
@@ -206,11 +208,11 @@ The collection duration x
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%207.png?raw=true)
 
-###### R88.6M is still owed (67.4 days of sales). R25.9M of it is already overdue, almost all 1-30 days late, with R0 in 90+ days and 0 short settlements [REF 2]. It is collectable in full, but late. The late payment is Wholesale only. Wholesale pays in 84 days vs 60-day terms, 92% late. Subscription pays in 3.8 days, 0% late .Gross Margin says 33.0%. Cash Margin says 28.6%. The R21.3M gap is R16.0M Selling Costs (6220/6300/6310) + ~R5.3M Listing Fees that never reach COGS.Wholesale is doubly expensive: it is slower to pay and more expensive to sell. That is why the business grew on paper and ran short of money in the bank [REF: 3.4].
+In summary
+
+###### R88.6M is still owed (67.4 days of sales). R25.9M of it is already overdue, almost all 1-30 days late, with R0 in 90+ days and 0 short settlements. It is collectable in full, but late. The late payment is Wholesale only. Wholesale pays in 84 days vs 60-day terms, 92% late. Subscription pays in 3.8 days, 0% late .Gross Margin says 33.0%. Cash Margin says 28.6%. The R21.3M gap is R16.0M Selling Costs (6220/6300/6310) + ~R5.3M Listing Fees that never reach COGS. Wholesale is doubly expensive: it is slower to pay and more expensive to sell. That is why the business grew on paper and ran short of money in the bank].
 
 
-
-----
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
 Somewhere in this business there is a part that is economically much better than the rest, and the 
 management pack cannot see it because the measure it uses makes everything look the same. Find it. Then build the case for investing in it. 
