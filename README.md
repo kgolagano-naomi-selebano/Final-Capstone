@@ -149,8 +149,6 @@ Left out
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%202.2.png?raw=true)
 
-****Rules out:** Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. A separate bulk customer base — the bulk surge happened inside the same orders, same customers, same channels.
-**Rules in:** Substitution within existing transactions. The same customers, in the same number of orders, swapped regular product for bulk product: bulk units per order up 47%, other units down. That's trading down inside existing relationships, not new business. Bigger invoices, lower-quality contents. Bulk units carry ~R1,338 revenue per unit (vs much lower for regular lines), so replacing regular units with bulk inflates invoice value while delivering only ~19.9% margin: which is exactly how revenue grew 8.84% while margin fell 1.69 points. In short: the entire growth-and-margin story is now closed end-to-end. Same customers, same orders, same prices; the only thing that changed is what's in the basket, and the basket shifted to low-margin bulk.
 
 
 ###### 3) ➡️ By product line
@@ -163,12 +161,14 @@ Left out
 **Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Broad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
 **Rules in:** Mix shift, not rate decay. All the growth came from the lowest-margin line: Bulk Commercial grew +46% (R110.3M → R161.5M), lifting its share from 25.0% to 33.7% of revenue. Weighting ~8.6 points of revenue into a ~20%-margin line (vs 36–44% elsewhere) accounts for −1.68pp of the −1.69pp drop — essentially all of it.
 
-###### D ➡️ Data points you a
-
-**Rules out as well as what it rules in**:
-Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins. They don't road-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. Bulk Commercial increased its share of total revenue from 25.02% in FY2024 to 33.65% in FY2025. Bulk Commercial maintained a gross margin of approximately 19.9%, substantially below the other product lines. The other product lines maintained relatively stable margins, ranging from approximately 35.8% to 44.3%. This indicates that the deterioration in overall gross margin was primarily driven by a shift towards a lower-margin product line rather than a deterioration in the profitability of individual products.
+###### D ➡️ Data points you: Discounting
 
 
+
+
+
+****Rules out:** Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. A separate bulk customer base — the bulk surge happened inside the same orders, same customers, same channels.
+**Rules in:** Substitution within existing transactions. The same customers, in the same number of orders, swapped regular product for bulk product: bulk units per order up 47%, other units down. That's trading down inside existing relationships, not new business. Bigger invoices, lower-quality contents. Bulk units carry ~R1,338 revenue per unit (vs much lower for regular lines), so replacing regular units with bulk inflates invoice value while delivering only ~19.9% margin: which is exactly how revenue grew 8.84% while margin fell 1.69 points. In short: the entire growth-and-margin story is now closed end-to-end. Same customers, same orders, same prices; the only thing that changed is what's in the basket, and the basket shifted to low-margin bulk.
 
 
 Decomposition to a non-analyst: here is the 1.7 points and each factor contributed.
