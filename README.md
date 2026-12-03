@@ -155,10 +155,9 @@ Left out
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%204.png?raw=true)
 
-**Rules Oout:** Discounting as a material cause (−0.05pp of 1.69). Definitively quantified, not just asserted
-The naive "costs outgrew revenue" framing — COGS growing +11.7% vs revenue +8.8% is the symptom; this query attributes the mechanism, so the write-up needn't stop at "costs went up". Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. Price increases as the growth driver: invoices got 8.8% bigger while containing fewer total units, and unit prices were flat. Revenue didn't grow by charging more. Volume growth in the core portfolio: non-bulk units per order declined ~4%. 
+**Rules Oout:** Discounting is ruled out as a main cause for the decline (−0.05pp of 1.69). Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. If discounting had been the driver, you'd need to see discount % jump by 1-2pp, not 0.08pp. And you'd have seen it in the product-line cell too (line margins would have compressed) they didn't.
 
-**Rules in**: The fall is fully explained, with no residual (−1.69pp total splits exactly into −0.05pp discounting) + −1.64pp everything else. Nothing is left unexplained for mystery causes (cost inflation, FX, "something else").The pricing story is complete — discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
+**Rules in**: Product / mix effect: -1.64ppThat's 97% of the fall, in this decomposition. It lines up almost exactly with your other decomposition:Earlier mix/rate decomposition: Mix -1.6845pp, Rate -0.0021ppThis discount decomposition: Discount -0.05pp, Mix -1.64ppTwo different methods, same answer. That's very strong for the write-up.It also reframes your first cell: "COGS grew +11.66% vs revenue +8.84%" is the symptom, not the mechanism. Sizwe Coffee sold a different, lower-margin basket of products. Discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
 
 ###### E ➡️ Decomposition to non-analyst
 
