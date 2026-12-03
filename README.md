@@ -1,24 +1,30 @@
-# Final-Capstone
+## 🧠 Project Name: Sizwe Coffee (Pty) Ltd ➡️Revenue AnalyticsFinal-Capstone
 Capstone Project showcasing my end-to-end skills
 # 📊 Data Analytics Portfolio
 
 Project Workflow: Data ➡️ Data Cleaning & Preparation using SQL ➡️ EDR Diagram ➡️ Findings ➡️ Power BI Dashboard
 
----
-## 🧠 Project Name: Sizwe Coffee (Pty) Ltd ➡️Revenue Analytics
+## 📌 Table of contents
 
----
-## 🗺️ Overview
+- [Project overview](#-project-overview)
+- [Tools & skills used](#-tools--skills-used)
+- [How the tables connect](#-how-the-tables-connect)
+- [Skills demonstrated](#-skills-demonstrated)
+- [How to run](#-how-to-run)
+- [Key insights](#-key-insights)
+- [References](#-references)
+- [About me](#-about-me)
+
+## 🎯 Project Overview
+
+Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied [Five Phases For Capstone file](Five-Phases-For-Capstone-file).
 
 Find out what is happening to this business, then say where the next five million should go.
+
 # [Phase 1 - Understand the business](Phase-1-Understand-the-business)
 # [Phase 2 - Diagnose the margin](Phase-2-Diagnose-the-margin)
 # [Phase 3 - Follow the cash](Phase-3-Follow-the-cash) 
 # [Phase 4 - Build the venture case](Phase-4-Build-the-venture-case)
-
-## 🎯 The problem
-
-Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied [Five Phases For Capstone file](Five-Phases-For-Capstone-file).
 
 #### 📌 Hyphothesis Tested aimed at answering the question of what happened
 
