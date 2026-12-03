@@ -18,13 +18,12 @@ Find out what is happening to this business, then say where the next five millio
 
 ## 🎯 The problem
 
-Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied (REF: Five Phases For Capstone file].
+Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied [Five Phases For Capstone file](Five-Phases-For-Capstone-file).
 
 #### 📌 Hyphothesis Tested aimed at answering the question of what happened
 
 - Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
 - Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
-
 
 ## 💻 Tools & skills used
 
@@ -115,15 +114,11 @@ Left out
 
 ## Data Files
 
-[Sales](Sales)
-
-[Receivables](Receivables)
-
-[CommercialCosts](CommercialCosts)
-
-[Finance](Finance)
-
-[Supply](Supply)
+➡️ [Sales](Sales)
+➡️ [Receivables](Receivables)
+➡️ [CommercialCosts](CommercialCosts)
+➡️ [Finance](Finance)
+➡️[Supply](Supply)
 
 ------
 ## 🎯 Phase 2 - Diagnose the margin: Gross margin fell 1.7 points on growing revenue. 
@@ -144,12 +139,6 @@ Left out
 **Rules out**: Channel mix shift. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years, the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are indistinguishable. Channel-level pricing moves mirrored growth suggests no channel-specific price/promotion distortion. This rules out a material shift in channel revenue mix as the primary explanation for the margin deterioration.
 
 **Rules in**: A company-wide product-mix shift. Bulk Commercial's share rose almost identically inside both channels. Subscription 25.19% → 34.01%, Wholesale 24.95% → 33.49%. That pattern is systemic, not circumstantial: it looks like a deliberate, company-wide push into low-margin bulk product (assortment, pricing architecture, or sales incentives steering customers to bulk SKUs) rather than an accidental one-off win. The margin problem is portfolio strategy, not channel or customer luck. Both channels got more bulk-heavy at the same rate, which is why per-line margins stayed flat while the blended margin fell 1.7 points.
-
-##### 2.2) ➡️ By Channel Dicount:
-
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%202.2.png?raw=true)
-
-
 
 ###### 3) ➡️ By product line
 
