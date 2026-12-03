@@ -169,9 +169,9 @@ Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose fro
 
 | Factor                            | Contribution to -1.7 points     |     In plain English      | 
 |  ---------------------------|--------------------- |------------------------------------------------- |
-| Sizwe Coffee gave bigger discounts. | −1.64pp (~97%) | No, not many discounts, went from 5.76% to 5.84% of the sales price. |
-| Coffee beans or costs got more expensive. | −0.05pp (~3%) | Sizwe Coffee did not buy, cost: R0.36M of the R8.10M gross profit foregone. |
-| Input cost effect [beans / COGS per Rand up]. | 0.00pp (~0%) | No, all five lines' own margins held within ±0.22pp, coffee beans/unit costs didn't outpace prices anywhere. The blended COGS-per-Rand did rise (65.31% → 67.00%),but purely as an echo of the mix shift, not cost inflation. | 
+| Sizwe Coffee gave bigger discounts. | -0.05 points) | No, not many discounts, went from 5.76% to 5.84% of the sales price. |
+| Did each coffee get less profitable on its own?  | ∼0.01 points |Also almost nothing. Capsules, House Blend, Single Origin, Bulk - every single one made almost exactly the same profit per R1 as last year. Bulk was still 19.9%. |
+| Did we just sell more of the cheap coffee? | -1.64 points | Yes. This is almost the whole fall.Bulk Commercial went from 25% of what you sell to 34% of what you sell. And Bulk only makes 20% profit, while the others make 36% to 44%. | 
 
 ----
 ## 🎯 Phase 3 - Follow the cash
