@@ -180,7 +180,7 @@ Revenue grew and the business still ran short of money. Explain that. Look at wh
 
 ##### 3.1) ➡️ Cash is sitting in debtors at year end:
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%201.png?raw=true)
 
 For FY25, Customers owe Sizwe Coffee R88.6 million at year-end, and R25.9 million of that is already late.
 
