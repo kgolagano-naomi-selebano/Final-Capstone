@@ -192,12 +192,11 @@ For FY25, Customers owe Sizwe Coffee R88.6 million at year-end, and R25.9 millio
 
 ##### 3.2) ➡️ Collection duration:
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%202.png?raw=true)
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%204.png?raw=true)
 
-"Average collection time for paid invoices rose 31.5 to 49.6 days. DSO rose further to 67.4 days because it also includes the R25.9m still unpaid at year-end."
-
+Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25). 
 ##### 3.3) ➡️ What changed to cause this: Payment Terms:
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%205.png?raw=true
