@@ -202,12 +202,23 @@ Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25).
 
 Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
 
+## Cause of change
 
-##### Hidden costs of selling
+1) More sales went to the slow Channel: Wholesale, so more cash got stuck. Nothing changed in Subscription as it still pays fast. What changed is Sizwe Coffee became more dependent on the customers who pay late and deduct fees. That is the cause: 
+
+2) Debtors exploded from R10.6m to R88.6m because Sizwe was selling more on credit, to bigger customers, on longer terms, without tightening credit control
+
+## Cash sitting in the debtors book at year end quantified
+
+![image](
+
+## Costs of selling to a customer tha never reach COGS and are invisible to gross margin
 
 **Sizwe_listing_fees:** Fees charged for listing products with customers
 
 **Sizwe_trade_promotions:** Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually
+
+
     
 ##### 3.4) ➡️ Caused this change: Listing fees
 
