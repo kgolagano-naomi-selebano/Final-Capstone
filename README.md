@@ -202,16 +202,19 @@ Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25).
 
 Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
 
-##### 3.3) ➡️ What changed to cause this: Payment Terms:
+##### 3.3) ➡️ Caused this change
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%205.png?raw=true
+                            3.3.1) Listing fees
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%206.png?raw=true)
+![image]
+
+                            3.3.2) Promotion costs
+                          
+![image]
 
 
-##### 3.4) ➡️ Listing Fees:
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/%20C%20Query%207.png?raw=true)
+
 
 In summary
 
