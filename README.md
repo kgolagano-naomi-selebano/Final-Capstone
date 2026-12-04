@@ -230,24 +230,23 @@ In addition to listing fees, Sizwe Coffee spent R6,479,178 on 338 promotions in 
 
 ##### ➡️ Channel/s carrying listing fees
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%207.png?raw=true)
 
 All listing fees are by Wholesale Channel, split almost equally between Grocery Chain (R7,374,000) and Hotel Group (R7,239,000) over the two years, while the Subscription Channel bears none of this cost. Wholesale Channel looks big in sales, but it carries all the hidden costs.
 
 
+##### ➡️ Channel/s carrying promotional costs
 
-In summary
-
-
+![image](
 
 
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
-Somewhere in this business there is a part that is economically much better than the rest, and the 
-management pack cannot see it because the measure it uses makes everything look the same. Find it. Then build the case for investing in it. 
+
+Somewhere in this business there is a part that is economically much better than the rest, and the management pack cannot see it because the measure it uses makes everything look the same. Find it. Then build the case for investing in it. 
+
 Your case must include: 
 
-###### The comparison. Set the candidate part of the business against the rest on more than gross margin. 
-Margin alone is what got Sizwe here. Think about what a rand of revenue in each part actually costs to win, to service and to finance, and construct a measure that captures it. State your measure, justify it, and show the working. 
+###### The comparison. Part of business against the rest on more than gross margin. 
 
 ###### The size of the prize.
 What is it worth to shift revenue from one part of the business to the other? Model it. State your assumptions as explicit numbers and show the arithmetic - assumptions you cannot see are assumptions nobody can challenge. 
@@ -266,68 +265,6 @@ What should Nomsa do with the five million rand, in concrete terms, and what ret
 ## 🔍 Key findings
 
 ----
-
-1. **Revenue Decline Is Unique to Western Cape (Hypothesis 1 - Incorrect)**: The initial hypothesis that revenue dropped across all provinces was disproven. Revenue only declined in Western Cape by 5.79%, while all other provinces saw revenue increases year-over-year. This confirms that problem is within Western Cape and not shared across provinces.
-
-2. **Transaction Count Drop Is the Primary Driver of Revenue change (Hypothesis 2 - Correct)**: The Western Cape revenue decline is directly linked to a 6.29% drop in transaction count. Customers in 2025 are buying less products than in 2024. However, it was observed that this decline is concentrated in just 6 stores (S011, S003, S012, S007, S002, and S010), with Store S010 experiencing the steepest decline at 26.13% in transactions and 25.24% in revenue.
-
-3. **Customer Loyalty Tiers contributed in the Revenue Decline (Hypothesis 3 - Correct)**: All three loyalty tiers (Bronze, Silver, Gold) experienced transaction and revenue declines in Western Cape, making it the epicenter of customer churn. The Silver tier was hit hardest, losing 145 (14.46%) transactions and suffering a 10.46% revenue drop in Western Cape alone. Total transaction losses across all tiers in Western Cape amounted to 241 customers (90 Bronze + 145 Silver + 6 Gold). While Western Cape generates higher revenue and transactions counts, in comparison to other provinces, it had the highest revenue drop between 2024 and 2025
-
-4. **Average Transaction Value Shows Mixed Impact**: While several Western Cape stores (S002, S007, S011, S012, S009, S005) saw a decline in average transaction spend - suggesting customers are buying cheaper products or spending less per visit - this was not the case for all stores. For example, Store S003 experienced a 10.66% revenue decline despite a 12.25% increase in average transaction value. This shows that average transaction value alone does not fully influence the revenue change; the drop in transaction volume remains the dominant factor.
-
-5. **Promo Discount Analysis – "Buy 2 Get 1 Free on Iwisa" Was Effective**: The Power Promo run in April 2025 worked and revenue increased by R 7,045.44 and the average basket value rose by R 75.76. The promotion also increased Transaction count which means customers are spending more per visit during the promotional period.
-
-8. **Product Category Effect**: The Groceries category remains the top revenue contributor (R 495,829.88 in 2024 → R 512,113.53 in 2025), but the Apparel category showed the most revenue growth at 14.22% YOY. Within Western Cape specifically, the Beverages subcategory generates the highest revenue compared to other categories and subcategories. This highlights an opportunity to leverage high-growth categories like Apparel and strong performers like Beverages to drive recovery strategies.
-
-The findings are indepth explained in the [`Findings.md`](https://github.com/mishsonjica-hash/Amanda-Sonjica/blob/main/Findings.md)
-
----
-
-## 🔍 Recommendations and Conclusion
-
-----
-
-- Since the Iwisa promotion in April 2025 proved effective, I would recommend that you replicate or create more promotional campaign targeting the underperforming stores in Western Cape.
-- Since Transaction count directly affects the revenue growth, I would recommend that you create a monitoring system in Western Cape that targets transactions made per month to keep track of Revenue.
-- Since the issue in Western Cape only affects a select few stores, the team must drive store-level initiatives that are aimed at increasing revenue. This includes internal investigation of operational issues of the affected stores.
-- Given that the customer tier with reduced revenue amount is Silver tier, I would recommend creating more promos that include points in for Silver tier with the
--
--
--
-- aim to win the customers lost back.
-
-
-# Nova Retail Group — Sales Analytics
-
-End-to-end retail analytics project: ERD design → SQL data warehouse → Power BI dashboards. Built for a fictional South African retail group to track revenue, product performance, and store operations across 10 stores in 5 provinces.
-
-![Executive Dashboard](images/dashboard_executive.png)
-
----
-
-## 📌 Table of contents
-
-- [The problem](#-the-problem)
-- [What I built](#-what-i-built)
-- [Tools & skills used](#-tools--skills-used)
-- [The dataset](#-the-dataset)
-- [Data quality issues](#-data-quality-issues)
-- [How to run this project](#-how-to-run-this-project)
-- [Project structure](#-project-structure)
-- [Data model](#-data-model)
-- [Dashboards](#-dashboards)
-- [Key findings](#-key-findings)
-- [What I learned](#-what-i-learned)
-- [References](#-references)
-- [About me](#-about-me)
-
----
-
-## 🎯 The problem
-
-e [15 business questions](docs/business-questions.md) we identified up front.
-
----
 
 ## 🛠️ What I built
 
