@@ -202,13 +202,13 @@ Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25).
 
 Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
 
-## Cause of change
+##### ➡️  Cause of change
 
 1) More sales went to the slow Channel: Wholesale, so more cash got stuck. Nothing changed in Subscription as it still pays fast. What changed is Sizwe Coffee became more dependent on the customers who pay late and deduct fees. That is the cause: 
 
 2) Debtors exploded from R10.6m to R88.6m because Sizwe was selling more on credit, to bigger customers, on longer terms, without tightening credit control
 
-## Cash sitting in the debtors book at year end quantified
+##### ➡️ Cash sitting in the debtors book at year end quantified
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%204.png?raw=true)
 
@@ -216,35 +216,29 @@ FY2024: Total debtors ~R10.6m, of which R5.1m was already overdue FY2025: Total 
 
 ## Costs of selling to a customer that never reach COGS and are invisible to gross margin
 
-**Sizwe_listing_fees:** Fees charged for listing products with customers
+#####  ➡️ Sizwe_listing_fees: Fees charged for listing products with customers
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%205.png?raw=true)
 
 Listing fees went down slightly in FY2025, from R7,405,500 to R7,207,500, which is R198,000 less than FY24. However, this small decrease does not mean the problem is gone, because Sizwe Coffee still lost over R7.2 million to listing fees. 
 
-**Sizwe_trade_promotions:** Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually
+##### ➡️ Sizwe_trade_promotions: Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually.
+
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%206.png?raw=true)
+
+In addition to listing fees, Sizwe Coffee spent R6,479,178 on 338 promotions in FY2024 and R5,733,763 on 302 promotions in FY2025. Together, listing fees and promotions totalled R13.9 million in FY2024 and R12.9 million in FY2025. These are real costs of selling to Wholesale that do not appear in cost of sales, so gross margin looks better than the cash Sizwe Coffee actually keeps.
+
+##### ➡️ Channel/s carrying listing fees
 
 ![image](
-https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%204.png?raw=true
 
-
-
-    
-##### 3.4) ➡️ Caused this change: Listing fees
-
-![image](
-
-##### 3.5) ➡️ Caused this change:Promotion costs
-                          
-![image](
-
-
+All listing fees are by Wholesale Channel, split almost equally between Grocery Chain (R7,374,000) and Hotel Group (R7,239,000) over the two years, while the Subscription Channel bears none of this cost. Wholesale Channel looks big in sales, but it carries all the hidden costs.
 
 
 
 In summary
 
-###### R88.6M is still owed (67.4 days of sales). R25.9M of it is already overdue, almost all 1-30 days late, with R0 in 90+ days and 0 short settlements. It is collectable in full, but late. The late payment is Wholesale only. Wholesale pays in 84 days vs 60-day terms, 92% late. Subscription pays in 3.8 days, 0% late .Gross Margin says 33.0%. Cash Margin says 28.6%. The R21.3M gap is R16.0M Selling Costs (6220/6300/6310) + ~R5.3M Listing Fees that never reach COGS. Wholesale is doubly expensive: it is slower to pay and more expensive to sell. That is why the business grew on paper and ran short of money in the bank].
+
 
 
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
