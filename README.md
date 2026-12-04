@@ -218,13 +218,15 @@ FY2024: Total debtors ~R10.6m, of which R5.1m was already overdue FY2025: Total 
 
 **Sizwe_listing_fees:** Fees charged for listing products with customers
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query.png?raw=true)
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%203.png?raw=true)
 
 Listing fees went down slightly in FY2025, from R7,405,500 to R7,207,500, which is R198,000 less than FY24. However, this small decrease does not mean the problem is gone, because Sizwe Coffee still lost over R7.2 million to listing fees. 
 
 **Sizwe_trade_promotions:** Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually
 
 ![image](
+https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%204.png?raw=true
+
 
 
     
