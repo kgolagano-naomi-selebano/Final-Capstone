@@ -202,6 +202,13 @@ Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25).
 
 Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
 
+
+##### Hidden costs of selling
+
+**Sizwe_listing_fees:** Fees charged for listing products with customers
+
+**Sizwe_trade_promotions:** Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually
+    
 ##### 3.4) ➡️ Caused this change: Listing fees
 
 ![image](
