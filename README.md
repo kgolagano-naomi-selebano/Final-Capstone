@@ -237,7 +237,7 @@ All listing fees are by Wholesale Channel, split almost equally between Grocery 
 
 ##### ➡️ Channel/s carrying promotional costs
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%208.png?raw=true)
 
 
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
