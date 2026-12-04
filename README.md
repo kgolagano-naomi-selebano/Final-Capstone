@@ -210,11 +210,15 @@ Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices 
 
 ## Cash sitting in the debtors book at year end quantified
 
-![image](
+![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%204.png?raw=true)
 
-## Costs of selling to a customer tha never reach COGS and are invisible to gross margin
+FY2024: Total debtors ~R10.6m, of which R5.1m was already overdue FY2025: Total debtors R88.6m, of which R25.9m was already overdue. So in one year, the amount customers owe Sizwe Coffee grew about 8x, and the late part grew 5x. Sizwe Coffee sold a lot more, but it didn't collect it. R88.6m is sitting in the debtors' book at 30 June 2025 instead of in the bank, and R25.9m of that is already late.
+
+## Costs of selling to a customer that never reach COGS and are invisible to gross margin
 
 **Sizwe_listing_fees:** Fees charged for listing products with customers
+
+
 
 **Sizwe_trade_promotions:** Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually
 
