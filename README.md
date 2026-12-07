@@ -259,7 +259,9 @@ Why this measure is better: Gross margin only measures product cost. It hides wh
 The data for FY2024 to FY2025
 
 **Cost to Win:** Wholesale carried 100% of it. 640 promotions costing R12,212,942 over 2 years. Subscription had 800 customers, 0 promotions, R0 cost.
+
 **Cost to Finance:** Debtors increased from FY2024 to FY2025. Customers are paying more slowly. DSO = (Debtors / Revenue) x 365 increased. Sizwe must borrow or use overdraft to wait for Wholesale cash. Subscription is paid fast / upfront, so finance cost is near zero.
+
 **Result:** Even if gross margin is the same, Wholesale Cash Profit per R1 is much lower than Subscription Cash Profit per R1. Wholesale looks profitable on paper, but after promotions, listing fees and finance cost, it keeps very little cash.
 
 ###### The size of the prize.
