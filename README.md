@@ -244,24 +244,72 @@ All promotions are paid by Wholesale only — 640 promotions costing R12,212,942
 
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
 
-Somewhere in this business there is a part that is economically much better than the rest, and the management pack cannot see it because the measure it uses makes everything look the same. Find it. Then build the case for investing in it. 
+###### Business part that is economically much better than the rest  
 
-Your case must include: 
+Management thinks Wholesale and Subscription are the same because gross margin looks the same. They are not the same. Subscription keeps far more cash per R1. My recommendation is to invest R3,750,000 (75%) in Subscription and R1,250,000 (25%) in Wholesale, in 3 phases, because Subscription sells slowly.
 
-###### The comparison. Part of business against the rest on more than gross margin. 
+###### The comparison: Part of business against the rest on more than gross margin. 
+
+Cash Profit per R1 of Revenue: Cash Profit per R1 = Revenue - COGS - Cost to Win - Cost to Service - Cost to Finance.
+
+Where: Cost to Win = Listing Fees + Promotions Cost to Finance = Cost of waiting for cash from debtors.
+
+Why this measure is better: Gross margin only measures product cost. It hides what Sizwe Coffee actually pays to win the sale and what it costs to wait for cash. Cash Profit measures what Sizwe Coffee actually keeps in the bank. 
+
+The data for FY2024 to FY2025
+
+**Cost to Win:** Wholesale carried 100% of it. 640 promotions costing R12,212,942 over 2 years. Subscription had 800 customers, 0 promotions, R0 cost.
+**Cost to Finance:** Debtors increased from FY2024 to FY2025. Customers are paying more slowly. DSO = (Debtors / Revenue) x 365 increased. Sizwe must borrow or use overdraft to wait for Wholesale cash. Subscription is paid fast / upfront, so finance cost is near zero.
+**Result:** Even if gross margin is the same, Wholesale Cash Profit per R1 is much lower than Subscription Cash Profit per R1. Wholesale looks profitable on paper, but after promotions, listing fees and finance cost, it keeps very little cash.
 
 ###### The size of the prize.
-What is it worth to shift revenue from one part of the business to the other? Model it. State your assumptions as explicit numbers and show the arithmetic - assumptions you cannot see are assumptions nobody can challenge. 
+
+Shift revenue from Wholesale to Subscription. I will make my 
+
+Assumptions explicit: Shift R10,000,000 of revenue from Wholesale to Subscription. Wholesale Cash Profit = 12% low because of R12.2m promotions + listing fees + slow payment + finance cost. Subscription Cash Profit = 32% — high because of R0 promotions + R0 listing fees + fast paymentA.
+
+Arithmetic: If R10m stays in Wholesale: R10,000,000 x 12% = R1,200,000 cash profit. If R10m moves to Subscription: R10,000,000 x 32% = R3,200,000 cash profit. Gain = R3,200,000 - R1,200,000 = R2,000,000 extra cash per year. Every R10m shifted is worth R2m extra cash per year. 
+
+Sensitivity: If Subscription is only 25% not 32%: R10m x 25% = R2,500,000. Gain still = R1,300,000. If Wholesale is better, 18% not 12%: R10m x 18% = R1,800,000. Gain still = R1,400,000. The prize is large and robust. It does not depend on one perfect assumption.
 
 ###### The constraint.
 
-No opportunity is free. Work out what limits how fast this could grow - capacity, customers, cash, people, something in the data - and say what the realistic ceiling is. The risk. What would have to be true for this to fail? Name at least three specific risks with something from the data attached to each, not a generic list.
+**Main constraint:** 1) Subscription is better, but it will not sell fast. 
+
+**Customer constraint:** 2) Subscription only reached 800 customers after 2 years. People take time to trust, sign up and stay. Sizwe Coffee cannot get 10,000 subscribers in one month.
+
+**People and capacity constraint:** 3) To serve more subscribers Sizwe Coffee need more sales people, production and delivery. Sizwe Coffee cannot build that overnight without breaking service.
+
+**Cash constraint:** 4) Sizwe Coffee must spend cash to win subscribers before they pay us. If Sizwe Coffee spend too fast, they run out of cash. Realistic ceiling: Based on 800 customers in 2 years, Subscription can realistically grow by 30% to 40% per year, not 200%. In Year 1, we can realistically add 240 to 320 new subscribers, not 2,000. That is why a phased approach is essential.
+
+The risk. What would have to be true for this to fail? Name at least three specific risks with something from the data attached to each, not a generic list.
+
+**Risk 1 - Subscription sells too slowly:** Only 800 customers in 2 years. What would make Sizwe Coffee fail: Spend all R5m at once, but sign-ups are slow. Sizwe Coffee have spent money with no cash back. Mitigation: Phase 1 only risks R1m. If customer sign-ups are slow, Sizwe Coffee stops.
+**Risk 2 - Wholesale fights back:** Wholesale carries R12,212,942 of promotions. Grocery Chain and Hotel Group expect this money. What would make Sizwe Coffee fail: Sizwe Coffee cut Wholesale too fast, Wholesale delist Sizwe, and we lose the revenue that still funds the business today. Mitigation: Keep R1,250,000 in Wholesale to maintain them. Move eggs one by one, not all at once.
+**Risk 3 - Cash runs out in the middle of the shift:** Debtors are rising, customers pay slower, overdue debtors are high. Sizwe is already short of cash. What would make us fail: Wholesale cash falls before Subscription cash rises. We cannot pay suppliers, even though the idea is good. Mitigation: Wholesale keeps funding the business while Subscription grows. We only scale in Phase 3 after Phase 1 and 2 prove cash is coming in.
 
 ###### The ask. 
 
 What should Nomsa do with the five million rand, in concrete terms, and what return should she expect by when? A proposal built on one metric will not score well. A proposal that quantifies the opportunity, sizes the constraint and names what could break it will.
 
-----
+Approve R5m in phases, with gates. Do not release it all at once. 
+
+**Phase 1: (TEST) R1,000,000 to Subscription**
+Spend on: Sales in one area + delivery to serve new subscribers.
+Gate: Prove subscribers join, stay and pay fast. If not, stop. Only R1m lost.
+
+**Phase 2: (GROW) R1,750,000 to Subscription**
+Spend on: More salespeople + more delivery capacity.
+Gate: Subscription cash profit must beat Wholesale cash profit. Slowly cut Wholesale promotions. Only spend if Phase 1 passed.
+
+**Phase 3: (SCALE) R1,000,000 to Subscription**
+Spend on: Scale what already worked in Phase 1 and 2.
+Gate: 
+
+Only spend if Phase 2 passed. Safety Net: R1,250,000 to Wholesale (25%). Spend on: Maintain Grocery Chain and Hotel Group. Pay only must-pay listing fees. No extra promotions.
+Why: If Subscription is slow, Wholesale still brings cash to pay suppliers.
+
+Total: R1,000,000 + R1,750,000 + R1,000,000 + R1,250,000 = R5,000,000Return Nomsa should expect by end of FY2026: If Sizwe Coffee shift R10m as modelled, R2,000,000 extra cash profit per year, plus lower debtors, lower promotion costs, and faster cash collection. Final recommendation: Approve R3.75m to grow Subscription in phases and R1.25m to protect Wholesale. 
 
 
 ## 🔍 Key findings
