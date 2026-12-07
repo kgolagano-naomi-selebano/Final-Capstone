@@ -92,31 +92,32 @@ Every issue is documented in [`docs/data-quality.md`](docs/data-quality.md) with
 
 Tables used
 
-| File | Rows | Description |
-| ----------------------- | ------- | ---------------------------------------------------- |
-| `gl_transactions.csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
-| `chart_of_accounts.csv` | ar_ledger |
-| `cost_centres.csv` | listing_fees · trade_promotions  |
-| `ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
-| `customers.csv` |Every till receipt issued in the period |
+| No | File | Rows | Description |
+| ----|------------------- | ------- | ---------------------------------------------------- |
+| 1 | `Sales_orders.csv` | 48,144 | 
+| 2 | `Sales_lines.csv` | 168,172 |   |
+| 3 | `Products.csv` | 23 | |
+| 4 |`gl_transactions.csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
+| 5 |`chart_of_accounts.csv` | ar_ledger |
+| 6 |`cost_centres.csv` | listing_fees · trade_promotions  |
+| 7 |`ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
+| 8 |`customers.csv` |Every till receipt issued in the period |
+| 9 | `Trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
 
 
 Left out
 
 | No | File | Row Count | Reason: Why tables left out |
 |  ---------- | ------------------|----- | ---------------------------------------------------- |
-| 1 | `Sales_orders.csv` | 48,144 | ar_ledger already gives you invoiced revenue|
-| 2 | `Sales_lines.csv` | 168,172 |  it is line-level detail. You need invoice-level for DSO. |
-| 3 | `Products.csv` | 23 |the question is not which product sold. The question is which channel sold. |
-| 4 | `Reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
-| 5 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
-| 6 | `Trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
-| 7 | `Budget.csv` | 792 | Brief asks what happened, not how you did against budget.|
-| 8 | `Ap_invoices.csv` | 1,720 | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
-| 9 | `Ap_payments.csv` | 1,742 | Supplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
-| 10| `Vendors.csv` | 74 | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
-| 11| `purchase_orders.csv` | 326 | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
-| 11| `stock_on_hand .csv` | 1,104 | Stock movement is already inside True COGS in the GL|
+
+| 1 | `Reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
+| 2 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
+| 3 | `Budget.csv` | 792 | Brief asks what happened, not how you did against budget.|
+| 4 | `Ap_invoices.csv` | 1,720 | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
+| 5 | `Ap_payments.csv` | 1,742 | Supplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
+| 6 | `Vendors.csv` | 74 | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
+| 7 | `purchase_orders.csv` | 326 | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
+| 8 | `stock_on_hand .csv` | 1,104 | Stock movement is already inside True COGS in the GL|
 
 ## Data Files
 
