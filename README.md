@@ -239,6 +239,8 @@ All listing fees are by Wholesale Channel, split almost equally between Grocery 
 
 ![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%203/C%20Query%208.png?raw=true)
 
+All promotions are paid by Wholesale only — 640 promotions costing R12,212,942 over the two years. Subscription had 800 customers but 0 promotions and R0 cost.
+
 
 ## 🎯 Phase 4 - Build the venture case (30 marks) 
 
