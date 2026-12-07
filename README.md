@@ -294,12 +294,14 @@ Assumptions explicit: Shift R10,000,000 of revenue from Wholesale to Subscriptio
 The risk. What would have to be true for this to fail? Name at least three specific risks with something from the data attached to each, not a generic list.
 
 **Risk 1 - Subscription sells too slowly:** Only 800 customers in 2 years. What would make Sizwe Coffee fail: Spend all R5m at once, but sign-ups are slow. Sizwe Coffee have spent money with no cash back. Mitigation: Phase 1 only risks R1m. If customer sign-ups are slow, Sizwe Coffee stops.
+
 **Risk 2 - Wholesale fights back:** Wholesale carries R12,212,942 of promotions. Grocery Chain and Hotel Group expect this money. What would make Sizwe Coffee fail: Sizwe Coffee cut Wholesale too fast, Wholesale delist Sizwe, and we lose the revenue that still funds the business today. Mitigation: Keep R1,250,000 in Wholesale to maintain them. Move eggs one by one, not all at once.
+
 **Risk 3 - Cash runs out in the middle of the shift:** Debtors are rising, customers pay slower, overdue debtors are high. Sizwe is already short of cash. What would make us fail: Wholesale cash falls before Subscription cash rises. We cannot pay suppliers, even though the idea is good. Mitigation: Wholesale keeps funding the business while Subscription grows. We only scale in Phase 3 after Phase 1 and 2 prove cash is coming in.
 
 ###### The ask. 
 
-What should Nomsa do with the five million rand, in concrete terms, and what return should she expect by when? A proposal built on one metric will not score well. A proposal that quantifies the opportunity, sizes the constraint and names what could break it will.
+Proposal: What should Nomsa do with the five million rand, in concrete terms, and what return should she expect by when. A proposal that quantifies the opportunity, sizes the constraint and names what could break it.
 
 Approve R5m in phases, with gates. Do not release it all at once. 
 
