@@ -268,13 +268,13 @@ The data for FY2024 to FY2025
 
 Shift revenue from Wholesale to Subscription.
 
-Assumptions explicit: Shift R10,000,000 of revenue from Wholesale to Subscription. Wholesale Cash Profit = 12% low because of R12.2m promotions + listing fees + slow payment + finance cost. Subscription Cash Profit = 32% high because of R0 promotions + R0 listing fees + fast payment.
+Assumptions explicit: Shift R10 000 000 of revenue from Wholesale to Subscription. Wholesale Cash Profit = 12% low because of R12.2m promotions + listing fees + slow payment + finance cost. Subscription Cash Profit = 32% high because of R0 promotions + R0 listing fees + fast payment.
 
 |     Revenue           |     Wholesale    |    Subscription     | 
 |  ---------------------------|--------------------- |------------------------------------------------- |
-|   Revenue Shifted   | R10 000 000 | R10 000 00 |
+|   Revenue Shifted   | R10 000 000 | R10 000 000 |
 |   Cash Proft %   | 12% | 32% |
-|   Cash Profit   | R1 200 000 | R3 200 00 |
+|   Cash Profit   | R1 200 000 | R3 200 000 |
 
 **Arithmetic:** If R10m stays in Wholesale: R10,000,000 x 12% = R1,200,000 cash profit. If R10m moves to Subscription: R10,000,000 x 32% = R3,200,000 cash profit. Gain = R3,200,000 - R1,200,000 = R2,000,000 extra cash per year. Every R10m shifted is worth R2m extra cash per year. 
 
