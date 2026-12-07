@@ -264,13 +264,20 @@ The data for FY2024 to FY2025
 
 ###### The size of the prize.
 
-Shift revenue from Wholesale to Subscription. I will make my 
+Shift revenue from Wholesale to Subscription.
 
-Assumptions explicit: Shift R10,000,000 of revenue from Wholesale to Subscription. Wholesale Cash Profit = 12% low because of R12.2m promotions + listing fees + slow payment + finance cost. Subscription Cash Profit = 32% — high because of R0 promotions + R0 listing fees + fast paymentA.
+Assumptions explicit: Shift R10,000,000 of revenue from Wholesale to Subscription. Wholesale Cash Profit = 12% low because of R12.2m promotions + listing fees + slow payment + finance cost. Subscription Cash Profit = 32% high because of R0 promotions + R0 listing fees + fast payment.
 
-Arithmetic: If R10m stays in Wholesale: R10,000,000 x 12% = R1,200,000 cash profit. If R10m moves to Subscription: R10,000,000 x 32% = R3,200,000 cash profit. Gain = R3,200,000 - R1,200,000 = R2,000,000 extra cash per year. Every R10m shifted is worth R2m extra cash per year. 
+|     Revenue           |     Wholesale    |    Subscription     | 
+|  ---------------------------|--------------------- |------------------------------------------------- |
+|   Revenue Shifted   | R10 000 000 | R10 000 00 |
+|   Cash Proft %   | 12% | 32% |
+|   Cash Profit   | R1 200 000 | R3 200 00 |
 
-Sensitivity: If Subscription is only 25% not 32%: R10m x 25% = R2,500,000. Gain still = R1,300,000. If Wholesale is better, 18% not 12%: R10m x 18% = R1,800,000. Gain still = R1,400,000. The prize is large and robust. It does not depend on one perfect assumption.
+**Arithmetic:** If R10m stays in Wholesale: R10,000,000 x 12% = R1,200,000 cash profit. If R10m moves to Subscription: R10,000,000 x 32% = R3,200,000 cash profit. Gain = R3,200,000 - R1,200,000 = R2,000,000 extra cash per year. Every R10m shifted is worth R2m extra cash per year. 
+
+
+**Sensitivity:** If Subscription is only 25% not 32%: R10m x 25% = R2,500,000. Gain still = R1,300,000. If Wholesale is better, 18% not 12%: R10m x 18% = R1,800,000. Gain still = R1,400,000. The prize is large and robust. It does not depend on one perfect assumption.
 
 ###### The constraint.
 
