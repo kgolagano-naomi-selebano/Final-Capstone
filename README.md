@@ -108,8 +108,7 @@ Tables used
 Left out
 
 | No | File | Row Count | Reason: Why tables left out |
-|  ---------- | ------------------|----- | ---------------------------------------------------- |
-
+|  -------- | ------------------|----- | ---------------------------------------------------- |
 | 1 | `Reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
 | 2 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
 | 3 | `Budget.csv` | 792 | Brief asks what happened, not how you did against budget.|
@@ -122,9 +121,13 @@ Left out
 ## Data Files
 
 ➡️ [Sales](Sales)
+
 ➡️ [Receivables](Receivables)
+
 ➡️ [CommercialCosts](CommercialCosts)
+
 ➡️ [Finance](Finance)
+
 ➡️[Supply](Supply)
 
 ------
