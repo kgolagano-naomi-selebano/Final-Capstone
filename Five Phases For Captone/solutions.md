@@ -2,14 +2,12 @@
 
 ###### 1.1 Entity relationship diagram (ERD) of the tables you intend to use. Primary keys, foreign keys, cardinality, and the grain of each table in one sentence. 
 
-!image(
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/01_ERD.png?raw=true)
 
 
 ###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here. 
 
-18 tables were profiled for row counts, date ranges, and missing values. Date coverage is 24 months, 2023-07 to 2025-06. 28 integrity checks were run. 21 are Data Quality Problems, 7 are Real Features. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. Real features — 3,498 unpaid invoices, zero listing fees for Subscription, dual meaning in account 5000, and DSO / Overdue deterioration — were kept, because they are the business story."
-
-
+18 tables were profiled for row counts, date ranges, and missing values. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. 
 
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
 
@@ -107,6 +105,10 @@ Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose fro
 | Did each coffee get less profitable on its own?  | ∼0.01 points |Also almost nothing. Capsules, House Blend, Single Origin, Bulk - every single one made almost exactly the same profit per R1 as last year. Bulk was still 19.9%. |
 | Did we just sell more of the cheap coffee? | -1.64 points | Yes. This is almost the whole fall.Bulk Commercial went from 25% of what you sell to 34% of what you sell. And Bulk only makes 20% profit, while the others make 36% to 44%. | 
 
+(02_analysis.sql)[03_analysis.sql]
+
+(03_analysis.ipynb)[03_analysis.ipynb]
+
 ----
 ## 🎯 Phase 3 - Follow the cash
 
@@ -170,7 +172,12 @@ All listing fees are by Wholesale Channel, split almost equally between Grocery 
 All promotions are paid by Wholesale only — 640 promotions costing R12,212,942 over the two years. Subscription had 800 customers but 0 promotions and R0 cost.
 
 
-## 🎯 Phase 4 - Build the venture case (30 marks) 
+(02_analysis.sql)[03_analysis.sql]
+
+(03_analysis.ipynb)[03_analysis.ipynb]
+
+
+## 🎯 Phase 4 - Build the venture case
 
 ###### Business part that is economically much better than the rest  
 
@@ -250,4 +257,13 @@ Why: If Subscription is slow, Wholesale still brings cash to pay suppliers.
 
 Total: R1,000,000 + R1,750,000 + R1,000,000 + R1,250,000 = R5,000,000Return Nomsa should expect by end of FY2026: If Sizwe Coffee shift R10m as modelled, R2,000,000 extra cash profit per year, plus lower debtors, lower promotion costs, and faster cash collection. Final recommendation: Approve R3.75m to grow Subscription in phases and R1.25m to protect Wholesale. 
 
+(04._model)[04_model]
 
+
+## 🎯 Phase 5 - Present it
+
+(06_board_paper)[06_baord_paper)
+
+(07_presenation)[07_presentation]
+
+----
