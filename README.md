@@ -91,7 +91,7 @@ A complete analytics pipeline from raw schema design to executive-ready dashboar
 
 ## 📦 The dataset
 
-The full dataset lives in [`data/`](data/) as five CSV files. It's **fully synthetic** — no real customer or sales data is included — but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (Gauteng over-indexed, December peaks, year-on-year growth, mixed payment methods).
+The full dataset lives in [`Data/`](data) as five CSV files. It's **fully synthetic** no real customer or sales data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (Gauteng over-indexed, December peaks, year-on-year growth, mixed payment methods).
 
 | File | Rows | Description |
 | ----------------------- | ------- | ---------------------------------------------------- |
@@ -100,6 +100,8 @@ The full dataset lives in [`data/`](data/) as five CSV files. It's **fully synth
 | `dim_store.csv` | 10 | Stores across 5 South African provinces |
 | `dim_customer.csv` | 5,000 | Customers with loyalty tiers and demographics |
 | `fact_sales.csv` | 50,000+ | Transactional sales at line-item grain |
+
+
 
 **Key dataset characteristics:**
 
