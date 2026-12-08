@@ -1,8 +1,6 @@
 ## 🧠 Project Name: Sizwe Coffee (Pty) Ltd ➡️ Revenue Analytics Final Capstone
 Capstone Project showcasing my end-to-end skills
-# 📊 Data Analytics Portfolio
 
-Project Workflow: Data ➡️ Data Cleaning & Preparation using SQL ➡️ EDR Diagram ➡️ Findings ➡️ Power BI Dashboard
 
 ## 📌 Table of contents
 
