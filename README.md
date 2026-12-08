@@ -71,21 +71,6 @@ Sizwe's financial year ends 30 June. FY2025 is 1 July 2024 to 30 June 2025. Cont
 
 18 tables were profiled for row counts, date ranges, and missing values. Date coverage is 24 months, 2023-07 to 2025-06. 28 integrity checks were run. 21 are Data Quality Problems, 7 are Real Features. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. Real features — 3,498 unpaid invoices, zero listing fees for Subscription, dual meaning in account 5000, and DSO / Overdue deterioration — were kept, because they are the business story."
 
-## ⚠️ Data quality issues
-
-This dataset is intentionally messy in the same ways real retail data is messy. Part of this project's value is showing how to **find, document, and handle** these issues before they reach a dashboard.
-
-| Issue                                           | Affected rows | Severity |
-| ----------------------------------------------- | ------------- | -------- |
-|`Account 5000` has 2 meanings
-  — Cost of sales + Purchases in one code)        | ~All 5000     | High     |
-| Inconsistent casing in customer names           | ~150 (3%)     | Low      |
-
-
-Every issue is documented in [`docs/data-quality.md`](docs/data-quality.md) with:
-- The SQL query to find it
-- The decision on how to handle it (fix at source / fix in pipeline / flag and live with it)
-- The downstream impact
 
 
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
@@ -94,27 +79,28 @@ Tables used
 
 | No | File | Rows | Description |
 | ----|------------------- | ------- | ---------------------------------------------------- |
-| 1 | `Sales_orders.csv` | 48,144 | 
-| 2 | `Sales_lines.csv` | 168,172 |   |
-| 3 | `Products.csv` | 23 | |
-| 4 |`gl_transactions.csv` | sales_orders · sales_lines · products · customers · reps · rep_visits  |
-| 5 |`chart_of_accounts.csv` | ar_ledger |
-| 6 |`cost_centres.csv` | listing_fees · trade_promotions  |
-| 7 |`ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
-| 8 |`customers.csv` |Every till receipt issued in the period |
-| 9 | `Trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
+| 1 | `sales_orders.csv` | 48,144 | 
+| 2 | `sales_lines.csv` | 168,172 |   |
+| 3 | `products.csv` | 23 | |
+| 4 |`customers.csv` |Every till receipt issued in the period |
+| 5 |`ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
+| 6 |`gl_transactions.csv` |   |
+| 7 |`listing_fess.csv` | ar_ledger |
+| 8 | `trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
 
 
 Left out
 
 | No | File | Row Count | Reason: Why tables left out |
 |  -------- | ------------------|----- | ---------------------------------------------------- |
-| 1 | `Reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
+| 1 | `reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
 | 2 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
-| 3 | `Budget.csv` | 792 | Brief asks what happened, not how you did against budget.|
-| 4 | `Ap_invoices.csv` | 1,720 | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
-| 5 | `Ap_payments.csv` | 1,742 | Supplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
-| 6 | `Vendors.csv` | 74 | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
+| 5 |`chart_of_accounts.csv` | ar_ledger |
+| 3 | `cost_centres.csv` | 792 | Brief asks what happened, not how you did against budget.|
+| 5 |`budget.csv` | ar_ledger |
+| 4 | `ap_invoices.csv` | 1,720 | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
+| 5 | `ap_payments.csv` | 1,742 | Supplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
+| 6 | `vendors.csv` | 74 | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
 | 7 | `purchase_orders.csv` | 326 | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
 | 8 | `stock_on_hand .csv` | 1,104 | Stock movement is already inside True COGS in the GL|
 
