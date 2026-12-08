@@ -1,0 +1,256 @@
+# Databricks notebook source
+# MAGIC %md
+# MAGIC Witle Academy: Final Capstone
+
+# COMMAND ----------
+
+# CELL 1 - Setup
+from pyspark.sql import functions as F
+import pandas as pd
+
+FY24_START, FY25_START, FY25_END = "2023-07-01", "2024-07-01", "2025-07-01"
+
+so  = spark.table("sizwe_sales_orders")
+sl  = spark.table("sizwe_sales_lines")
+prd = spark.table("sizwe_products")
+cus = spark.table("sizwe_customers")
+ar  = spark.table("sizwe_ar_ledger")
+gl  = spark.table("sizwe_gl_transactions")
+lf  = spark.table("sizwe_listing_fees")
+tp  = spark.table("sizwe_trade_promotions")
+
+# COMMAND ----------
+
+
+# CELL 2 - FUNCTION: fy()
+# Labels a date as FY2024 / FY2025. FY ends 30 June.
+
+def fy(col):
+    """Label a date column as FY2024 / FY2025 (financial year ends 30 June)."""
+    return (F.when((F.col(col) >= FY24_START) & (F.col(col) < FY25_START), "FY2024")
+             .when((F.col(col) >= FY25_START) & (F.col(col) < FY25_END), "FY2025"))
+
+# COMMAND ----------
+
+# CELL 3 - Row counts for every table
+tables = [t.name for t in spark.catalog.listTables() if t.name.startswith("sizwe_")]
+counts = pd.DataFrame(
+    [(t, spark.table(t).count()) for t in tables], columns=["table", "rows"]
+)
+display(counts)
+
+# COMMAND ----------
+
+# CELL 4 - FUNCTION: null_profile()
+# Counts NULLs in every column of a table
+
+def null_profile(df):
+    return df.select([
+        F.sum(F.col(c).isNull().cast("int")).alias(c) for c in df.columns
+    ])
+
+# COMMAND ----------
+
+# CELL 5 - USE null_profile()
+display(null_profile(so))
+display(null_profile(sl))
+display(null_profile(ar))
+
+# COMMAND ----------
+
+# CELL 6 - Date ranges
+display(so.agg(F.min("order_date").alias("first"), F.max("order_date").alias("last")))
+display(ar.agg(
+    F.min("invoice_date").alias("first_invoice"), F.max("invoice_date").alias("last_invoice"),
+    F.min("settlement_date").alias("first_settle"), F.max("settlement_date").alias("last_settle")))
+display(gl.agg(F.min("period").alias("first_period"), F.max("period").alias("last_period")))
+
+# COMMAND ----------
+
+# CELL 7 - FUNCTION: dupes()
+# Returns rows where a key appears more than once. Should return 0 rows.
+
+def dupes(df, key):
+    return df.groupBy(key).count().filter("count > 1")
+
+# COMMAND ----------
+
+# CELL 8 - USE dupes()
+print("dup order_id:",   dupes(so, "order_id").count())
+print("dup sku:",        dupes(prd, "sku").count())
+print("dup customer_id:", dupes(cus, "customer_id").count())
+print("dup invoice_no:", dupes(ar, "invoice_no").count())
+
+# COMMAND ----------
+
+# CELL 9 - Orphan checks (left_anti = rows with no match)
+print("lines with no order:      ", sl.join(so, "order_id", "left_anti").count())
+print("orders with no lines:     ", so.join(sl, "order_id", "left_anti").count())
+print("lines with unknown sku:   ", sl.join(prd, "sku", "left_anti").count())
+print("AR with unknown customer: ", ar.join(cus, "customer_id", "left_anti").count())
+print("promos, unknown customer: ", tp.join(cus, "customer_id", "left_anti").count())
+print("fees, unknown customer:   ", lf.join(cus, "customer_id", "left_anti").count())
+
+# COMMAND ----------
+
+# CELL 10 - Control total: FY2025 revenue must = R480,000,023.35
+ctrl = (sl.join(so, "order_id")
+          .filter((F.col("order_date") >= FY25_START) & (F.col("order_date") < FY25_END))
+          .agg(F.round(F.sum("line_revenue"), 2).alias("fy25_revenue")))
+display(ctrl)
+
+# Same total from GL (accounts 4000, 4010)
+gl_rev = (gl.filter((F.col("period") >= "2024-07") & (F.col("period") <= "2025-06"))
+            .filter(F.col("account_code").isin(4000, 4010))
+            .agg(F.round(F.sum(F.col("credit") - F.col("debit")), 2).alias("gl_fy25_revenue")))
+display(gl_rev)
+
+# COMMAND ----------
+
+# CELL 11 - Base table for Phase 2
+base = (so.join(sl, "order_id").join(prd, "sku")
+          .withColumn("fy", fy("order_date"))
+          .filter(F.col("fy").isNotNull()))
+
+# COMMAND ----------
+
+# CELL 12 - FUNCTION: margin_table()
+# Groups by any dims you pass, returns revenue, cogs, gross_margin
+
+def margin_table(df, *dims):
+    return (df.groupBy("fy", *dims)
+              .agg(F.sum("line_revenue").alias("revenue"), F.sum("cogs").alias("cogs"))
+              .withColumn("gross_margin", F.round(100 * (F.col("revenue") - F.col("cogs")) / F.col("revenue"), 2))
+              .orderBy(*dims, "fy"))
+
+# COMMAND ----------
+
+# CELL 13 - USE margin_table()
+display(margin_table(base))
+display(margin_table(base, "channel"))
+display(margin_table(base, "product_line"))
+
+# COMMAND ----------
+
+# CELL 14 - Discount test: effective discount % per year
+disc = (base.groupBy("fy")
+            .agg(F.sum(F.col("units") * F.col("unit_price")).alias("before_disc"),
+                 F.sum("line_revenue").alias("after_disc"))
+            .withColumn("effective_discount_pct",
+                        F.round(100 * (F.col("before_disc") - F.col("after_disc")) / F.col("before_disc"), 2))
+            .orderBy("fy"))
+display(disc)
+
+# COMMAND ----------
+
+# CELL 15 - Mix vs Rate decomposition, by product line
+pl = margin_table(base, "product_line").toPandas()
+pl["margin"] = (pl["revenue"] - pl["cogs"]) / pl["revenue"]
+pl["share"] = pl["revenue"] / pl.groupby("fy")["revenue"].transform("sum")
+
+w = pl.pivot(index="product_line", columns="fy", values=["share", "margin"]).dropna()
+s24, s25 = w["share"]["FY2024"], w["share"]["FY2025"]
+m24, m25 = w["margin"]["FY2024"], w["margin"]["FY2025"]
+
+mix_effect  = ((s25 - s24) * m24).sum() * 100
+rate_effect = (s25 * (m25 - m24)).sum() * 100
+print(f"Product mix effect:    {mix_effect:6.2f} pp")
+print(f"Within-product margin: {rate_effect:6.2f} pp")
+print(f"Total change:          {mix_effect + rate_effect:6.2f} pp")
+
+detail = pd.DataFrame({
+    "share_FY24_%": (s24 * 100).round(2), "share_FY25_%": (s25 * 100).round(2),
+    "share_change_pp": ((s25 - s24) * 100).round(2),
+    "margin_FY24_%": (m24 * 100).round(2), "margin_FY25_%": (m25 * 100).round(2),
+}).sort_values("share_change_pp")
+display(detail.reset_index())
+
+# COMMAND ----------
+
+# CELL 16 - Debtors at each year end, overdue / not yet due
+year_ends = spark.createDataFrame(
+    [("FY2024", "2024-06-30"), ("FY2025", "2025-06-30")], ["fy", "year_end"]
+).withColumn("year_end", F.to_date("year_end"))
+
+debtors = (year_ends.join(ar, F.col("invoice_date") <= F.col("year_end"))
+    .withColumn("outstanding",
+        F.col("invoice_amount") - F.when(F.col("settlement_date") <= F.col("year_end"),
+                                         F.coalesce(F.col("amount_settled"), F.lit(0))).otherwise(0)))
+
+debtors_summary = (debtors.groupBy("fy").agg(
+        F.round(F.sum("outstanding"), 2).alias("total_debtors"),
+        F.round(F.sum(F.when(F.col("due_date") < F.col("year_end"), F.col("outstanding")).otherwise(0)), 2).alias("overdue"),
+        F.round(F.sum(F.when(F.col("due_date") >= F.col("year_end"), F.col("outstanding")).otherwise(0)), 2).alias("not_yet_due"))
+    .orderBy("fy"))
+display(debtors_summary)
+
+# COMMAND ----------
+
+# CELL 17 - Avg days to collect
+collect = (ar.filter(F.col("settlement_date").isNotNull())
+             .withColumn("fy", fy("settlement_date")).filter(F.col("fy").isNotNull())
+             .groupBy("fy")
+             .agg(F.count("*").alias("settled_invoices"),
+                  F.round(F.avg(F.datediff("settlement_date", "invoice_date")), 2).alias("avg_collection_days"))
+             .orderBy("fy"))
+display(collect)
+
+# COMMAND ----------
+
+# CELL 18 - Days to pay and % late by channel / terms - FY2025
+late = (ar.alias("a").join(cus.alias("c"), "customer_id")
+          .filter(F.col("settlement_date").isNotNull())
+          .filter((F.col("invoice_date") >= FY25_START) & (F.col("invoice_date") < FY25_END))
+          .groupBy("channel", F.col("c.payment_terms"))
+          .agg(F.round(F.avg(F.datediff("settlement_date", "invoice_date")), 2).alias("avg_days_to_pay"),
+               F.round(100 * F.avg((F.col("settlement_date") > F.col("due_date")).cast("int")), 2).alias("pct_late"),
+               F.count("*").alias("settled_invoices"))
+          .orderBy(F.desc("avg_days_to_pay")))
+display(late)
+
+# COMMAND ----------
+
+# CELL 19 - Listing fees by FY
+fees_fy = lf.withColumn("fy", F.when((F.col("period") >= "2023-07") & (F.col("period") < "2024-07"), "FY2024")
+                               .when((F.col("period") >= "2024-07") & (F.col("period") < "2025-07"), "FY2025"))
+display(fees_fy.groupBy("fy").agg(F.sum("fee").alias("listing_fees")).orderBy("fy"))
+
+# CELL 20 - Promotions by FY
+promo_fy = tp.withColumn("fy", fy("start_date")).filter(F.col("fy").isNotNull())
+display(promo_fy.groupBy("fy").agg(F.count("*").alias("promotions"),
+                                   F.round(F.sum("cost"), 2).alias("promo_cost")).orderBy("fy"))
+
+# COMMAND ----------
+
+# CELL 21 - Who carries them?
+display(lf.join(cus, "customer_id").groupBy("channel", "segment")
+          .agg(F.sum("fee").alias("listing_fees")).orderBy(F.desc("listing_fees")))
+display(cus.join(tp, "customer_id", "left").groupBy("channel")
+          .agg(F.countDistinct(cus["customer_id"]).alias("customers"),
+               F.count("promo_id").alias("promotions"),
+               F.round(F.coalesce(F.sum("cost"), F.lit(0)), 2).alias("promo_cost")))
+
+# COMMAND ----------
+
+# CELL 22 - Wholesale margin after hidden costs (FY2025)
+ws_rev = base.filter((F.col("fy") == "FY2025") & (F.col("channel") == "Wholesale")) \
+             .agg(F.sum("line_revenue").alias("rev"), F.sum("cogs").alias("cogs")).first()
+fees25 = fees_fy.filter("fy = 'FY2025'").agg(F.sum("fee")).first()[0]
+promo25 = promo_fy.filter("fy = 'FY2025'").agg(F.sum("cost")).first()[0]
+
+gm   = 100 * (ws_rev["rev"] - ws_rev["cogs"]) / ws_rev["rev"]
+adjm = 100 * (ws_rev["rev"] - ws_rev["cogs"] - fees25 - promo25) / ws_rev["rev"]
+print(f"Wholesale FY2025 reported gross margin:  {gm:.2f}%")
+print(f"Wholesale FY2025 after listing + promos: {adjm:.2f}%")
+
+# COMMAND ----------
+
+# CELL 23 - Chart: debtors total vs overdue
+import matplotlib.pyplot as plt
+
+d = debtors_summary.toPandas().set_index("fy")
+d[["not_yet_due", "overdue"]].div(1e6).plot(kind="bar", stacked=True, figsize=(6, 4))
+plt.ylabel("Rand (millions)")
+plt.title("Debtors book at year end")
+plt.tight_layout()
+plt.show()
