@@ -15,7 +15,9 @@ Capstone Project showcasing my end-to-end skills
 
 ## 🎯 Project Overview
 
-Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied [Five Phases For Capstone file](Five-Phases-For-Capstone-file).
+Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied [Five Phases For Capstone file](Five-Phases-For-Capstone-file). 
+
+https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/26dff6c7ac1eee7196f73cb286aea90806a2b07d/Five%20Phases%20For%20Captone/business.questions.md
 
 Find out what is happening to this business, then say where the next five million should go.
 
