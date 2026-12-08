@@ -19,10 +19,10 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 Find out what is happening to this business, then say where the next five million should go.
 
-# [Phase 1 - Understand the business](Phase-1-Understand-the-business)
-# [Phase 2 - Diagnose the margin](Phase-2-Diagnose-the-margin)
-# [Phase 3 - Follow the cash](Phase-3-Follow-the-cash) 
-# [Phase 4 - Build the venture case](Phase-4-Build-the-venture-case)
+###### [Phase 1 - Understand the business](Phase-1-Understand-the-business)
+###### [Phase 2 - Diagnose the margin](Phase-2-Diagnose-the-margin)
+###### [Phase 3 - Follow the cash](Phase-3-Follow-the-cash) 
+###### [Phase 4 - Build the venture case](Phase-4-Build-the-venture-case)
 
 #### 📌 Hyphothesis Tested aimed at answering the question of what happened
 
