@@ -19,6 +19,9 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/26dff6c7ac1eee7196f73cb286aea90806a2b07d/Five%20Phases%20For%20Captone/business.questions.md
 
+Five Phases For Captone/business.questions.md
+
+
 Find out what is happening to this business, then say where the next five million should go.
 
 ###### [Phase 1 - Understand the business](Phase-1-Understand-the-business)
