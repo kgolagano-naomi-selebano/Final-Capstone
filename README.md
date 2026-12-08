@@ -21,6 +21,8 @@ https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/26dff6c7ac1eee71
 
 Five Phases For Captone/business.questions.md
 
+[Five Phases For Captone/business.questions.md](Five Phases For Captone/business.questions.md)
+
 
 Find out what is happening to this business, then say where the next five million should go.
 
