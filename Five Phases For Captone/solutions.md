@@ -7,7 +7,7 @@
 
 ###### 1.2 Profile the data. Row counts, date ranges, missing values, and anything that does not join the way you expected. Report every integrity gap you find and say whether it is a data quality problem or a real feature of how the business works. Both exist in here. 
 
-18 tables were profiled for row counts, date ranges, and missing values. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. 
+The Sizwe Coffee dataset contains 18 CSV tables covering Commercial-Costs, Finance, Receivable, Sales, and Supply. Data profiling identified the number of records, columns, missing values and date ranges across the dataset. Candidate primary keys were tested and passed uniqueness and null checks. Foreign-key relationships were tested, with no orphan records identified. Missing NULL values were identified in settlement dates, employee exit dates and supplier invoice notes. These require contextual investigation rather than automatic classification as errors. The dataset provides a foundation for the subsequent financial and operational analysis. 18 tables were profiled for row counts, date ranges, and missing values. No rows were deleted. Data quality problems were handled by deduplication, left joins and COALESCE. 
 
 
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
@@ -16,13 +16,13 @@ Tables used
 
 | No | File | Rows | Description |
 | ----|------------------- | ------- | ---------------------------------------------------- |
-| 1 | `sales_orders.csv` | 48,144 | 
-| 2 | `sales_lines.csv` | 168,172 |   |
+| 1 | `sales_orders.csv` | 48 144 | 
+| 2 | `sales_lines.csv` | 168 172 |   |
 | 3 | `products.csv` | 23 | |
-| 4 |`customers.csv` |Every till receipt issued in the period |
-| 5 |`ar_ledger.csv` | gl_transactions · chart_of_accounts · cost_centres · budget  |
-| 6 |`gl_transactions.csv` |   |
-| 7 |`listing_fess.csv` | ar_ledger |
+| 4 |`customers.csv` | 1 400 | Every till receipt issued in the period |
+| 5 |`ar_ledger.csv` | 48 144 | gl_transactions · chart_of_accounts · cost_centres · budget  |
+| 6 |`gl_transactions.csv` | 102 003  |
+| 7 |`listing_fess.csv` | 1 392 | ar_ledger |
 | 8 | `trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
 
 
