@@ -9,6 +9,7 @@
 
 18 tables were profiled for row counts, date ranges, and missing values. No rows were deleted. Data quality problems were handled by deduplication, left joins, COALESCE, and exclusion from Days-to-Pay / Terms only. 
 
+
 ###### 1.3 State your scope. Which tables you used, which you left out, and why.
 
 Tables used
@@ -29,16 +30,16 @@ Left out
 
 | No | File | Row Count | Reason: Why tables left out |
 |  -------- | ------------------|----- | ---------------------------------------------------- |
-| 1 | `reps.csv` | 18 | rep performance is not a board question in this project. Rep costs are already inside Selling Costs in the GL.|
-| 2 | `rep_visits.csv` | 9,400 | a visit is activity, not cash. A rep can visit 20 times and still not get paid. Visits do not explain DSO or margin.
-| 5 |`chart_of_accounts.csv` | ar_ledger |
-| 3 | `cost_centres.csv` | 792 | Brief asks what happened, not how you did against budget.|
-| 5 |`budget.csv` | ar_ledger |
-| 4 | `ap_invoices.csv` | 1,720 | it is payables, what you owe suppliers. The project is about receivables, what customers owe you. e|
-| 5 | `ap_payments.csv` | 1,742 | Supplier cash out, not customer cash in. It does not help you explain why debtors went from R60.3m to R88.6m. |
-| 6 | `vendors.csv` | 74 | it is the supplier dimension. You do not need a supplier dimension to explain customer cash.|
-| 7 | `purchase_orders.csv` | 326 | purchase order is what you ordered, not what you sold. Purchases are R227.2m in FY25. True COGS is R321.6m. T |
-| 8 | `stock_on_hand .csv` | 1,104 | Stock movement is already inside True COGS in the GL|
+| 1 | `reps.csv` | 18 | About who sold, not why margin fell or where cash is. Would be needed if the proposal was “fix rep performance” it isn’t. Noted as a follow-up check.|
+| 2 | `rep_visits.csv` | 9,400 |About who sold, not why margin fell or where cash is. Would be needed if the proposal was “fix rep performance” it isn’t. Noted as a follow-up check. |
+| 3 |`chart_of_accounts.csv` | | GL detail beyond revenue control total. Budget is a plan, not actuals. Not needed to diagnose margin/cash. |
+| 4 | `cost_centres.csv` | 792 | GL detail beyond revenue control total. Budget is a plan, not actuals. Not needed to diagnose margin/cash. |
+| 5 |`budget.csv` | | GL detail beyond revenue control total. Budget is a plan, not actuals. Not needed to diagnose margin/cash. |
+| 6 | `ap_invoices.csv` | 1,720 | Supply side — what Sizwe owes suppliers / holds in stock. Relevant to cash in a wider sense, but the overdraft story in this capstone is driven by debtors (what customers owe Sizwe), not creditors. |
+| 7 | `ap_payments.csv` | 1,742 |Supply side — what Sizwe owes suppliers / holds in stock. Relevant to cash in a wider sense, but the overdraft story in this capstone is driven by debtors (what customers owe Sizwe), not creditors. |
+| 8 | `vendors.csv` | 74 |Supply side — what Sizwe owes suppliers / holds in stock. Relevant to cash in a wider sense, but the overdraft story in this capstone is driven by debtors (what customers owe Sizwe), not creditors.  |
+| 9 | `purchase_orders.csv` | 326 | Supply side — what Sizwe owes suppliers / holds in stock. Relevant to cash in a wider sense, but the overdraft story in this capstone is driven by debtors (what customers owe Sizwe), not creditors. |
+| 10 | `stock_on_hand .csv` | 1,104 | Supply side: what Sizwe owes suppliers / holds in stock. Relevant to cash in a wider sense, but the overdraft story in this capstone is driven by debtors (what customers owe Sizwe), not creditors. |
 
 ## Data Files
 
