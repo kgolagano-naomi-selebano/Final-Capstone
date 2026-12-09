@@ -100,10 +100,6 @@ The full dataset lives in [Data/](data) as five CSV files. It's **fully syntheti
 | File | Rows | Description |
 | ----------------------- | ------- | ---------------------------------------------------- |
 | `dim_date.csv` | 1,096 | Calendar: 2022-01-01 to 2024-12-31 |
-| `dim_product.csv` | 20 | Products across Electronics, Apparel, Home, Beauty |
-| `dim_store.csv` | 10 | Stores across 5 South African provinces |
-| `dim_customer.csv` | 5,000 | Customers with loyalty tiers and demographics |
-| `fact_sales.csv` | 50,000+ | Transactional sales at line-item grain |
 
 
 
@@ -121,25 +117,9 @@ You can analyse the CSVs directly in Excel, Python, or any BI tool. The SQL scri
 
 ## ⚠️ Data quality issues
 
-This dataset is intentionally messy in the same ways real retail data is messy. Part of this project's value is showing how to **find, document, and handle** these issues before they reach a dashboard.
+This dataset is not messy in the same ways real retail data is messy. Data profiling identified the number of records, columns, missing values and date ranges across the dataset. Seventeen candidate primary keys were tested and passed uniqueness and null checks. Thirteen proposed foreign-key relationships were tested, with no orphan records identified. Missing values were identified in settlement dates, employee exit dates and supplier invoice notes. These require contextual investigation rather than automatic classification as errors. The dataset provides a foundation for the subsequent financial and operational analysis. 6. Date ranges: The important operating data covers the two financial years: FY2024: 1 July 2023 – 30 June 2024. and FY2025: 1 July 2024 – 30 June 2025.
 
-| Issue | Affected rows | Severity |
-| ----------------------------------------------- | ------------- | -------- |
-| Orphan `customer_key` in `fact_sales` | ~12 | Medium |
-| Duplicate `sale_id` rows | ~8 | High |
-| Negative `quantity` (returns mixed into sales) | ~25 | Medium |
-| `discount_pct` outside the 0-100 range | ~5 | High |
-| Missing `email` in `dim_customer` | ~250 (5%) | Low |
-| Inconsistent casing in customer names | ~150 (3%) | Low |
-| Leading/trailing whitespace in customer names | ~100 (2%) | Low |
-
-Every issue is documented in [`docs/data-quality.md`](docs/data-quality.md) with:
-- The SQL query to find it
-- The decision on how to handle it (fix at source / fix in pipeline / flag and live with it)
-- The downstream impact
-
-The full set of automated data quality checks lives in [`sql/05_data_quality_checks.sql`](sql/05_data_quality_checks.sql) and runs before any analytical query.
-
+[
 ---
 
 ## ⚙️ How to run this project
