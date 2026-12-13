@@ -9,11 +9,11 @@ Sizwe closed FY2025 with R480m revenue, up 8.8%. Gross margin fell from 34.7% to
 ## Phase 1: Understand the Business
 
 1. What tables do we have, and how do they join?
-2. What is the grain of each table — what does one row represent?
+2. What is the grain of each table, what does one row represent?
 3. What are the primary keys, foreign keys, and cardinality?
 4. Can an invoice be joined to an order? If not, what does that prevent us from proving?
 5. What are the row counts and date ranges? Does the data cover full FY24 + FY25?
-6. Where are the missing values — and which are data errors vs real business features?
+6. Where are the missing values, and which are data errors vs real business features?
 7. What does not join the way we expected? How many orphans, and what Rand value do they represent?
 8. Does FY2025 revenue tie to the control total of R480,000,023.35?
 9. Which tables will we use, which will we leave out, and why?
