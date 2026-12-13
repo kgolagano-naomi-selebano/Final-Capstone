@@ -23,7 +23,7 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
 
 
-She has given you the full dataset and two instructions. The five phases of the project were identied:
+Nomsa Dlamini has given you the full dataset and two instructions. The five phases of the project were identified:
 
 ➡️ Phase 1 - Understand the business
 
@@ -35,7 +35,7 @@ She has given you the full dataset and two instructions. The five phases of the 
 
 ➡️ Phase 5 - Present it
 
-
+[Five Phases For Capstone](doc/business.questions.md)
 
 
 ## 💻 Tools & skills used
