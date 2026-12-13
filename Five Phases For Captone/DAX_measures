@@ -1,0 +1,412 @@
+DAX Reference: Sizwe Coffee Power BI Model
+All calculated tables, columns and measures used in the Sizwe Coffee commercial report and the board dashboard.
+Control total: `Revenue` and `Invoiced Value` must both equal R921,000,020.82 with no filters.
+Contents
+Model and naming
+Calculated tables
+Trading
+Over time
+Mix
+Receivables
+Ageing
+Sales performance
+Margin bridge
+Debtors and cash
+Trade spend
+Contribution per R1
+Size of the prize
+Phases and gates
+---
+1. Model and naming
+Table	Role
+`Fact Sales Lines`	Fact: one SKU on one order (`line_revenue`, `cogs`, `units`)
+`Fact Orders`	Order headers (customer, date, rep, channel)
+`Fact Invoices`	Fact: customer invoices with settlement date
+`Fact Visits`	Fact: rep visits to customers
+`Listing Fees`, `Trade Promotions`, `GL`	Wholesale trade spend and ledger
+`Dim Date`, `Dim Customer`, `Dim Product`, `Dim Rep`	Dimensions
+`As At Date`, `Ageing Buckets`, `Margin Bridge`	Disconnected helper tables
+`Assumptions`, `Phases`, `Sensitivity`, `Gates`	Imported from the proposal model (Excel)
+Relationships: all one-to-many, single direction, dimension to fact. Invoices and orders share no key, so both facts connect through `Dim Customer` and `Dim Date`.
+> Column names such as `'Fact Invoices'[invoiced Amount]` follow this model. Use the exact name in your Fields pane if yours differs.
+---
+2. Calculated tables
+Date dimension
+```dax
+Dim Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2023, 7, 1 ), DATE ( 2025, 6, 30 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "mmmm" ),
+    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+    "Month-Year", FORMAT ( [Date], "mmm yyyy" ),
+    "Month-Year Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Calendar Quarter", "Q" & ROUNDUP ( MONTH ( [Date] ) / 3, 0 ),
+    "Financial Year", "FY" & ( YEAR ( [Date] ) + IF ( MONTH ( [Date] ) >= 7, 1, 0 ) ),
+    "Financial Quarter", "Q" & ( INT ( MOD ( MONTH ( [Date] ) - 7, 12 ) / 3 ) + 1 ),
+    "Financial Month No", MOD ( MONTH ( [Date] ) - 7, 12 ) + 1
+)
+```
+Mark as the date table. Sort `Month-Year` by `Month-Year Sort`.
+As-at date and ageing buckets
+```dax
+As At Date = CALENDAR ( DATE ( 2023, 7, 1 ), DATE ( 2025, 6, 30 ) )
+```
+```dax
+Ageing Buckets =
+DATATABLE (
+    "Bucket", STRING, "Sort", INTEGER, "Min", INTEGER, "Max", INTEGER,
+    {
+        { "Current", 1, -99999, 0 },
+        { "1–30", 2, 1, 30 },
+        { "31–60", 3, 31, 60 },
+        { "61–90", 4, 61, 90 },
+        { "90+", 5, 91, 99999 }
+    }
+)
+```
+Sort `Bucket` by `Sort`. Hide `Sort`, `Min` and `Max`. Do not relate either table to the model.
+Margin bridge
+```dax
+Margin Bridge =
+DATATABLE (
+    "Step", STRING, "Order", INTEGER,
+    { { "FY2024 margin", 1 }, { "Mix shift", 2 }, { "Within lines", 3 } }
+)
+```
+Listing fee period (calculated column on `Listing Fees`)
+```dax
+Period Date =
+DATE ( VALUE ( LEFT ( 'Listing Fees'[period], 4 ) ), VALUE ( MID ( 'Listing Fees'[period], 6, 2 ) ), 1 )
+```
+---
+3. Trading
+```dax
+Revenue = SUM ( 'Fact Sales Lines'[line_revenue] )
+
+Units Sold = SUM ( 'Fact Sales Lines'[units] )
+
+COGS = SUM ( 'Fact Sales Lines'[cogs] )
+
+Gross Profit = [Revenue] - [COGS]
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+
+Orders = DISTINCTCOUNT ( 'Fact Sales Lines'[order_id] )
+
+Average Order Value = DIVIDE ( [Revenue], [Orders] )
+
+Active Customers =
+COUNTROWS ( FILTER ( VALUES ( 'Dim Customer'[customer_id] ), [Revenue] > 0 ) )
+```
+---
+4. Over time
+```dax
+Revenue PY =
+CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( 'Dim Date'[Date] ) )
+
+Revenue YoY % =
+DIVIDE ( [Revenue] - [Revenue PY], [Revenue PY] )
+
+Revenue FYTD =
+VAR d = MAX ( 'Dim Date'[Date] )
+VAR fy = CALCULATE ( MAX ( 'Dim Date'[Financial Year] ), 'Dim Date'[Date] = d )
+RETURN
+    CALCULATE (
+        [Revenue],
+        FILTER ( ALL ( 'Dim Date' ), 'Dim Date'[Financial Year] = fy && 'Dim Date'[Date] <= d )
+    )
+
+Gross Margin % PY =
+CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( 'Dim Date'[Date] ) )
+
+Gross Margin Change (pp) =
+IF (
+    NOT ISBLANK ( [Gross Margin % PY] ),
+    ( [Gross Margin %] - [Gross Margin % PY] ) * 100
+)
+```
+Format `Gross Margin Change (pp)` as `0.0 "pp"`. FY2024 returns blank for every PY measure because there is no earlier data.
+---
+5. Mix
+```dax
+Revenue % of Total =
+DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALLSELECTED () ) )
+```
+`ALLSELECTED()` keeps slicers but removes the visual's own rows, so it works for product line, channel or any other axis.
+---
+6. Receivables
+```dax
+Invoiced Value = SUM ( 'Fact Invoices'[invoiced Amount] )
+
+Settled Value = SUM ( 'Fact Invoices'[amount_settled] )
+
+Open Balance =
+CALCULATE ( [Invoiced Value] - [Settled Value], 'Fact Invoices'[settlement_date] = BLANK () )
+
+Open Invoices =
+CALCULATE ( COUNTROWS ( 'Fact Invoices' ), 'Fact Invoices'[settlement_date] = BLANK () )
+
+Avg Days to Settle =
+AVERAGEX (
+    FILTER ( 'Fact Invoices', NOT ISBLANK ( 'Fact Invoices'[settlement_date] ) ),
+    DATEDIFF ( 'Fact Invoices'[invoice_date], 'Fact Invoices'[settlement_date], DAY )
+)
+
+Weighted Days to Settle =
+VAR s = FILTER ( 'Fact Invoices', NOT ISBLANK ( 'Fact Invoices'[settlement_date] ) )
+RETURN
+    DIVIDE (
+        SUMX (
+            s,
+            DATEDIFF ( 'Fact Invoices'[invoice_date], 'Fact Invoices'[settlement_date], DAY )
+                * 'Fact Invoices'[invoiced Amount]
+        ),
+        SUMX ( s, 'Fact Invoices'[invoiced Amount] )
+    )
+```
+Both days measures count settled invoices only. Invoices from about February 2025 are mostly unpaid, so the figure looks falsely fast. Cut trend charts off at 31 January 2025.
+---
+7. Ageing
+A separate table with a measure is used rather than a column, because a column is fixed at refresh and cannot respond to the as-at date.
+```dax
+Overdue Balance (Aged) =
+VAR asAt = MAX ( 'As At Date'[Date] )
+RETURN
+SUMX (
+    ADDCOLUMNS (
+        FILTER (
+            'Fact Invoices',
+            'Fact Invoices'[invoice_date] <= asAt
+                && ( ISBLANK ( 'Fact Invoices'[settlement_date] ) || 'Fact Invoices'[settlement_date] > asAt )
+        ),
+        "@dpd", DATEDIFF ( 'Fact Invoices'[due_date], asAt, DAY )
+    ),
+    VAR dpd = [@dpd]
+    VAR hit =
+        COUNTROWS (
+            FILTER (
+                VALUES ( 'Ageing Buckets'[Bucket] ),
+                dpd >= CALCULATE ( MIN ( 'Ageing Buckets'[Min] ) )
+                    && dpd <= CALCULATE ( MAX ( 'Ageing Buckets'[Max] ) )
+            )
+        )
+    RETURN IF ( hit > 0, 'Fact Invoices'[invoiced Amount] )
+)
+```
+```dax
+Overdue Amount =
+VAR asAt = MAX ( 'As At Date'[Date] )
+RETURN
+SUMX (
+    FILTER (
+        'Fact Invoices',
+        'Fact Invoices'[invoice_date] <= asAt
+            && ( ISBLANK ( 'Fact Invoices'[settlement_date] ) || 'Fact Invoices'[settlement_date] > asAt )
+            && 'Fact Invoices'[due_date] < asAt
+    ),
+    'Fact Invoices'[invoiced Amount]
+)
+
+Oldest Days Overdue =
+VAR asAt = MAX ( 'As At Date'[Date] )
+RETURN
+MAXX (
+    FILTER (
+        'Fact Invoices',
+        'Fact Invoices'[invoice_date] <= asAt
+            && ( ISBLANK ( 'Fact Invoices'[settlement_date] ) || 'Fact Invoices'[settlement_date] > asAt )
+            && 'Fact Invoices'[due_date] < asAt
+    ),
+    DATEDIFF ( 'Fact Invoices'[due_date], asAt, DAY )
+)
+```
+---
+8. Sales performance
+```dax
+Rep Target =
+SUMX ( VALUES ( 'Dim Rep'[rep_id] ), 'Dim Rep'[target_monthly] )
+    * DISTINCTCOUNT ( 'Dim Date'[Month Start] )
+
+Rep Attainment % = DIVIDE ( [Revenue], [Rep Target] )
+
+Visits = COUNTROWS ( 'Fact Visits' )
+```
+`Rep Target` is a monthly figure on a dimension row, so it is multiplied by the number of months in the filter rather than summed.
+---
+9. Margin bridge
+Splits the change in gross margin into a mix effect and a within-line effect.
+```dax
+GM % at PY Margins =
+DIVIDE (
+    SUMX (
+        VALUES ( 'Dim Product'[product_line] ),
+        [Revenue] * CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( 'Dim Date'[Date] ) )
+    ),
+    [Revenue]
+)
+
+Mix Effect (pp) = ( [GM % at PY Margins] - [Gross Margin % PY] ) * 100
+
+Within-line Effect (pp) = ( [Gross Margin %] - [GM % at PY Margins] ) * 100
+
+Bridge Value =
+SWITCH (
+    SELECTEDVALUE ( 'Margin Bridge'[Order] ),
+    1, [Gross Margin % PY] * 100,
+    2, [Mix Effect (pp)],
+    3, [Within-line Effect (pp)]
+)
+```
+For FY2025: mix is about -1.68 pp and within-line about -0.01 pp. Use a Waterfall chart (Category = `Step`, Y-axis = `Bridge Value`). The final "Total" bar is added automatically.
+---
+10. Debtors and cash
+Set the `As At Date` slicer to 30 Jun 2025.
+```dax
+Debtors Balance =
+VAR asAt = MAX ( 'As At Date'[Date] )
+RETURN
+SUMX (
+    FILTER (
+        'Fact Invoices',
+        'Fact Invoices'[invoice_date] <= asAt
+            && ( ISBLANK ( 'Fact Invoices'[settlement_date] ) || 'Fact Invoices'[settlement_date] > asAt )
+    ),
+    'Fact Invoices'[invoiced Amount]
+)
+
+Debtors Balance PY =
+VAR asAt = EDATE ( MAX ( 'As At Date'[Date] ), -12 )
+RETURN
+SUMX (
+    FILTER (
+        'Fact Invoices',
+        'Fact Invoices'[invoice_date] <= asAt
+            && ( ISBLANK ( 'Fact Invoices'[settlement_date] ) || 'Fact Invoices'[settlement_date] > asAt )
+    ),
+    'Fact Invoices'[invoiced Amount]
+)
+
+Debtors Growth % = DIVIDE ( [Debtors Balance] - [Debtors Balance PY], [Debtors Balance PY] )
+
+Overdue Amount PY =
+VAR asAt = EDATE ( MAX ( 'As At Date'[Date] ), -12 )
+RETURN
+SUMX (
+    FILTER (
+        'Fact Invoices',
+        'Fact Invoices'[invoice_date] <= asAt
+            && ( ISBLANK ( 'Fact Invoices'[settlement_date] ) || 'Fact Invoices'[settlement_date] > asAt )
+            && 'Fact Invoices'[due_date] < asAt
+    ),
+    'Fact Invoices'[invoiced Amount]
+)
+
+Debtor Days =
+VAR asAt = MAX ( 'As At Date'[Date] )
+VAR rev12 =
+    CALCULATE (
+        [Revenue],
+        FILTER ( ALL ( 'Dim Date' ), 'Dim Date'[Date] > EDATE ( asAt, -12 ) && 'Dim Date'[Date] <= asAt )
+    )
+RETURN DIVIDE ( [Debtors Balance], rev12 ) * 365
+
+Debtor Days PY =
+VAR asAt = EDATE ( MAX ( 'As At Date'[Date] ), -12 )
+VAR rev12 =
+    CALCULATE (
+        [Revenue],
+        FILTER ( ALL ( 'Dim Date' ), 'Dim Date'[Date] > EDATE ( asAt, -12 ) && 'Dim Date'[Date] <= asAt )
+    )
+RETURN DIVIDE ( [Debtors Balance PY], rev12 ) * 365
+```
+Payment terms
+```dax
+Avg Terms (days) =
+AVERAGEX (
+    'Fact Invoices',
+    DATEDIFF ( 'Fact Invoices'[invoice_date], 'Fact Invoices'[due_date], DAY )
+)
+
+Days Past Terms = [Weighted Days to Settle] - [Avg Terms (days)]
+
+Share on 60-Day Terms =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( 'Fact Invoices' ), 'Fact Invoices'[payment_terms] = 60 ),
+    COUNTROWS ( 'Fact Invoices' )
+)
+```
+`Share on 60-Day Terms` by month for Wholesale shows the terms change: it moves from 0% to 100% on 1 January 2024.
+---
+11. Trade spend
+Relationships: `Listing Fees[customer_id]` and `Trade Promotions[customer_id]` to `Dim Customer`; `Listing Fees[Period Date]`, `Trade Promotions[start_date]` and `GL[transaction_date]` to `Dim Date[Date]`.
+```dax
+Listing Fees = SUM ( 'Listing Fees'[fee] )
+
+Trade Promotions = SUM ( 'Trade Promotions'[cost] )
+
+Trade Spend = [Listing Fees] + [Trade Promotions]
+
+Trade Spend % of Revenue = DIVIDE ( [Trade Spend], [Revenue] )
+
+Ledger Trade Spend =
+CALCULATE (
+    SUMX ( 'GL', 'GL'[debit] - 'GL'[credit] ),
+    'GL'[account_code] IN { 6300, 6310 }
+)
+
+Unreconciled Trade Spend = [Trade Spend] - [Ledger Trade Spend]
+```
+Account 6300 is Marketing and Trade Spend and 6310 is Listing Fees. FY2025: about R12.9m of trade spend, R7.1m in the ledger and R5.8m unreconciled.
+---
+12. Contribution per R1
+```dax
+Cost of Capital = 0.11
+
+Debtor Financing = [Revenue] * DIVIDE ( [Weighted Days to Settle], 365 ) * [Cost of Capital]
+
+Contribution = [Gross Profit] - [Trade Spend] - [Debtor Financing]
+
+Contribution per R1 = DIVIDE ( [Contribution], [Revenue] )
+```
+FY2025 by channel: Subscription about 32.8c, Wholesale about 26.6c.
+---
+13. Size of the prize
+Create a What-if parameter (Modeling > New parameter, Numeric range): name `Revenue Shifted`, 0 to 30,000,000, increment 1,000,000, default 10,000,000. This creates the `Revenue Shifted Value` measure and a slicer.
+```dax
+Subscription Rate =
+CALCULATE ( [Contribution per R1], 'Dim Customer'[channel] = "Subscription" )
+
+Wholesale Rate =
+CALCULATE ( [Contribution per R1], 'Dim Customer'[channel] = "Wholesale" )
+
+Gain from Shifting = [Revenue Shifted Value] * ( [Subscription Rate] - [Wholesale Rate] )
+```
+> **Check:** the board paper's Figure 4 uses 12% for Wholesale, which conflicts with 26.6c in Figure 2. At the Figure 2 rates, shifting R10m is worth about R0.6m a year, not R2.0m.
+---
+14. Phases and gates
+```dax
+Total Investment = SUM ( 'Phases'[Investment] )
+
+Phase Revenue = SUM ( 'Phases'[Revenue] )
+
+Phase Contribution = SUM ( 'Phases'[Contribution] )
+
+Contribution per R1 Invested = DIVIDE ( [Phase Contribution], [Total Investment] )
+
+Gate 3 Debtor Days Falling =
+IF ( [Debtor Days] < [Debtor Days PY], "Pass", "Fail" )
+```
+The sensitivity table, gates table and the payback, cash released and Year 1 and 2 benefit figures come straight from the imported Excel model. They are supplied assumptions, not results calculated in this model.
+---
+Validation checklist
+Check	Expected
+`Revenue` and `Invoiced Value`, no filters	R921,000,020.82
+`Revenue YoY %`, FY2025	about +8.8%
+`Gross Margin Change (pp)`, FY2025	about -1.7
+`Mix Effect (pp)` and `Within-line Effect (pp)`, FY2025	about -1.68 and -0.01
+`Open Balance`	about R88.6m
+`Debtors Balance`, Wholesale, 30 Jun 2025	about R87.8m (R59.6m a year earlier)
+`Overdue Amount`, 30 Jun 2025	about R25.9m (R5.1m a year earlier)
+`Trade Spend`, FY2025	about R12.9m
