@@ -16,14 +16,14 @@ Tables used
 
 | No | File | Rows | Description |
 | ----|------------------- | ------- | ---------------------------------------------------- |
-| 1 | `sales_orders.csv` | 48 144 | 
-| 2 | `sales_lines.csv` | 168 172 |   |
-| 3 | `products.csv` | 23 | |
-| 4 |`customers.csv` | 1 400 | Every till receipt issued in the period |
-| 5 |`ar_ledger.csv` | 48 144 | gl_transactions · chart_of_accounts · cost_centres · budget  |
-| 6 |`gl_transactions.csv` | 102 003  |
-| 7 |`listing_fess.csv` | 1 392 | ar_ledger |
-| 8 | `trade_promotions.csv` | 640 | there is no allocation rule in the brief for how to split a promotion across channels or products. |
+| 1 | `sales_orders.csv` | 48 144 | One row per order - customer, order date, delivery date, channel, sales representative. |
+| 2 | `sales_lines.csv` | 168 172 |  One row per order line - SKU, units, unit price, discount, line revenue, cost of goods. |
+| 3 | `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost. |
+| 4 |`customers.csv` | 1 400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative. |
+| 5 |`ar_ledger.csv` | 48 144 |  One row per customer invoice - amount, due date, amount settled, settlement date. |
+| 6 |`gl_transactions.csv` | 102 003  |    |
+| 7 |`listing_fess.csv` | 1 392 | |
+| 8 | `trade_promotions.csv` | 640 | Promotional support given to a customer on a SKU. |
 
 
 Left out
