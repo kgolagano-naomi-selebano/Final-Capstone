@@ -1,10 +1,12 @@
 ## 🧠 Project Name: Sizwe Coffee (Pty) Ltd ➡️ Revenue Analytics Final Capstone
 Capstone Project showcasing my end-to-end skills
 
+## 🎯 Project Overview
 
-## 📌 Table of contents
+Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. 
 
-- [Project overview](#-project-overview)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/present.png?raw=true)## 📌 Table of contents
+
 - [Tools & skills used](#-tools--skills-used)
 - [How the tables connect](#-how-the-tables-connect)
 - [Skills demonstrated](#-skills-demonstrated)
@@ -13,9 +15,15 @@ Capstone Project showcasing my end-to-end skills
 - [References](#-references)
 - [About me](#-about-me)
 
-## 🎯 Project Overview
 
-Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. She has given you the full dataset and two instructions. The five phases of the project were identied:
+
+#### 📌The problem
+
+- Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
+- Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
+
+
+She has given you the full dataset and two instructions. The five phases of the project were identied:
 
 ➡️ Phase 1 - Understand the business
 
@@ -27,12 +35,8 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 ➡️ Phase 5 - Present it
 
-https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/26dff6c7ac1eee7196f73cb286aea90806a2b07d/Five%20Phases%20For%20Captone/business.questions.md
 
-#### 📌 Hyphothesis Tested aimed at answering the question of what happened
 
-- Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
-- Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
 
 ## 💻 Tools & skills used
 
