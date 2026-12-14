@@ -162,39 +162,6 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 ## 📁 Project structure
 
-'''
-Final-Capstone/
-├── README.md                          ← You are here
-│
-├── data/                              ← Sizwe Coffee source tables (CSV)
-│   ├── CommercialCosts/               ← listing_fees, trade_promotions
-│   ├── Finance/                       ← gl_transactions, chart_of_accounts, cost_centres, budget
-│   ├── Receivables/                   ← ar_ledger
-│   ├── Sales/                         ← sales_orders, sales_lines, products, customers, reps, rep_visits
-│   └── Supply/                        ← ap_invoices, ap_payments, vendors, purchase_orders, stock_on_hand
-│
-├── docs/                              ← Supporting documents
-│   ├── Query Images Phase 2/          ← Screenshots of Phase 2 query results
-│   ├── Query Images Phase 3/          ← Screenshots of Phase 3 query results
-│   ├── DAX_measures                   ← All DAX measures
-│   ├── business-questions.md          ← The questions this project answers
-│   └── solutions.md                   ← Solutions to the questions
-│
-├── 01_ERD.png                         ← Entity relationship diagram
-├── 02_analysis.sql                    ← Every query, in phase order
-├── 03_analysis.ipynb.html             ← Python notebook, run
-├── 04_model.xlsx                      ← Venture model (assumptions on own sheet)
-├── 05_pack.html                       ← Supporting dashboard
-├── 06_board_paper.pdf                 ← Board paper (4 pages max)
-├── 07_presentation.pdf                ← 15-minute slides
-├── 07_presenation_slides.pptx         ← Editable slides
-│
-├── Overall.png                        ← Dashboard: control total
-├── Margin fall.png                    ← Dashboard: margin diagnosis
-├── Cash.png                           ← Dashboard: cash and hidden costs
-├── Proposal.png                       ← Dashboard: venture case
-└── present.png                        ← Presentation screenshot
-'''
 
 ## 📚 What I learned
 
@@ -218,7 +185,20 @@ Resources and references used while building this project:
 - PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
 - SQLBI articles by Marco Russo and Alberto Ferrari — particularly their patterns on time intelligence and ranking measures
 - Storytelling with Data, Cole Nussbaumer Knaflic — for dashboard layout and colour discipline
+  
 
+Final-Capstone/
+|-- README.md                  <- You are here
+|-- data/                      <- Sizwe Coffee source tables (CSV)
+|   |-- CommercialCosts/
+|   |-- Finance/
+|   |-- Receivables/
+|   |-- Sales/
+|   `-- Supply/
+|-- docs/                      <- Supporting documents
+|-- 01_ERD.png                 <- Entity relationship diagram
+|-- 02_analysis.sql            <- Every query, in phase order
+`-- 07_presentation.pdf        <- 15-minute slides
 
 ---
 
