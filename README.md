@@ -9,11 +9,14 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 ![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/present.png?raw=true)## 📌 Table of contents
 
 - [The problem](#-the-problem)
+- [What I built](#-what-i-built)
 - [Tools & skills used](#-tools--skills-used)
-- [How the tables connect](#-how-the-tables-connect)
-- [Skills demonstrated](#-skills-demonstrated)
-- [How to run](#-how-to-run)
+- [The dataset](#-the-dataset)
+- [Data quality issues](#-data-quality-issues)
+- [Data model](#-data-model)
 - [Key insights](#-key-insights)
+- [Dashboards](#-dashboards)
+- [Project structure](#-project-structure)
 - [References](#-references)
 - [About me](#-about-me)
 
@@ -109,7 +112,7 @@ The database uses a classic **star schema** with one fact table and four dimensi
 - Native fit for Power BI's relationship engine
 - Easy for non-technical stakeholders to read
 
-## 🔍 Key findings
+## 🔍 Key insights
 
 1. Revenue grew but gross margin fell from 34.7% to 33.0%. The fall is product mix, not discounting.
 2. Low margin Bulk Commercial grew and took share.Phase 3 shows cash is stuck in Wholesale debtors. Debtors rose, overdue rose, and collection days rose.
@@ -167,7 +170,7 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 ```
 
 ---
-├## 📁 Project structure
+## 📁 Project structure
 
 
 Final-Capstone/
