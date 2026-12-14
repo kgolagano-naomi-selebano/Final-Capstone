@@ -108,9 +108,9 @@ Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose fro
 | Did each coffee get less profitable on its own?  | ∼0.01 points |Also almost nothing. Capsules, House Blend, Single Origin, Bulk - every single one made almost exactly the same profit per R1 as last year. Bulk was still 19.9%. |
 | Did we just sell more of the cheap coffee? | -1.64 points | Yes. This is almost the whole fall.Bulk Commercial went from 25% of what you sell to 34% of what you sell. And Bulk only makes 20% profit, while the others make 36% to 44%. | 
 
-(02_analysis.sql)[03_analysis.sql]
+[02_analysis.sql](02_analysis.sql)
 
-(03_analysis.ipynb)[03_analysis.ipynb]
+[03_analysis.ipynb](03_analysis.ipynb.html)
 
 ----
 ## 🎯 Phase 3 - Follow the cash
