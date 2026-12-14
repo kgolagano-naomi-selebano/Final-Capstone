@@ -158,65 +158,7 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 **Designed to answer:**
 - Where should the next 5m go?
-
-## 📁 Project structure
-
----
-
-sizwe coffee-revenues-analysis/
-├── README.md ← You are here
-├── LICENSE
-├── .gitignore
-│
-├── data/
-│ ├── CommercialCosts ← listing_fees • trade_promotions 
-│ ├── Finance ← gl_transactions • chart_of_accounts • cost_centres • budget 
-│ ├── Receivables ← ar_ledger
-│ ├── Sales ← sales_orders • sales_lines • products • customers • reps • rep_visits 
-│ ├── Supply ← ap_invoices • ap_payments • vendors • purchase_orders • stock_on_hand
-│ 
-├── sql/
-│ ├── 01_create_schema.sql ← Tables, keys, indexes
-│ ├── 02_seed_data.sql ← Small sample data
-│ ├── 03_generate_data.sql ← Generate 50k sales rows
-│ ├── 04_analysis_queries.sql ← Phase 2, 3, 4
-│ └── 05_data_quality_checks.sql ← Automated DQ checks
-│
-├── powerbi/
-│ ├── 05_pack_dashboard← Power BI report file
-│ ├── dax_measures.md ← All DAX measures
-│ 
-├── images/
-│ ├── erd_diagram.png ← Star schema diagram
-│ ├── dashboard_executive.png ← Executive dashboard screenshot
-│ └── dashboard_product.png ← Product dashboard screenshot
-│
-└── docs/
-├── business-questions.md ← The 15 questions this project answers
-├── solutions.md ← Solutions to the questions
-├── data-quality.md ← All DQ issues, decisions, and impact
-└── methodology.md ← How I built it, end to end
-
-
-Final-Capstone/
-├── README.md                    <- You are here
-├── data/                        <- Sizwe CSVs
-│   ├── Sales: sales_orders, sales_lines, products, customers, reps, rep_visits
-│   ├── Receivables: ar_ledger
-│   ├── Commercial costs: listing_fees, trade_promotions
-│   ├── Finance: gl_transactions, chart_of_accounts, cost_centres, budget
-│   └── Supply: ap_invoices, ap_payments, vendors, purchase_orders, stock_on_hand
-├── docs/                        <- Supporting documents
-├── 01_ERD.png                   <- Entity relationship diagram
-├── 02_analysis.sql              <- Every query, in phase order
-├── 03_analysis.ipynb.html       <- Python notebook, run
-├── 04_model.xlsx                <- Venture model
-├── 05_pack.html                 <- Supporting dashboard
-├── 06_board_paper.pdf           <- Board paper
-├── 07_presentation.pdf          <- 15-minute slides
-├── 07_presentation_slides.pptx  <- Editable slides
-└── Cash.png, Margin fall.png, Overall.png, Proposal.png, present.png  <- Dashboard screenshots
-
+- 
 
 ## 📁 Project structure
 
@@ -253,41 +195,7 @@ Final-Capstone/
 ├── Proposal.png                       ← Dashboard: venture case
 └── present.png                        ← Presentation screenshot
 
-nova-retail-sales-analysis/
-├── README.md                          ← You are here
-├── LICENSE
-├── .gitignore
-│
-├── data/
-│   ├── dim_date.csv                   ← Calendar dimension (1,096 rows)
-│   ├── dim_product.csv                ← Product dimension (20 rows)
-│   ├── dim_store.csv                  ← Store dimension (10 rows)
-│   ├── dim_customer.csv               ← Customer dimension (5,000 rows)
-│   ├── fact_sales.csv                 ← Sales fact table (~50,000 rows)
-│   └── README.md                      ← Notes on the synthetic dataset
-│
-├── sql/
-│   ├── 01_create_schema.sql           ← Tables, keys, indexes
-│   ├── 02_seed_data.sql               ← Small sample data
-│   ├── 03_generate_data.sql           ← Generate 50k sales rows
-│   ├── 04_analysis_queries.sql        ← The 10 business queries
-│   └── 05_data_quality_checks.sql     ← Automated DQ checks
-│
-├── powerbi/
-│   ├── nova_retail_dashboard.pbix     ← Power BI report file
-│   ├── dax_measures.md                ← All DAX measures documented
-│   └── README.md                      ← How to open the .pbix file
-│
-├── images/
-│   ├── erd_diagram.png                ← Star schema diagram
-│   ├── dashboard_executive.png        ← Executive dashboard screenshot
-│   └── dashboard_product.png          ← Product dashboard screenshot
-│
-└── docs/
-    ├── business-questions.md          ← The 15 questions this project answers
-    ├── data-dictionary.md             ← Every table and column documented
-    ├── data-quality.md                ← All DQ issues, decisions, and impact
-    └── methodology.md                 ← How I built it, end to end
+
 ---
 
 ## 📚 What I learned
