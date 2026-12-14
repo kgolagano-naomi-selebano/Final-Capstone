@@ -79,8 +79,8 @@ The full dataset lives in [data/](data) as five CSV files. It's **fully syntheti
 | 3 | `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost. |
 | 4 |`customers.csv` | 1 400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative. |
 | 5 |`ar_ledger.csv` | 48 144 |  One row per customer invoice - amount, due date, amount settled, settlement date. |
-| 6 |`gl_transactions.csv` | 102 003  |    |
-| 7 |`listing_fess.csv` | 1 392 | |
+| 6 |`gl_transactions.csv` | 102 003  | One row per journal line.   |
+| 7 |`listing_fess.csv` | 1 392 | One row per customer, SKU and month. |
 | 8 | `trade_promotions.csv` | 640 | Promotional support given to a customer on a SKU. |
 
 
