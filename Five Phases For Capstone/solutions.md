@@ -58,7 +58,7 @@ Left out
 
 ##### 1) ➡️ By Total: 
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%201%20Total%20.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%201%20Total%20.png?raw=true)
 
 **Rules out**: Sizwe Coffee sold less. So this is not a shrinking-business story. Not lost sales dragging margin down.
 
@@ -67,7 +67,7 @@ Left out
 
 ##### 2.1) ➡️  By Channel:
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%202.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%202.png?raw=true)
 
 **Rules out**: Channel revenue mix shift: if the margin had fallen because Sizwe Coffee shifted sales from the high-margin channel to the low-margin channel, the output results would see: One channel's share go up, the other's go down, and the channels have different margins. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years; the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are almost the same.
 
@@ -76,9 +76,9 @@ Left out
 ###### 3) ➡️ By product line
 
                                   Query
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.1.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%203.1.png?raw=true)
                                   Output
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%203.2%20.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%203.2%20.png?raw=true)
 
 **Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Every product became less profitableBroad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
 
@@ -86,9 +86,10 @@ Left out
 
 ###### D ➡️ Data points you: Discounting
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/B%20Query%204.png?raw=true)
 
-**Rules Oout:** Discounting is ruled out as a main cause for the decline (−0.05pp of 1.69). Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. If discounting had been the driver, you'd need to see discount % jump by 1-2pp, not 0.08pp. And you'd have seen it in the product-line cell too (line margins would have compressed) they didn't.
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%204.png?raw=true)
+
+**Rules Out:** Discounting is ruled out as a main cause for the decline (−0.05pp of 1.69). Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. If discounting had been the driver, you'd need to see discount % jump by 1-2pp, not 0.08pp. And you'd have seen it in the product-line cell too (line margins would have compressed) they didn't.
 
 **Rules in**: Product / mix effect: -1.64ppThat's 97% of the fall, in this decomposition. It lines up almost exactly with your other decomposition:Earlier mix/rate decomposition: Mix -1.6845pp, Rate -0.0021ppThis discount decomposition: Discount -0.05pp, Mix -1.64ppTwo different methods, same answer. That's very strong for the write-up.It also reframes your first cell: "COGS grew +11.66% vs revenue +8.84%" is the symptom, not the mechanism. Sizwe Coffee sold a different, lower-margin basket of products. Discount rates flat (5.76% → 5.84%), discount effect negligible: Sizwe grew revenue at unchanged pricing, and paid for it in blend dilution, not in margin giveaway.
 
@@ -96,7 +97,7 @@ Left out
 
 Almost the entire gross margin decline is explained by the change in product mix.
 
-![image](https://github.com/kgolaganonaomi1-afk/Final-Capstone/blob/main/Phase%202/%20B%20Query%205.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/%20B%20Query%205.png?raw=true)
 
 Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose from R441 million to R480 million (up almost 9%). But for every R100 of coffee sold, the company kept R33.00 as gross profit, down from R34.69 the year before. That drop looks small, but on R480 million of sales it means about R8.1 million less profit than if the profit rate had held steady. Sizwe Cofee didn't lose margin because they got worse at selling coffee. Margin was lost because more of the cheap coffee and less of the expensive coffee. The coffees themselves are just as profitable as last year. Either sell more fancy coffee again, or implement ways to make Bulk more profitable, or accept the lower margin because Bulk brings volume.
 
