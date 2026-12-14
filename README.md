@@ -6,7 +6,9 @@ Capstone Project showcasing my end-to-end skills
 
 Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. 
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/present.png?raw=true)## 📌 Table of contents
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/present.png?raw=true)
+
+## 📌 Table of contents
 
 - [The problem](#-the-problem)
 - [What I built](#-what-i-built)
