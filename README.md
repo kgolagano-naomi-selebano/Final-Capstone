@@ -117,7 +117,7 @@ The database uses a classic **star schema** with one fact table and four dimensi
 ## 📁 Project structure
 
 ```
-nova-retail-sales-analysis/
+sizwe coffee-revenues-analysis/
 ├── README.md ← You are here
 ├── LICENSE
 ├── .gitignore
@@ -133,7 +133,7 @@ nova-retail-sales-analysis/
 │ ├── 01_create_schema.sql ← Tables, keys, indexes
 │ ├── 02_seed_data.sql ← Small sample data
 │ ├── 03_generate_data.sql ← Generate 50k sales rows
-│ ├── 04_analysis_queries.sql ← Phase 2, , 4
+│ ├── 04_analysis_queries.sql ← Phase 2, 3, 4
 │ └── 05_data_quality_checks.sql ← Automated DQ checks
 │
 ├── powerbi/
@@ -151,6 +151,7 @@ nova-retail-sales-analysis/
 ├── data-quality.md ← All DQ issues, decisions, and impact
 └── methodology.md ← How I built it, end to end
 
+----
 
 ## 🗂️ Data model
 
