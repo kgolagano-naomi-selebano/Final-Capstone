@@ -117,11 +117,11 @@ The database uses a classic **star schema** with one fact table and four dimensi
 
 ## 📊 Dashboards
 
-### Revenue AnalysiSituation overview
+### Revenue Analysis: Situation overview
 
 Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) and The board on the overall revenue analysis.
 
-![images](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%208.png?raw=true)
+![images](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Overall.png?raw=true)
 
 **Designed to answer:**
 - Is revenue growing year-on-year?
