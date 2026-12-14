@@ -56,7 +56,16 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
   
 ## 📦 The dataset
 
-
+| No | File        | Rows      | Description |
+| ----|------------------- | ----------- | ---------------------------------------------------- |
+| 1 | `sales_orders.csv` | 48 144 | One row per order - customer, order date, delivery date, channel, sales representative. |
+| 2 | `sales_lines.csv` | 168 172 |  One row per order line - SKU, units, unit price, discount, line revenue, cost of goods. |
+| 3 | `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost. |
+| 4 |`customers.csv` | 1 400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative. |
+| 5 |`ar_ledger.csv` | 48 144 |  One row per customer invoice - amount, due date, amount settled, settlement date. |
+| 6 |`gl_transactions.csv` | 102 003  |    |
+| 7 |`listing_fess.csv` | 1 392 | |
+| 8 | `trade_promotions.csv` | 640 | Promotional support given to a customer on a SKU. |
 
 
 ## 🔍 Key findings
