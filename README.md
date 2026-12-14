@@ -158,8 +158,6 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 **Designed to answer:**
 - Where should the next 5m go?
-  
-
 
 ## 📁 Project structure
 
@@ -241,4 +239,7 @@ If you found this project useful, give it a ⭐ on GitHub.
 *Built as part of the Witle Academy Data Analytics Programme.*
 
 ---
+
+  
+
 
