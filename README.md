@@ -23,7 +23,7 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - [About me](#-about-me)
 
 
-## 📌The problem
+## 📌 The problem
 
 - Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
 - Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
@@ -50,12 +50,12 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
 
 A complete analytics pipeline from raw schema design to executive-ready dashboards:
 
-1. **Designed a star schema** optimised for analytical queries and Power BI performance.
-2. **Built the database in PostgreSQL** with idempotent SQL scripts for schema, seed data, and ~50,000 generated transactions across 3 years.
-3. **Ran a full data quality audit** — orphan keys, duplicates, range violations, casing, completeness — documented every issue and the resolution decision.
-4. **Wrote 10 analytical SQL queries** covering revenue, product mix, customer segmentation, geographic performance, and discount impact.
-5. **Built two Power BI dashboards** — an Executive Overview and a Product Performance dashboard — driven by 20+ DAX measures.
-6. **Documented everything** - easy to follow through for a new analyst to pick up the project and run it end-to-end in under an hour.
+1. **Designed a star schema** 
+2. **Built the database in PostgreSQL** 
+3. **Ran a full data quality audit**
+4. **Wrote 10 analytical SQL queries** 
+5. **Built two Power BI dashboards** 
+6. **Documented everything** 
 
 
 ## 💻 Tools & skills used
