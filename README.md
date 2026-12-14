@@ -176,28 +176,40 @@ nova-retail-sales-analysis/
 │   ├── fact_sales.csv                 ← Sales fact table (~50,000 rows)
 │   └── README.md                      ← Notes on the synthetic dataset
 │
-├── sql/
-│   ├── 01_create_schema.sql           ← Tables, keys, indexes
-│   ├── 02_seed_data.sql               ← Small sample data
-│   ├── 03_generate_data.sql           ← Generate 50k sales rows
-│   ├── 04_analysis_queries.sql        ← The 10 business queries
-│   └── 05_data_quality_checks.sql     ← Automated DQ checks
+├## 📁 Project structure
+
+
+Final-Capstone/
+├── README.md                          ← You are here
 │
-├── powerbi/
-│   ├── nova_retail_dashboard.pbix     ← Power BI report file
-│   ├── dax_measures.md                ← All DAX measures documented
-│   └── README.md                      ← How to open the .pbix file
+├── data/                              ← Sizwe Coffee source tables (CSV)
+│   ├── CommercialCosts/               ← listing_fees, trade_promotions
+│   ├── Finance/                       ← gl_transactions, chart_of_accounts, cost_centres, budget
+│   ├── Receivables/                   ← ar_ledger
+│   ├── Sales/                         ← sales_orders, sales_lines, products, customers, reps, rep_visits
+│   └── Supply/                        ← ap_invoices, ap_payments, vendors, purchase_orders, stock_on_hand
 │
-├── images/
-│   ├── erd_diagram.png                ← Star schema diagram
-│   ├── dashboard_executive.png        ← Executive dashboard screenshot
-│   └── dashboard_product.png          ← Product dashboard screenshot
+├── docs/                              ← Supporting documents
+│   ├── Query Images Phase 2/          ← Screenshots of Phase 2 query results
+│   ├── Query Images Phase 3/          ← Screenshots of Phase 3 query results
+│   ├── DAX_measures                   ← All DAX measures
+│   ├── business-questions.md          ← The questions this project answers
+│   └── solutions.md                   ← Solutions to the questions
 │
-└── docs/
-    ├── business-questions.md          ← The 15 questions this project answers
-    ├── data-dictionary.md             ← Every table and column documented
-    ├── data-quality.md                ← All DQ issues, decisions, and impact
-    └── methodology.md                 ← How I built it, end to end
+├── 01_ERD.png                         ← Entity relationship diagram
+├── 02_analysis.sql                    ← Every query, in phase order
+├── 03_analysis.ipynb.html             ← Python notebook, run
+├── 04_model.xlsx                      ← Venture model (assumptions on own sheet)
+├── 05_pack.html                       ← Supporting dashboard
+├── 06_board_paper.pdf                 ← Board paper (4 pages max)
+├── 07_presentation.pdf                ← 15-minute slides
+├── 07_presenation_slides.pptx         ← Editable slides
+│
+├── Overall.png                        ← Dashboard: control total
+├── Margin fall.png                    ← Dashboard: margin diagnosis
+├── Cash.png                           ← Dashboard: cash and hidden costs
+├── Proposal.png                       ← Dashboard: venture case
+└── present.png                        ← Presentation screenshot
 ```
 
 ---
