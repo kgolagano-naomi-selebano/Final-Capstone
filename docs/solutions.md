@@ -119,19 +119,19 @@ Revenue grew and the business still ran short of money. Explain that. Look at wh
 
 ##### 3.1) ➡️ Cash is sitting in debtors at year end:
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%201.png?raw=true)
 
 For FY25, Customers owe Sizwe Coffee R88.6 million at year-end, and R25.9 million of that is already late.
 
 ##### 3.2) ➡️ Collection duration
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%202.png?raw=true)
 
 Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25). 
 
 ##### 3.3) ➡️ Collection duration per Channel
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%203.png?raw=true)
 
 Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
 
@@ -143,7 +143,7 @@ Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices 
 
 ##### ➡️ Cash sitting in the debtors book at year end quantified
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%204.png?raw=true)
 
 FY2024: Total debtors ~R10.6m, of which R5.1m was already overdue FY2025: Total debtors R88.6m, of which R25.9m was already overdue. So in one year, the amount customers owe Sizwe Coffee grew about 8x, and the late part grew 5x. Sizwe Coffee sold a lot more, but it didn't collect it. R88.6m is sitting in the debtors' book at 30 June 2025 instead of in the bank, and R25.9m of that is already late.
 
@@ -151,26 +151,27 @@ FY2024: Total debtors ~R10.6m, of which R5.1m was already overdue FY2025: Total 
 
 #####  ➡️ Sizwe_listing_fees: Fees charged for listing products with customers
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%205.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%205.png?raw=true)
 
 Listing fees went down slightly in FY2025, from R7,405,500 to R7,207,500, which is R198,000 less than FY24. However, this small decrease does not mean the problem is gone, because Sizwe Coffee still lost over R7.2 million to listing fees. 
 
 ##### ➡️ Sizwe_trade_promotions: Promotional costs incurred to sell products to customers. These costs can reduce the profit Sizwe actually.
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%206.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%206.png?raw=true)
 
 In addition to listing fees, Sizwe Coffee spent R6,479,178 on 338 promotions in FY2024 and R5,733,763 on 302 promotions in FY2025. Together, listing fees and promotions totalled R13.9 million in FY2024 and R12.9 million in FY2025. These are real costs of selling to Wholesale that do not appear in cost of sales, so gross margin looks better than the cash Sizwe Coffee actually keeps.
 
 ##### ➡️ Channel/s carrying listing fees
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%207.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%207.png?raw=true)
+
 
 All listing fees are by Wholesale Channel, split almost equally between Grocery Chain (R7,374,000) and Hotel Group (R7,239,000) over the two years, while the Subscription Channel bears none of this cost. Wholesale Channel looks big in sales, but it carries all the hidden costs.
 
 
 ##### ➡️ Channel/s carrying promotional costs
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%208.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%203/C%20Query%208.png?raw=true)
 
 All promotions are paid by Wholesale only — 640 promotions costing R12,212,942 over the two years. Subscription had 800 customers but 0 promotions and R0 cost.
 
