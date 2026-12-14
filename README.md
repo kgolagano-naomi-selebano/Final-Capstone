@@ -121,10 +121,9 @@ The database uses a classic **star schema** with one fact table and four dimensi
 
 Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) and The board on the overall revenue analysis.
 
-![images](
+![images](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%208.png?raw=true)
 
 **Designed to answer:**
-
 - Is revenue growing year-on-year?
 - Why margin fell?
 
@@ -132,7 +131,8 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 Built for understanding where the margin fell.
 
-![images](
+![images](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Margin%20fall.png?raw=true)
+
 
 **Designed to answer:**
 - Was discounting the reason behind the margin fall?
@@ -142,10 +142,23 @@ Built for understanding where the margin fell.
 
 ## Cash
 
+Built for understand where our money is sitting.
+
+**Designed to answer:**
 - Where is our cash sittting?
 - Are debtors taking long to pay
 
-[docs](docs/solutions.md)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Cash.png?raw=true)
+
+## Proposal venture
+
+Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Manager) and The board on the where to invest the next R5m.
+
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Proposal.png?raw=true)
+
+**Designed to answer:**
+- Where should the next 5m go?
+  
 
 
 ## 📁 Project structure
@@ -157,11 +170,11 @@ sizwe coffee-revenues-analysis/
 ├── .gitignore
 │
 ├── data/
-│ ├── CommercialCosts ← listing_fees · trade_promotions 
-│ ├── Finance ← gl_transactions · chart_of_accounts · cost_centres · budget 
+│ ├── CommercialCosts ← listing_fees • trade_promotions 
+│ ├── Finance ← gl_transactions • chart_of_accounts • cost_centres • budget 
 │ ├── Receivables ← ar_ledger
-│ ├── Sales ← sales_orders · sales_lines · products · customers · reps · rep_visits 
-│ ├── Supply ← ap_invoices · ap_payments · vendors · purchase_orders · stock_on_hand
+│ ├── Sales ← sales_orders • sales_lines • products • customers • reps • rep_visits 
+│ ├── Supply ← ap_invoices • ap_payments • vendors • purchase_orders • stock_on_hand
 │ 
 ├── sql/
 │ ├── 01_create_schema.sql ← Tables, keys, indexes
@@ -228,3 +241,4 @@ If you found this project useful, give it a ⭐ on GitHub.
 *Built as part of the Witle Academy Data Analytics Programme.*
 
 ---
+
