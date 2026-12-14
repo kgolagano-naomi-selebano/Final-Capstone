@@ -160,21 +160,6 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 - Where should the next 5m go?
 - 
 
-## 📁 Project structure
-
-```
-nova-retail-sales-analysis/
-├── README.md                          ← You are here
-├── LICENSE
-├── .gitignore
-│
-├── data/
-│   ├── dim_date.csv                   ← Calendar dimension (1,096 rows)
-│   ├── dim_product.csv                ← Product dimension (20 rows)
-│   ├── dim_store.csv                  ← Store dimension (10 rows)
-│   ├── dim_customer.csv               ← Customer dimension (5,000 rows)
-│   ├── fact_sales.csv                 ← Sales fact table (~50,000 rows)
-│   └── README.md                      ← Notes on the synthetic dataset
 │
 ├## 📁 Project structure
 
