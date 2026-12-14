@@ -16,7 +16,7 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - [References](#-references)
 - [About me](#-about-me)
 
-### 📌The problem
+## 📌The problem
 
 - Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
 - Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
