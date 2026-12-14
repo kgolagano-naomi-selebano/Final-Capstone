@@ -58,7 +58,7 @@ Left out
 
 ##### 1) ➡️ By Total: 
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%201%20Total%20.png?raw=true)
+![image](
 
 **Rules out**: Sizwe Coffee sold less. So this is not a shrinking-business story. Not lost sales dragging margin down.
 
@@ -67,7 +67,7 @@ Left out
 
 ##### 2.1) ➡️  By Channel:
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%202.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%201%20Total%20.png?raw=true)
 
 **Rules out**: Channel revenue mix shift: if the margin had fallen because Sizwe Coffee shifted sales from the high-margin channel to the low-margin channel, the output results would see: One channel's share go up, the other's go down, and the channels have different margins. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years; the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are almost the same.
 
@@ -76,9 +76,9 @@ Left out
 ###### 3) ➡️ By product line
 
                                   Query
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%203.1.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%203.1.png?raw=true)
                                   Output
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%203.2%20.png?raw=true)
+![image]((https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%203.2%20.png?raw=true))
 
 **Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Every product became less profitableBroad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
 
@@ -87,7 +87,7 @@ Left out
 ###### D ➡️ Data points you: Discounting
 
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/B%20Query%204.png?raw=true)
+![image](
 
 **Rules Out:** Discounting is ruled out as a main cause for the decline (−0.05pp of 1.69). Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. If discounting had been the driver, you'd need to see discount % jump by 1-2pp, not 0.08pp. And you'd have seen it in the product-line cell too (line margins would have compressed) they didn't.
 
@@ -97,7 +97,7 @@ Left out
 
 Almost the entire gross margin decline is explained by the change in product mix.
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%202/%20B%20Query%205.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/%20B%20Query%205.png?raw=true)
 
 Sizwe Coffee sold more coffee in FY25 than ever last year (FY24). Sales rose from R441 million to R480 million (up almost 9%). But for every R100 of coffee sold, the company kept R33.00 as gross profit, down from R34.69 the year before. That drop looks small, but on R480 million of sales it means about R8.1 million less profit than if the profit rate had held steady. Sizwe Cofee didn't lose margin because they got worse at selling coffee. Margin was lost because more of the cheap coffee and less of the expensive coffee. The coffees themselves are just as profitable as last year. Either sell more fancy coffee again, or implement ways to make Bulk more profitable, or accept the lower margin because Bulk brings volume.
 
@@ -118,19 +118,19 @@ Revenue grew and the business still ran short of money. Explain that. Look at wh
 
 ##### 3.1) ➡️ Cash is sitting in debtors at year end:
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%201.png?raw=true)
+![image](
 
 For FY25, Customers owe Sizwe Coffee R88.6 million at year-end, and R25.9 million of that is already late.
 
 ##### 3.2) ➡️ Collection duration
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%202.png?raw=true)
+![image](
 
 Average collection time for paid invoices rose 31.5 (FY24) to 49.6 days (FY25). 
 
 ##### 3.3) ➡️ Collection duration per Channel
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%203.png?raw=true)
+![image](
 
 Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices late. Subscription customers paid in 3.80 days on 30-day terms, with 0.00% late.
 
@@ -142,7 +142,7 @@ Wholesale customers paid in 84.10 days on 60-day terms, with 91.90% of invoices 
 
 ##### ➡️ Cash sitting in the debtors book at year end quantified
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/Five%20Phases%20For%20Capstone/Query%20Images%20Phase%203/C%20Query%204.png?raw=true)
+![image](
 
 FY2024: Total debtors ~R10.6m, of which R5.1m was already overdue FY2025: Total debtors R88.6m, of which R25.9m was already overdue. So in one year, the amount customers owe Sizwe Coffee grew about 8x, and the late part grew 5x. Sizwe Coffee sold a lot more, but it didn't collect it. R88.6m is sitting in the debtors' book at 30 June 2025 instead of in the bank, and R25.9m of that is already late.
 
