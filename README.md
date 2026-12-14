@@ -38,6 +38,8 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
 
 [docs](docs/business-questions.md)
 
+[docs](doc/solutions.md)
+
 
 ## 🛠️ What I built
 
