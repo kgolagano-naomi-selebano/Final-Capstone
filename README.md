@@ -1,6 +1,7 @@
 ## 🧠 Project Name: Sizwe Coffee (Pty) Ltd ➡️ Revenue Analytics Final Capstone
 Capstone Project showcasing my end-to-end skills
 
+
 ## 🎯 Project Overview
 
 Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year before. On the face of it, a good year. The board does not think so. Gross margin fell from 34.7% to 33.0%. The overdraft was drawn on twice in a year when revenue grew. Nobody at the June board meeting could explain either, and the management pack did not help, because every segment and every channel in it looks roughly the same. Nomsa Dlamini, the Financial Director, has brought you in ahead of the strategy session in three weeks. 
@@ -15,6 +16,7 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - [Key insights](#-key-insights)
 - [References](#-references)
 - [About me](#-about-me)
+
 
 ## 📌The problem
 
@@ -35,6 +37,7 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
 ➡️ Phase 5 - Present it
 
 [docs](docs/business-questions.md)
+
 
 ## 🛠️ What I built
 
@@ -92,7 +95,17 @@ This dataset is not messy in the same ways real retail data is messy. Data profi
 If you just want to look at the data, the CSV files in `data/` open directly in Excel, Power BI, Python, or any SQL tool that supports CSV import. No database setup required.
 
 
+## 🗂️ Data model
 
+The database uses a classic **star schema** with one fact table and four dimensions.
+
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/01_ERD.png?raw=true)
+
+**Why star schema?**
+
+- Fast analytical queries (small number of joins)
+- Native fit for Power BI's relationship engine
+- Easy for non-technical stakeholders to read
 
 ## 🔍 Key findings
 
@@ -100,46 +113,6 @@ If you just want to look at the data, the CSV files in `data/` open directly in 
 
 [docs](docs/business-questions.md)
 
-
-
----
-
-## 💻 Tools & skills used
-
-**Tools**
-- PostgreSQL 15 (could be ported to SQL Server or MySQL with minor changes)
-- Power BI Desktop
-- DAX
-- VS Code with the SQLTools extension
-- Git and GitHub
-
-**Skills**
-- Dimensional modelling (star schema design)
-- SQL — CTEs, window functions, ranking, time intelligence
-- DAX — time intelligence, ranking, customer cohort logic
-- Data validation and reconciliation
-- Data quality auditing and remediation
-- Dashboard design — KPI hierarchy, audience-led layout, colour discipline
-- Technical writing and documentation
-
-
----
-
-[
----
-
-
-Alternatively, use `\COPY` to load the CSVs in `data/` directly into the tables created by `01_create_schema.sql`.
-
-**Step 2 — Open the Power BI report**
-
-1. Open `powerbi/nova_retail_dashboard.pbix` in Power BI Desktop.
-2. When prompted, point the connection at your local `nova_retail` database.
-3. Click **Refresh**.
-
-> **Note on the .pbix file:** if you're viewing this on GitHub, the `.pbix` file is binary and won't render. Download it and open it in Power BI Desktop. The screenshots in this README show the dashboards as they appear when opened.
-
----
 
 ## 📁 Project structure
 
@@ -150,25 +123,23 @@ nova-retail-sales-analysis/
 ├── .gitignore
 │
 ├── data/
-│ ├── dim_date.csv ← Calendar dimension (1,096 rows)
-│ ├── dim_product.csv ← Product dimension (20 rows)
-│ ├── dim_store.csv ← Store dimension (10 rows)
-│ ├── dim_customer.csv ← Customer dimension (5,000 rows)
-│ ├── fact_sales.csv ← Sales fact table (~50,000 rows)
-│ └── README.md ← Notes on the synthetic dataset
-│
+│ ├── CommercialCosts ← listing_fees · trade_promotions 
+│ ├── Finance ← gl_transactions · chart_of_accounts · cost_centres · budget 
+│ ├── Receivables ← ar_ledger
+│ ├── Sales ← sales_orders · sales_lines · products · customers · reps · rep_visits 
+│ ├── Supply ← ap_invoices · ap_payments · vendors · purchase_orders · stock_on_hand
+│ 
 ├── sql/
 │ ├── 01_create_schema.sql ← Tables, keys, indexes
 │ ├── 02_seed_data.sql ← Small sample data
 │ ├── 03_generate_data.sql ← Generate 50k sales rows
-│ ├── 04_analysis_queries.sql ← The 10 business queries
+│ ├── 04_analysis_queries.sql ← Phase 2, , 4
 │ └── 05_data_quality_checks.sql ← Automated DQ checks
 │
 ├── powerbi/
-│ ├── nova_retail_dashboard.pbix ← Power BI report file
-│ ├── dax_measures.md ← All DAX measures documented
-│ └── README.md ← How to open the .pbix file
-│
+│ ├── 05_pack_dashboard← Power BI report file
+│ ├── dax_measures.md ← All DAX measures
+│ 
 ├── images/
 │ ├── erd_diagram.png ← Star schema diagram
 │ ├── dashboard_executive.png ← Executive dashboard screenshot
@@ -176,12 +147,10 @@ nova-retail-sales-analysis/
 │
 └── docs/
 ├── business-questions.md ← The 15 questions this project answers
-├── data-dictionary.md ← Every table and column documented
+├── solutions.md ← Solutions to the questions
 ├── data-quality.md ← All DQ issues, decisions, and impact
 └── methodology.md ← How I built it, end to end
-```
 
----
 
 ## 🗂️ Data model
 
@@ -225,18 +194,6 @@ Built for buying and merchandising. Top products, category Pareto, and a categor
 - Does the Pareto principle (80/20) apply to our category mix?
 - Where are the geographic gaps and opportunities by category?
 
----
-
-## 🔍 Key findings
-
-1. **Revenue grew 8.8% to R480.0m in FY25, but Gross Profit grew only 3.6% to R158.4m.**
-2. **Gross Margin compressed 1.69 pts: 34.69% → 33.00%.** Driven entirely by bean cost, not discounting or mix. Mix 0.0 pts, Discounting 0.0 pts, Bean cost -1.69 pts.
-3. **Debtors grew 47.0% to R88.6m.** DSO rose 17.5 days — 49.9 → 67.4 days. Overdue 8.5% → 29.2%.Wholesale pays in 84.1 days, 91.9% late. 
-4. **Subscription pays in 3.8 days, 0% late.** Every segment shows the same gap.Selling costs fell 3.53% → 3.33% of revenue.
-5. Collections did not fail — the business mix is the problem.Net Cash Margin: Wholesale 26.71% vs Subscription 30.02% — gap 3.31 pts.
-6. **Same gross margin, different cash.** Venture case (pilot): Invest R2.0m to grow Subscription by R12m = R0.40m/yr recurring + R2.64m cash released = R3.04m Year 1, Net +R1.04m. Full ceiling R5.0m, not R5.0m upfront.
-
----
 
 ## 📚 What I learned
 
