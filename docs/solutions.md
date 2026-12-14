@@ -21,8 +21,8 @@ Tables used
 | 3 | `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost. |
 | 4 |`customers.csv` | 1 400 | One row per customer - name, channel, segment, province, credit limit, assigned sales,representative. |
 | 5 |`ar_ledger.csv` | 48 144 |  One row per customer invoice - amount, due date, amount settled, settlement date. |
-| 6 |`gl_transactions.csv` | 102 003  |    |
-| 7 |`listing_fess.csv` | 1 392 | |
+| 6 |`gl_transactions.csv` | 102 003  | One row per journal line.   |
+| 7 |`listing_fess.csv` | 1 392 | One row per customer, SKU and month. |
 | 8 | `trade_promotions.csv` | 640 | Promotional support given to a customer on a SKU. |
 
 
@@ -259,12 +259,12 @@ Why: If Subscription is slow, Wholesale still brings cash to pay suppliers.
 
 Total: R1,000,000 + R1,750,000 + R1,000,000 + R1,250,000 = R5,000,000Return Nomsa should expect by end of FY2026: If Sizwe Coffee shift R10m as modelled, R2,000,000 extra cash profit per year, plus lower debtors, lower promotion costs, and faster cash collection. Final recommendation: Approve R3.75m to grow Subscription in phases and R1.25m to protect Wholesale. 
 
-[04._model](04_model)
+[04_model.xlsx](04_model.xlsx)
 
 
 ## 🎯 Phase 5 - Present it
 
-[06_board_paper](06_baord_paper)
+[06_board_paper.pdf](06_baord_paper.pdf)
 
 [07_presenation](07_presentation)
 
