@@ -56,6 +56,8 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
   
 ## 📦 The dataset
 
+The full dataset lives in [data/](data) as five CSV files. It's **fully synthetic** no real customer or revenuee data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (example, Gauteng over-indexed, December peaks, year-on-year growth.).
+
 | No | File        | Rows      | Description |
 | ----|------------------- | ----------- | ---------------------------------------------------- |
 | 1 | `sales_orders.csv` | 48 144 | One row per order - customer, order date, delivery date, channel, sales representative. |
@@ -109,7 +111,6 @@ A complete analytics pipeline from raw schema design to executive-ready dashboar
 
 ## 📦 The dataset
 
-The full dataset lives in [Data/](data) as five CSV files. It's **fully synthetic** no real customer or sales data is included, but it's been generated to look and behave like a real retail dataset, with the natural skew you'd expect (Gauteng over-indexed, December peaks, year-on-year growth, mixed payment methods).
 
 | File | Rows | Description |
 | ----------------------- | ------- | ---------------------------------------------------- |
