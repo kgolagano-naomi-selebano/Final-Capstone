@@ -58,7 +58,7 @@ Left out
 
 ##### 1) ➡️ By Total: 
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%201%20Total%20.png?raw=true)
 
 **Rules out**: Sizwe Coffee sold less. So this is not a shrinking-business story. Not lost sales dragging margin down.
 
@@ -67,7 +67,7 @@ Left out
 
 ##### 2.1) ➡️  By Channel:
 
-![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%201%20Total%20.png?raw=true)
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%202.png?raw=true)
 
 **Rules out**: Channel revenue mix shift: if the margin had fallen because Sizwe Coffee shifted sales from the high-margin channel to the low-margin channel, the output results would see: One channel's share go up, the other's go down, and the channels have different margins. Subscription stayed 30.1% of revenue and Wholesale 69.9% in both years; the margin fall isn't because business moved between channels. A single big bulk contract. If the Bulk Commercial surge came from one major wholesale deal, Wholesale would have grown much faster than Subscription. Instead, both grew identically (8.84% vs 8.85%). One channel failing or discounting harder. Neither channel shrank, and their growth rates are almost the same.
 
@@ -78,7 +78,8 @@ Left out
                                   Query
 ![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%203.1.png?raw=true)
                                   Output
-![image]((https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%203.2%20.png?raw=true))
+![image](
+https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%203.2%20.png?raw=true)
 
 **Rules out:** Discounting/pricing erosion, deeper discounts would cut line revenue per unit and show as falling line margins; they don't. Every product became less profitableBroad-based erosion, four of five lines shrank slightly but stayed equally profitable; the blended fall is one concentrated move. All the growth came from the lowest-margin line.
 
@@ -87,7 +88,7 @@ Left out
 ###### D ➡️ Data points you: Discounting
 
 
-![image](
+![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/docs/Query%20Images%20Phase%202/B%20Query%204.png?raw=true)
 
 **Rules Out:** Discounting is ruled out as a main cause for the decline (−0.05pp of 1.69). Growth from new customers or more orders: invoice and order counts are exactly the same both years. No acquisition, no increased purchase frequency. If discounting had been the driver, you'd need to see discount % jump by 1-2pp, not 0.08pp. And you'd have seen it in the product-line cell too (line margins would have compressed) they didn't.
 
