@@ -162,7 +162,7 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 ## 📁 Project structure
 
----
+'''
 Final-Capstone/
 ├── README.md                          ← You are here
 │
@@ -194,8 +194,7 @@ Final-Capstone/
 ├── Cash.png                           ← Dashboard: cash and hidden costs
 ├── Proposal.png                       ← Dashboard: venture case
 └── present.png                        ← Presentation screenshot
-
----
+'''
 
 ## 📚 What I learned
 
