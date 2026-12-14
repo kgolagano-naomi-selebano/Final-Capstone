@@ -35,7 +35,7 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
 
 ➡️ Phase 5 - Present it
 
-[Five Phases For Capstone](doc/business.questions.md)
+[Five Phases For Capstone](doc/business-questions.md)
 
 
 ## 💻 Tools & skills used
