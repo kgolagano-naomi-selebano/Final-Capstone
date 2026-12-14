@@ -203,19 +203,6 @@ Final-Capstone/
 
 ---
 
-
-## 📚 What I learned
-
-- **Star schemas earn their reputation.** Once the model was right, the SQL queries practically wrote themselves and Power BI performance was excellent out of the box.
-- **The grain decision matters more than the column list.** Picking line-item grain over transaction grain doubled the row count but unlocked basket analysis, product mix, and discount tracking — none of which would have been possible at the higher grain.
-- **Validate before you visualise.** I built a small set of DQ queries (orphan keys, duplicates, range checks) before touching Power BI. They caught data issues that would have been invisible in the dashboards.
-- **Document the data quality decisions, not just the data quality issues.** The issues themselves are easy to find; the value is in the *decision* you made about each one.
-- **Documentation is part of the deliverable, not an afterthought.** Writing the methodology document while building it kept my decisions honest — and makes the project portable to the next analyst.
-
-Things I'd improve next time are listed in the closing section of [`docs/methodology.md`](docs/methodology.md).
-
----
-
 ## 📬 References
 
 Resources and references used while building this project:
@@ -224,10 +211,6 @@ Resources and references used while building this project:
 - Microsoft Learn: [DAX function reference](https://learn.microsoft.com/dax/)
 - Microsoft Learn: [Power BI guidance and best practices](https://learn.microsoft.com/power-bi/guidance/)
 - PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
-- SQLBI articles by Marco Russo and Alberto Ferrari — particularly their patterns on time intelligence and ranking measures
-- Storytelling with Data, Cole Nussbaumer Knaflic — for dashboard layout and colour discipline
-  
-
 
 ---
 
