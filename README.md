@@ -7,6 +7,7 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 
 ![image](https://github.com/kgolagano-naomi-selebano/Final-Capstone/blob/main/present.png?raw=true)## 📌 Table of contents
 
+- [The problem](#-the-problem)
 - [Tools & skills used](#-tools--skills-used)
 - [How the tables connect](#-how-the-tables-connect)
 - [Skills demonstrated](#-skills-demonstrated)
@@ -15,9 +16,7 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 - [References](#-references)
 - [About me](#-about-me)
 
-
-
-#### 📌The problem
+### 📌The problem
 
 - Hypothesis 1: Find out what is actually happening to this business. Not what the management pack says - what the data says. 
 - Hypothesis 2: Where to put the next five million rand. Proposal to the board: what Sizwe Coffee should do more of, what it is worth, and what could go wrong with it.
