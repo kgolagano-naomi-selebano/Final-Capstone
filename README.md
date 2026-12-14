@@ -253,7 +253,41 @@ Final-Capstone/
 ├── Proposal.png                       ← Dashboard: venture case
 └── present.png                        ← Presentation screenshot
 
-
+nova-retail-sales-analysis/
+├── README.md                          ← You are here
+├── LICENSE
+├── .gitignore
+│
+├── data/
+│   ├── dim_date.csv                   ← Calendar dimension (1,096 rows)
+│   ├── dim_product.csv                ← Product dimension (20 rows)
+│   ├── dim_store.csv                  ← Store dimension (10 rows)
+│   ├── dim_customer.csv               ← Customer dimension (5,000 rows)
+│   ├── fact_sales.csv                 ← Sales fact table (~50,000 rows)
+│   └── README.md                      ← Notes on the synthetic dataset
+│
+├── sql/
+│   ├── 01_create_schema.sql           ← Tables, keys, indexes
+│   ├── 02_seed_data.sql               ← Small sample data
+│   ├── 03_generate_data.sql           ← Generate 50k sales rows
+│   ├── 04_analysis_queries.sql        ← The 10 business queries
+│   └── 05_data_quality_checks.sql     ← Automated DQ checks
+│
+├── powerbi/
+│   ├── nova_retail_dashboard.pbix     ← Power BI report file
+│   ├── dax_measures.md                ← All DAX measures documented
+│   └── README.md                      ← How to open the .pbix file
+│
+├── images/
+│   ├── erd_diagram.png                ← Star schema diagram
+│   ├── dashboard_executive.png        ← Executive dashboard screenshot
+│   └── dashboard_product.png          ← Product dashboard screenshot
+│
+└── docs/
+    ├── business-questions.md          ← The 15 questions this project answers
+    ├── data-dictionary.md             ← Every table and column documented
+    ├── data-quality.md                ← All DQ issues, decisions, and impact
+    └── methodology.md                 ← How I built it, end to end
 ---
 
 ## 📚 What I learned
