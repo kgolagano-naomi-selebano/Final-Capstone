@@ -259,13 +259,11 @@ Why: If Subscription is slow, Wholesale still brings cash to pay suppliers.
 
 Total: R1,000,000 + R1,750,000 + R1,000,000 + R1,250,000 = R5,000,000Return Nomsa should expect by end of FY2026: If Sizwe Coffee shift R10m as modelled, R2,000,000 extra cash profit per year, plus lower debtors, lower promotion costs, and faster cash collection. Final recommendation: Approve R3.75m to grow Subscription in phases and R1.25m to protect Wholesale. 
 
-[04_model.xlsx](04_model.xlsx)
+[Final-Capstone](Final-Capstone/04_model.xlsx)
 
 
 ## 🎯 Phase 5 - Present it
 
-[06_board_paper.pdf](06_baord_paper.pdf)
+[[Final-Capstone]([Final-Capstone]/06_baord_paper.pdf)
 
-[07_presenation](07_presentation)
-
-----
+[[Final-Capstone]]([Final-Capstone]/07_presentation.pdf)
