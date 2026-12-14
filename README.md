@@ -36,6 +36,17 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
 
 [docs](docs/business-questions.md)
 
+## 🛠️ What I built
+
+A complete analytics pipeline from raw schema design to executive-ready dashboards:
+
+1. **Designed a star schema** optimised for analytical queries and Power BI performance.
+2. **Built the database in PostgreSQL** with idempotent SQL scripts for schema, seed data, and ~50,000 generated transactions across 3 years.
+3. **Ran a full data quality audit** — orphan keys, duplicates, range violations, casing, completeness — documented every issue and the resolution decision.
+4. **Wrote 10 analytical SQL queries** covering revenue, product mix, customer segmentation, geographic performance, and discount impact.
+5. **Built two Power BI dashboards** — an Executive Overview and a Product Performance dashboard — driven by 20+ DAX measures.
+6. **Documented everything** - easy to follow through for a new analyst to pick up the project and run it end-to-end in under an hour.
+
 
 ## 💻 Tools & skills used
 
@@ -70,22 +81,26 @@ The full dataset lives in [data/](data) as five CSV files. It's **fully syntheti
 | 8 | `trade_promotions.csv` | 640 | Promotional support given to a customer on a SKU. |
 
 
+## ⚠️ Data quality issues
+
+This dataset is not messy in the same ways real retail data is messy. Data profiling identified the number of records, columns, missing values and date ranges across the dataset. Seventeen candidate primary keys were tested and passed uniqueness and null checks. Thirteen proposed foreign-key relationships were tested, with no orphan records identified. Missing values were identified in settlement dates, employee exit dates and supplier invoice notes. These require contextual investigation rather than automatic classification as errors. The dataset provides a foundation for the subsequent financial and operational analysis. 6. Date ranges: The important operating data covers the two financial years: FY2024: 1 July 2023 – 30 June 2024. and FY2025: 1 July 2024 – 30 June 2025.
+
+## ⚙️ How to run this project
+
+### Quick exploration (CSVs only)
+
+If you just want to look at the data, the CSV files in `data/` open directly in Excel, Power BI, Python, or any SQL tool that supports CSV import. No database setup required.
+
+
+
+
 ## 🔍 Key findings
 
 
 
 [docs](docs/business-questions.md)
 
-## 🛠️ What I built
 
-A complete analytics pipeline from raw schema design to executive-ready dashboards:
-
-1. **Designed a star schema** optimised for analytical queries and Power BI performance.
-2. **Built the database in PostgreSQL** with idempotent SQL scripts for schema, seed data, and ~50,000 generated transactions across 3 years.
-3. **Ran a full data quality audit** — orphan keys, duplicates, range violations, casing, completeness — documented every issue and the resolution decision.
-4. **Wrote 10 analytical SQL queries** covering revenue, product mix, customer segmentation, geographic performance, and discount impact.
-5. **Built two Power BI dashboards** — an Executive Overview and a Product Performance dashboard — driven by 20+ DAX measures.
-6. **Documented everything** - easy to follow through for a new analyst to pick up the project and run it end-to-end in under an hour.
 
 ---
 
@@ -107,68 +122,12 @@ A complete analytics pipeline from raw schema design to executive-ready dashboar
 - Dashboard design — KPI hierarchy, audience-led layout, colour discipline
 - Technical writing and documentation
 
----
-
-## 📦 The dataset
-
-
-| File | Rows | Description |
-| ----------------------- | ------- | ---------------------------------------------------- |
-| `dim_date.csv` | 1,096 | Calendar: 2022-01-01 to 2024-12-31 |
-
-
-
-**Key dataset characteristics:**
-
-- 3 years of history, weighted to show realistic year-on-year growth (2022 → 2024)
-- Strong December seasonality and softer Jan/Feb periods
-- Electronics is the dominant category by revenue; gift cards and accessories are a small tail
-- Gauteng and Western Cape over-indexed for revenue (mirroring real South African retail patterns)
-- Loyalty tier distribution skews Bronze (most customers) with a small Platinum elite
-
-You can analyse the CSVs directly in Excel, Python, or any BI tool. The SQL scripts in [`sql/`](sql/) load these into a PostgreSQL database for the full Power BI workflow.
 
 ---
-
-## ⚠️ Data quality issues
-
-This dataset is not messy in the same ways real retail data is messy. Data profiling identified the number of records, columns, missing values and date ranges across the dataset. Seventeen candidate primary keys were tested and passed uniqueness and null checks. Thirteen proposed foreign-key relationships were tested, with no orphan records identified. Missing values were identified in settlement dates, employee exit dates and supplier invoice notes. These require contextual investigation rather than automatic classification as errors. The dataset provides a foundation for the subsequent financial and operational analysis. 6. Date ranges: The important operating data covers the two financial years: FY2024: 1 July 2023 – 30 June 2024. and FY2025: 1 July 2024 – 30 June 2025.
 
 [
 ---
 
-## ⚙️ How to run this project
-
-### Option 1 — Quick exploration (CSVs only)
-
-If you just want to look at the data, the CSV files in `data/` open directly in Excel, Power BI, Python, or any SQL tool that supports CSV import. No database setup required.
-
-### Option 2 — Full PostgreSQL workflow
-
-**Prerequisites**
-- [PostgreSQL 13+](https://www.postgresql.org/download/) installed locally or accessible
-- [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Windows only, free)
-- A SQL client (DBeaver, pgAdmin, or `psql` from the terminal)
-
-**Step 1 — Set up the database**
-
-```bash
-# Create a new database
-createdb nova_retail
-
-# Connect to it
-psql nova_retail
-```
-
-Then, from inside `psql`, run the SQL files in order:
-
-```sql
-\i sql/01_create_schema.sql -- creates tables and indexes
-\i sql/02_seed_data.sql -- inserts a small sample dataset
-\i sql/03_generate_data.sql -- generates ~50,000 sales rows
-\i sql/05_data_quality_checks.sql -- run this BEFORE the analysis
-\i sql/04_analysis_queries.sql -- the 10 business queries
-```
 
 Alternatively, use `\COPY` to load the CSVs in `data/` directly into the tables created by `01_create_schema.sql`.
 
