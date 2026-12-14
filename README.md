@@ -153,21 +153,6 @@ sizwe coffee-revenues-analysis/
 
 ----
 
-## 🗂️ Data model
-
-The database uses a classic **star schema** with one fact table and four dimensions.
-
-![ERD Diagram](images/erd_diagram.png)
-
-**Why star schema?**
-
-- Fast analytical queries (small number of joins)
-- Native fit for Power BI's relationship engine
-- Easy for non-technical stakeholders to read
-
-**Grain of fact_sales:** one row per product line item per sale. This grain supports basket analysis, product mix, and per-line discount tracking.
-
-Full details in [`docs/data-dictionary.md`](docs/data-dictionary.md).
 
 ---
 
