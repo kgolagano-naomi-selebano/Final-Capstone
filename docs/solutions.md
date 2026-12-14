@@ -14,8 +14,8 @@ The Sizwe Coffee dataset contains 18 CSV tables covering Commercial-Costs, Finan
 
 Tables used
 
-| No | File | Rows | Description |
-| ----|------------------- | ------- | ---------------------------------------------------- |
+| No | File        | Rows      | Description |
+| ----|------------------- | ----------- | ---------------------------------------------------- |
 | 1 | `sales_orders.csv` | 48 144 | One row per order - customer, order date, delivery date, channel, sales representative. |
 | 2 | `sales_lines.csv` | 168 172 |  One row per order line - SKU, units, unit price, discount, line revenue, cost of goods. |
 | 3 | `products.csv` | 23 | One row per SKU - product line, pack size, list price, unit cost. |
