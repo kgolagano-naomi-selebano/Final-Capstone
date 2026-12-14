@@ -197,6 +197,26 @@ sizwe coffee-revenues-analysis/
 ├── data-quality.md ← All DQ issues, decisions, and impact
 └── methodology.md ← How I built it, end to end
 
+
+Final-Capstone/
+├── README.md                    <- You are here
+├── data/                        <- Sizwe CSVs
+│   ├── Sales: sales_orders, sales_lines, products, customers, reps, rep_visits
+│   ├── Receivables: ar_ledger
+│   ├── Commercial costs: listing_fees, trade_promotions
+│   ├── Finance: gl_transactions, chart_of_accounts, cost_centres, budget
+│   └── Supply: ap_invoices, ap_payments, vendors, purchase_orders, stock_on_hand
+├── docs/                        <- Supporting documents
+├── 01_ERD.png                   <- Entity relationship diagram
+├── 02_analysis.sql              <- Every query, in phase order
+├── 03_analysis.ipynb.html       <- Python notebook, run
+├── 04_model.xlsx                <- Venture model
+├── 05_pack.html                 <- Supporting dashboard
+├── 06_board_paper.pdf           <- Board paper
+├── 07_presentation.pdf          <- 15-minute slides
+├── 07_presentation_slides.pptx  <- Editable slides
+└── Cash.png, Margin fall.png, Overall.png, Proposal.png, present.png  <- Dashboard screenshots
+
 ---
 
 ## 📚 What I learned
@@ -222,7 +242,7 @@ Resources and references used while building this project:
 - SQLBI articles by Marco Russo and Alberto Ferrari — particularly their patterns on time intelligence and ranking measures
 - Storytelling with Data, Cole Nussbaumer Knaflic — for dashboard layout and colour discipline
 
-The Nova Retail Group dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
+
 ---
 
 ## 👤 About me
