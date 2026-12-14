@@ -161,6 +161,8 @@ Built for Nomsa Dlamini (Financial Director), Bongani Twala (National Sales Mana
 
 ## 📁 Project structure
 
+---
+
 sizwe coffee-revenues-analysis/
 ├── README.md ← You are here
 ├── LICENSE
@@ -195,6 +197,7 @@ sizwe coffee-revenues-analysis/
 ├── data-quality.md ← All DQ issues, decisions, and impact
 └── methodology.md ← How I built it, end to end
 
+---
 
 ## 📚 What I learned
 
