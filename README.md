@@ -11,7 +11,6 @@ Sizwe Coffee closed FY2025 with R480 million of revenue, up 8.8% on the year bef
 ## 📌 Table of contents
 
 - [The problem](#-the-problem)
-- [What I built](#-what-i-built)
 - [Tools & skills used](#-tools--skills-used)
 - [The dataset](#-the-dataset)
 - [Data quality issues](#-data-quality-issues)
@@ -44,19 +43,6 @@ Nomsa Dlamini has given you the full dataset and two instructions. The five phas
 [docs](docs/business-questions.md)
 
 [docs](docs/solutions.md)
-
-
-## 🛠️ What I built
-
-A complete analytics pipeline from raw schema design to executive-ready dashboards:
-
-1. **Designed a star schema** 
-2. **Built the database in PostgreSQL** 
-3. **Ran a full data quality audit**
-4. **Wrote 10 analytical SQL queries** 
-5. **Built two Power BI dashboards** 
-6. **Documented everything** 
-
 
 ## 💻 Tools & skills used
 
