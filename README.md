@@ -68,8 +68,8 @@ A complete analytics pipeline from raw schema design to executive-ready dashboar
 - GitHub
 
 **Skills**
-- SQL — CTEs, window functions, ranking
-- DAX — time intelligence, ranking, customer cohort logic
+- SQL: CTEs, window functions, ranking
+- DAX: time intelligence, ranking, customer cohort logic
 - Data validation and reconciliation
 - Data quality auditing and remediation
 - Dashboard design
