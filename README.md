@@ -211,7 +211,7 @@ Resources and references used while building this project:
 
 I'm a data analyst building portfolio projects in SQL, Power BI and Python.
 
-- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
+- 🌐 Portfolio: https://github.com/kgolagano-naomi-selebano
 - 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
 - 📧 Email: kgolaganonaomi1gmail.com
 
